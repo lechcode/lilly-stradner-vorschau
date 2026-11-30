@@ -7,11 +7,11 @@
      sonst antwortet das englische Formular auf Deutsch. */
   var TEXTE = {
     de: {
-      fehlt:   'Mir fehlen noch dein Name oder deine E-Mail-Adresse.',
+      fehlt:   'Mir fehlen noch Dein Name oder Deine E-Mail-Adresse.',
       vorschau:'Das ist noch die Vorschau — hier wird nichts verschickt. '
-             + 'Sobald die Seite live geht, landet deine Nachricht direkt bei Lilly.',
+             + 'Sobald die Seite live geht, landet Deine Nachricht direkt bei Lilly.',
       moment:  'Einen Moment …',
-      da:      'Angekommen. Ich melde mich bei dir.',
+      da:      'Angekommen. Ich melde mich bei Dir.',
       fehler:  'Das hat nicht geklappt — schreib mir gern direkt.',
       offline: 'Das hat gerade nicht geklappt. Versuch es später noch einmal.'
     },
