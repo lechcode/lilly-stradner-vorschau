@@ -656,6 +656,7 @@ html:not(.js) .methode-leer,html:not(.js) .methode-hinweis{display:none}
   padding:clamp(1.5rem,4vw,2.4rem); box-shadow:0 14px 34px #00000026;
 }
 .kennenlernen-block.karte :focus-visible{outline-color:var(--tinte)}
+.kennenlernen-block.karte + .hinweis{margin-top:3rem}   /* 30.11.: Luecke zwischen den beiden Kaesten */
 .kennenlernen-block.karte h3,.kennenlernen-block.karte p{color:var(--tinte)}
 
 /* ── Bild-Text-Paare ───────────────────────────────────────── */
@@ -711,13 +712,31 @@ html:not(.js) .methode-leer,html:not(.js) .methode-hinweis{display:none}
 
 /* ── 05 · Offline-Angebote ─────────────────────────────────── */
 /* ── 04 · Offline neu gegliedert (20.11.): 4a Sessions, 4b Retreat, 4c Kooperationen ── */
-.offline-teil{max-width:46rem; margin:3.4rem auto 0; padding-top:2.8rem; border-top:1px solid #ffffff33; scroll-margin-top:110px}
+.offline-teil{max-width:46rem; margin:4.6rem auto 0; scroll-margin-top:110px}   /* 30.11.: ohne weisse Trennlinie, nur Abstand */
 .offline-teil .lese{margin:0; max-width:none}
 .offline-teil .marke{margin-bottom:1.1rem}
 .offline-teil h3{margin:1.6rem 0 .5rem}
 .offline-teil h3:first-child{margin-top:0}
 .offline-teil .plakette{margin-bottom:1rem}
 .offline-teil p:last-child{margin-bottom:0}
+/* Formate (30.11.): aufklappbar, Pfeil nach unten zeigt „hier gibt es mehr" */
+.formate{list-style:none; padding:0; margin:.4rem 0 1.6rem; display:grid; gap:.5rem}
+.format{background:#00000026; border-radius:6px}
+.format summary{
+  display:flex; align-items:center; justify-content:space-between; gap:1rem; cursor:pointer; list-style:none;
+  padding:.7rem 1rem; font:600 .98rem/1.35 var(--kopf);
+}
+.format summary::-webkit-details-marker{display:none}
+.format-label{color:#D9BC86}
+.format-pfeil{
+  flex:none; width:.55rem; height:.55rem; margin-right:.15rem;
+  border-right:2px solid #D9BC86; border-bottom:2px solid #D9BC86;
+  transform:translateY(-2px) rotate(45deg); transition:transform .25s var(--ease);
+}
+.format[open] .format-pfeil{transform:translateY(2px) rotate(-135deg)}
+.format summary:hover .format-pfeil{border-color:var(--auf-bordeaux)}
+.format-text{margin:0; padding:0 1rem .9rem; font-size:.95rem; color:var(--auf-bordeaux-2)}
+@media (prefers-reduced-motion:reduce){ .format-pfeil{transition:none} }
 .angebote{list-style:none; padding:0; margin:0 0 1.4rem; display:grid; gap:.5rem}
 .angebote li{padding:.65rem 1rem; background:#00000026; border-radius:6px; font-family:var(--kopf); font-weight:600; font-size:.98rem}
 
