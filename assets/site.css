@@ -789,6 +789,14 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
   border:1px dashed #ffffff59; border-radius:999px; font:600 var(--klein)/1 var(--kopf); color:var(--auf-bordeaux-2);
 }
 .sozial-luecke b{color:#fff; font-weight:600; font-size:.9em}
+.sozial-link{
+  display:inline-flex; align-items:center; gap:.5rem; min-height:44px; padding:.5rem 1rem;
+  border:1px solid #ffffff59; border-radius:999px; text-decoration:none;
+  font:600 var(--klein)/1 var(--kopf); color:var(--auf-bordeaux);
+  transition:background .25s var(--ease), border-color .25s var(--ease);
+}
+.sozial-link span{color:var(--auf-bordeaux-2); font-weight:400}
+.sozial-link:hover{background:#ffffff1a; border-color:#ffffffa6}
 .handschrift{margin-top:1.8rem; font:400 var(--klein)/1.5 var(--kopf); color:var(--auf-bordeaux-2)}
 
 /* ── Glut-Linie: Lesefortschritt ───────────────────────────── */

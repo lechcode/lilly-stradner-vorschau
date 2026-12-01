@@ -20,6 +20,16 @@ from pathlib import Path
 W = Path(__file__).parent
 quelle = (W / "index.html").read_text(encoding="utf-8")
 
+# ── Feste Links (01.12.) ─────────────────────────────────────────────────
+# Alle Knoepfe zum kostenlosen Kennenlern-Call tragen data-calendly und genau
+# diesen Link. Neuer Knopf zum Kennenlern-Call? data-calendly + diesen Link
+# setzen. Aendert sich der Link, hier UND in index.html aendern.
+CALENDLY = "https://calendly.com/lillystradner/check-in-call"
+_cal = re.findall(r"<a\b[^>]*\bdata-calendly\b[^>]*>", quelle)
+_falsch = [t for t in _cal if f'href="{CALENDLY}"' not in t]
+if not _cal or _falsch:
+    sys.exit("ABBRUCH: Kennenlern-Knoepfe ohne den Calendly-Link gefunden:\n  " + "\n  ".join(_falsch or ["(keiner mit data-calendly)"]))
+
 # Nur-deutsche Bloecke heraustrennen (inkl. Menuepunkt 03b)
 s, n = re.subn(r"<!--nur-de-->.*?<!--/nur-de-->\n?", "", quelle, flags=re.S)
 if n < 2:
@@ -32,12 +42,11 @@ s, n_en = re.subn(r"[ \t]*<!--nur-en\n(.*?)\n[ \t]*nur-en-->\n?", lambda m: m.gr
 # Kommen mehrfach vor — ueberall ersetzen (mind. einmal muss es sie geben).
 ALLE = [
     # „Lass uns kennenlernen“ (20.11.): unter „Meine Arbeit“ und nach der 1:1-Begleitung
-    ('      <h3>Lass uns kennenlernen</h3>\n      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>\n      <ol class="schritte">\n        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Kennenlern-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>\n      </ol>\n      <!-- Link folgt (Calendly) -->\n      <p><a class="knopf knopf-call" href="#">Kennenlern-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>\n',
-     '      <h3>Let’s get to know each other</h3>\n      <p>If you’re curious, we’ll start in a relaxed way:</p>\n      <ol class="schritte">\n        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short introductory call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>\n      </ol>\n      <!-- Link folgt (Calendly) -->\n      <p><a class="knopf knopf-call" href="#">Book an introductory call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>\n'),
-    ('data-thema="Kennenlerncall"', 'data-thema="Introductory call"'),
+    ('      <h3>Lass uns kennenlernen</h3>\n      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>\n      <ol class="schritte">\n        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Kennenlern-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>\n      </ol>\n      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Kennenlern-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>\n',
+     '      <h3>Let’s get to know each other</h3>\n      <p>If you’re curious, we’ll start in a relaxed way:</p>\n      <ol class="schritte">\n        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short introductory call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>\n      </ol>\n      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book an introductory call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>\n'),
     # Kopfleiste/schwebender Knopf: kurz, sonst passt DE/EN rechts nicht mehr (20.11.)
-    ('<a class="kennenlernen" href="#kontakt" data-thema="Introductory call">Unverbindlich kennenlernen</a>',
-     '<a class="kennenlernen" href="#kontakt" data-thema="Introductory call">Get to know me</a>'),
+    ('<a class="kennenlernen" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>',
+     '<a class="kennenlernen" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Get to know me</a>'),
     ('aria-label="Kapitel"', 'aria-label="Chapters"'),
 ]
 
@@ -318,9 +327,6 @@ PAARE = [
       Schriften liegen auf diesem Server.</p>""",
      """    <p class="handschrift">Handmade in Landsberg am Lech, Germany. No cookies, no trackers,
       fonts served from this server.</p>"""),
-    ("Podcast <b>Adresse fehlt</b>", "Podcast <b>address missing</b>"),
-    ("Instagram DE <b>fehlt</b>", "Instagram DE <b>missing</b>"),
-    ("Instagram EN <b>fehlt</b>", "Instagram EN <b>missing</b>"),
 ]
 
 fehlend = []
