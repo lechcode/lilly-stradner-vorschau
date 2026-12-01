@@ -1017,3 +1017,7 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .format summary:focus,.format summary:focus-visible{outline:none}
 .format summary:focus-visible{background:#ffffff14; border-radius:6px}
 .format.ethik summary:focus-visible{background:#8B0F1E0d}
+/* 01.12. (Lilly): Dauer rechtsbündig direkt vor dem Pfeil */
+.format summary .format-name{flex:1 1 auto}
+.format summary .format-dauer{flex:none; margin-left:auto; text-align:right}
+@media (max-width:480px){ .format summary{gap:.7rem} .format-dauer{font-size:.8em} }
