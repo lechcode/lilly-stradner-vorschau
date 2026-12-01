@@ -93,8 +93,8 @@ PAARE = [
     ('<span>02</span> Meine Arbeit</a>', '<span>02</span> My work</a>'),
     ('<span>3a</span> 1:1-Begleitung</a>', '<span>3a</span> 1:1 journey</a>'),
     ('<span>3c</span> Gruppenmentoring</a>', '<span>3c</span> Group journey</a>'),
-    ('<span>4a</span> Offline Sessions</a>', '<span>4a</span> In-person sessions</a>'),
-    ('<span>4c</span> Kooperationen</a>', '<span>4c</span> Collaborations</a>'),
+    ('<span>4a</span> Gruppenangebote &amp; Kooperationen</a>', '<span>4a</span> Group offerings &amp; collaborations</a>'),
+    ('<span>4b</span> 1:1-Sessions</a>', '<span>4b</span> 1:1 sessions</a>'),
     ('<span>→</span> Kontakt &amp; Kennenlerncall</a>',
      '<span>→</span> Contact &amp; introductory call</a>'),
 
