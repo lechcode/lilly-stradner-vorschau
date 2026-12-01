@@ -1012,3 +1012,8 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .ethik-liste{margin:0; padding:0 1rem 1rem 2.2rem; font-size:.95rem; color:#8B0F1E}
 .ethik-liste li{margin-bottom:.4rem}
 .ethik-liste li::marker{color:#C9A35B}
+/* 01.12. (Lilly): kein heller Rahmen mehr um die Sessions nach dem Antippen.
+   Für Tastatur-Nutzerinnen bleibt ein dezenter Hinweis über den Hintergrund. */
+.format summary:focus,.format summary:focus-visible{outline:none}
+.format summary:focus-visible{background:#ffffff14; border-radius:6px}
+.format.ethik summary:focus-visible{background:#8B0F1E0d}
