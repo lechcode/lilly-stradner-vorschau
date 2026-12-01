@@ -194,14 +194,14 @@ SEITEN.append(dict(
 SEITEN.append(dict(
     datei="datenschutz.html", lang="de", heim="index.html", geschwister=FUSS_DE,
     titel="Datenschutz | Lilly Stradner",
-    beschreibung="Datenschutzerklärung: Diese Website setzt keine Cookies, bindet keine externen Dienste ein und verarbeitet nur, was du selbst schickst.",
+    beschreibung="Datenschutzerklärung: Diese Website setzt keine Cookies und kein Tracking ein und verarbeitet nur, was Du selbst über die Formulare schickst.",
     marke="Rechtliches", ueberschrift="Datenschutz",
     inhalt=f"""    <div class="spalte">
       <h2>Kurz gesagt</h2>
-      <p>Diese Website setzt <strong>keine Cookies</strong>, bindet <strong>kein Tracking</strong> und
-        <strong>keine externen Dienste</strong> ein. Die Schriften liegen auf demselben Server wie die
-        Seite — es entsteht keine Verbindung zu Google oder anderen Anbietern. Verarbeitet wird nur,
-        was du selbst über das Formular schickst.</p>
+      <p>Diese Website setzt <strong>keine Cookies</strong> und bindet <strong>kein Tracking</strong> ein.
+        Die Schriften liegen auf demselben Server wie die Seite, beim Besuch entsteht also keine
+        Verbindung zu Google oder anderen Anbietern. Verarbeitet wird nur, was Du selbst über eines der
+        Formulare schickst. Für die Anmeldung zur Community nutze ich Dienste von Google (mehr dazu unten).</p>
 
       <h2>Verantwortliche</h2>
       <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, E-Mail <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a>.</p>
@@ -222,10 +222,38 @@ SEITEN.append(dict(
       <p>Deine Nachricht wird gelöscht, sobald sie erledigt ist und keine gesetzlichen
         Aufbewahrungsfristen entgegenstehen.</p>
 
+      <h2>Anmeldung zur Community</h2>
+      <p>Wenn Du Dich über das Formular auf <a href="community.html">lillystradner.de/community.html</a>
+        für meine WhatsApp-Community anmeldest, verarbeite ich Deinen Namen, Deine WhatsApp-Nummer, Deine
+        Bestätigungen (zum Beispiel, dass Du die gesundheitlichen Hinweise gelesen hast), Deine freiwilligen
+        Wünsche für die Sessions und, wenn Du sie angibst, Deine E-Mail-Adresse.</p>
+      <p>Ich nutze diese Angaben, um Dich in die Community aufzunehmen, Deine Bestätigungen als Nachweis
+        aufzubewahren und die Sessions nach Euren Wünschen zu planen. Deine E-Mail-Adresse nutze ich nur,
+        wenn Du eingewilligt hast, um Dich über zukünftige Angebote zu informieren.</p>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Teilnahme an der Community). Für die Bestätigung
+        zu den gesundheitlichen Hinweisen ist es Deine ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a
+        DSGVO, für E-Mails über Angebote Deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Einwilligungen
+        kannst Du jederzeit für die Zukunft widerrufen.</p>
+      <p>Die Angaben werden über ein Google-Skript (Google Apps Script) in eine Google-Tabelle in meinem
+        Google-Konto geschrieben, und ich bekomme eine Kopie per E-Mail (Gmail). Anbieter ist die Google
+        Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Eine Übermittlung an die Google LLC
+        in die USA ist dabei nicht ausgeschlossen. Google ist nach dem EU-US Data Privacy Framework
+        zertifiziert.</p>
+      <p>Die Community läuft über WhatsApp (WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5,
+        Irland). In der Gruppe ist Deine Nummer für die anderen Mitglieder sichtbar. Dafür gelten zusätzlich
+        die Datenschutzbestimmungen von WhatsApp.</p>
+      <p>Ich speichere Deine Angaben, solange Du Mitglied der Community bist. Wenn Du austrittst oder mich
+        darum bittest, lösche ich sie, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Eine
+        Nachricht an <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a> genügt.</p>
+
       <h2>Besondere Kategorien personenbezogener Daten</h2>
-      <p>Bitte schreib uns im Formular <strong>keine Gesundheitsdaten</strong> — also nichts über
+      <p>Bitte schreib uns im Kontaktformular <strong>keine Gesundheitsdaten</strong> — also nichts über
         Diagnosen, Behandlungen oder Ähnliches. Für alles Persönliche ist das vertrauliche Gespräch
         der richtige Ort, nicht das Kontaktformular.</p>
+      <p>Bei der Anmeldung zur Community bestätigst Du, dass keiner der gesundheitlichen Hinweise auf Dich
+        zutrifft oder dass Du Deine Teilnahme ärztlich abgeklärt hast. Weitere Angaben zu Deiner Gesundheit
+        frage ich dort nicht ab. Diese Bestätigung verarbeite ich nur mit Deiner ausdrücklichen Einwilligung
+        (Art. 9 Abs. 2 lit. a DSGVO).</p>
 
       <h2>Deine Rechte</h2>
       <ul>
@@ -247,14 +275,14 @@ SEITEN.append(dict(
 SEITEN.append(dict(
     datei="datenschutz-en.html", lang="en", heim="en.html", geschwister=FUSS_EN,
     titel="Privacy | Lilly Stradner",
-    beschreibung="Privacy policy: this site sets no cookies, embeds no external services and processes only what you send yourself.",
+    beschreibung="Privacy policy: this site sets no cookies and uses no tracking, and processes only what you send through the forms yourself.",
     marke="Legal", ueberschrift="Privacy",
     inhalt=f"""    <div class="spalte">
       <h2>In short</h2>
-      <p>This website sets <strong>no cookies</strong>, uses <strong>no tracking</strong> and embeds
-        <strong>no external services</strong>. The fonts are served from the same server as the page,
-        so no connection to Google or any other provider is made. The only data processed is what you
-        send through the contact form yourself.</p>
+      <p>This website sets <strong>no cookies</strong> and uses <strong>no tracking</strong>. The fonts
+        are served from the same server as the page, so visiting it makes no connection to Google or any
+        other provider. The only data processed is what you send through one of the forms yourself. For
+        signing up to the community, I use services provided by Google (see below).</p>
 
       <h2>Controller</h2>
       <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, Germany, email <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a>.</p>
@@ -274,10 +302,36 @@ SEITEN.append(dict(
       <p>Your message is deleted once it has been dealt with, unless retention periods require
         otherwise.</p>
 
+      <h2>Signing up to the community</h2>
+      <p>If you sign up to my WhatsApp community using the form at
+        <a href="community.html">lillystradner.de/community.html</a>, I process your name, your WhatsApp
+        number, your confirmations (for example that you have read the health notes), your optional wishes
+        for the sessions and, if you provide it, your email address.</p>
+      <p>I use this information to add you to the community, to keep your confirmations as a record and to
+        plan the sessions around your wishes. I only use your email address to tell you about future offers
+        if you have agreed to this.</p>
+      <p>The legal basis is Art. 6(1)(b) GDPR (taking part in the community). For the confirmation about
+        the health notes it is your explicit consent under Art. 9(2)(a) GDPR, and for emails about offers
+        your consent under Art. 6(1)(a) GDPR. You can withdraw your consent at any time with effect for the
+        future.</p>
+      <p>The information is written into a Google Sheet in my Google account by a Google script (Google
+        Apps Script), and I receive a copy by email (Gmail). The provider is Google Ireland Limited, Gordon
+        House, Barrow Street, Dublin 4, Ireland. A transfer to Google LLC in the USA cannot be ruled out.
+        Google is certified under the EU-US Data Privacy Framework.</p>
+      <p>The community runs on WhatsApp (WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5,
+        Ireland). In the group, your number is visible to the other members. WhatsApp's own privacy policy
+        also applies.</p>
+      <p>I keep your information for as long as you are a member of the community. If you leave or ask me
+        to, I delete it unless legal retention obligations require otherwise. An email to
+        <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a> is enough.</p>
+
       <h2>Special categories of personal data</h2>
-      <p>Please do <strong>not</strong> send health data through the form — no diagnoses, treatments or
-        similar. A confidential conversation is the right place for anything personal, not a contact
-        form.</p>
+      <p>Please do <strong>not</strong> send health data through the contact form — no diagnoses,
+        treatments or similar. A confidential conversation is the right place for anything personal, not a
+        contact form.</p>
+      <p>When signing up to the community, you confirm that none of the health notes apply to you or that
+        you have cleared your participation with a doctor. I do not ask for any further health information
+        there. I process this confirmation only with your explicit consent (Art. 9(2)(a) GDPR).</p>
 
       <h2>Your rights</h2>
       <ul>

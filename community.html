@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Community beitreten | Lilly Stradner</title>
+<meta name="description" content="Anmeldung für die kostenlose WhatsApp-Community von Lilly Stradner: somatische Arbeit und Breathwork in Verbindung.">
+<link rel="canonical" href="https://lillystradner.de/community.html">
+<meta property="og:title" content="Community beitreten · Lilly Stradner">
+<meta property="og:description" content="Kostenlos und unverbindlich: meine WhatsApp-Community für somatische Arbeit und Breathwork.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://lillystradner.de/community.html">
+<meta property="og:image" content="https://lillystradner.de/assets/og.jpg">
+<meta name="theme-color" content="#F7F0E6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
+<!-- ?v=… zusammen mit index.html hochzaehlen -->
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-01b">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-01b">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-01b">
+</head>
+<body class="seite-formular">
+
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- Community-Anmeldung (01.12.). Eigene Seite, damit Lilly den Link einzeln
+     verschicken kann. Das Formular schickt an Lillys Google-Skript (Web-App),
+     das trägt die Anmeldung ins Sheet ein und schickt ihr eine E-Mail.
+     Der WhatsApp-Link steht NICHT in dieser Datei: Er kommt erst nach dem
+     Absenden vom Google-Skript zurück. -->
+<header class="kopf">
+  <div class="kopf-mitte">
+  <a class="kopf-marke" href="index.html">
+    <img src="assets/img/siegel-120.webp" width="40" height="41" fetchpriority="high"
+         srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="(min-width:1024px) 44px, 34px"
+         alt="Spirit of Body and Breath Logo">
+    <span>
+      <b>Lilly Stradner</b>
+      <i>Spirit of Body and Breath</i>
+    </span>
+  </a>
+  </div>
+  <div class="kopf-rechts">
+    <a class="kopf-zurueck" href="index.html#community">Startseite</a>
+  </div>
+</header>
+
+<main id="inhalt" class="formular-seite">
+  <div class="formular-buehne">
+
+    <section class="community-info" aria-labelledby="info-titel">
+      <p class="plakette">Kostenlos und unverbindlich</p>
+      <h2 id="info-titel">Transformation geschieht nicht allein.</h2>
+      <p>So lange habe ich es alleine versucht, mir eingeredet, ich bräuchte niemanden, alleine geht es mir besser. Dabei war ich tief im Inneren einsam und Verbindung für mich einfach nicht sicher.<br><strong>Heute weiß ich: Verbindung kann wieder sicher werden und ist kein Extra, sondern Teil der Arbeit.</strong></p>
+      <p>Deshalb baue ich eine Community auf, in der wir uns begegnen und gemeinsam an der Arbeit dranbleiben. Sie entsteht gerade, heißt, Du kannst von Anfang an mitgestalten.<br>Los geht’s ganz niederschwellig über WhatsApp: Wir stimmen dort Themen und Termine ab, und je nach Nachfrage entstehen Online-Breathwork- und Somatics-Sessions mit optionalen Sharings.</p>
+      <p class="klein">Kein Spam! Du landest erstmal nur im Ankündigungskanal, dort schreibe nur ich. Ob Du den Austausch-Kanälen beitrittst, entscheidest Du selbst. Die Community ist kostenfrei und unverbindlich. Du zahlst nur für Sessions, zu denen Du Dich anmeldest, und kannst jederzeit selbstständig austreten.</p>
+    </section>
+
+    <!-- data-ziel: Web-App-Adresse aus Lillys Google-Skript (kommt nach der Einrichtung).
+         data-formular: Name des Formulars, im Google-Skript unter FORMULARE eingetragen. -->
+    <form class="anmeldung" id="anmeldung" data-formular="community" data-ziel="https://script.google.com/macros/s/AKfycbxu4wqUYeg35pvNa4mQlfB65obCKqUgfc02YzerqcwwBrvkfvERK_j0oRrUYC6PMZGFAQ/exec" novalidate>
+      <h1>Community beitreten</h1>
+      <p class="anmeldung-gruss">Hey, voll schön, dass Du Teil der Community werden möchtest! Ich freu mich darauf, diesen Raum gemeinsam mit Dir zu gestalten.</p>
+      <p class="pflicht-hinweis">Felder mit <span aria-hidden="true">*</span><span class="sr">Stern</span> sind Pflicht.</p>
+
+      <fieldset class="block">
+        <legend>Über Dich</legend>
+        <div class="feld">
+          <label for="name">Vor- und Nachname <span class="stern" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required data-frage="Vor- und Nachname">
+        </div>
+        <div class="feld">
+          <label for="whatsapp">WhatsApp-Nummer mit Ländervorwahl (z. B. +49) <span class="stern" aria-hidden="true">*</span></label>
+          <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+49 …" data-frage="WhatsApp-Nummer" data-pruefung="telefon">
+        </div>
+      </fieldset>
+
+      <fieldset class="block sicherheit">
+        <legend>Wichtig für Deine Sicherheit</legend>
+        <p>In den Community-Sessions arbeiten wir mit somatischer Arbeit und Conscious Connected Breathwork. Beides ist kraftvoll und für die meisten Menschen gut geeignet. Bei manchen gesundheitlichen Themen solltest Du aber nicht oder nur nach ärztlicher Rücksprache teilnehmen. Bitte lies die folgenden Punkte deshalb aufmerksam durch:</p>
+        <ul class="hinweisliste">
+          <li>Herz-Kreislauf-Erkrankungen oder ein Schlaganfall in der Vorgeschichte</li>
+          <li>Bluthochdruck, der nicht gut eingestellt ist</li>
+          <li>Diabetes oder Schilddrüsenerkrankungen, die nicht gut eingestellt sind</li>
+          <li>Aneurysma (im Gehirn oder Bauchraum)</li>
+          <li>schwere Atemwegserkrankungen oder nicht ausreichend behandeltes Asthma</li>
+          <li>Netzhautablösung oder Glaukom</li>
+          <li>Osteoporose</li>
+          <li>Epilepsie oder frühere Krampfanfälle</li>
+          <li>Schwangerschaft</li>
+          <li>Autoimmunerkrankungen in einer akuten Phase, besonders wenn Organe betroffen sind</li>
+          <li>schwere psychische Erkrankungen, zum Beispiel Schizophrenie oder bipolare Störung</li>
+          <li>Operationen in letzter Zeit, besonders im Bauchraum</li>
+          <li>alles, wodurch intensive Gefühle oder starke Bewegungen für Dich gefährlich werden könnten</li>
+        </ul>
+        <p>Wenn Du verschreibungspflichtige Medikamente nimmst, sprich bitte vor der Teilnahme mit Deiner Ärztin oder Deinem Arzt. Und setz Medikamente nie eigenmächtig ab.</p>
+        <p class="gruppen-titel" id="bestaetigen">Bitte bestätige: <span class="stern" aria-hidden="true">*</span></p>
+        <div class="haken-liste" role="group" aria-labelledby="bestaetigen" data-bestaetigungen>
+          <label class="haken"><input type="checkbox" name="hinweise" value="Ja" required data-kurz="Hinweise gelesen / ärztlich abgeklärt"><span>Ich habe die Hinweise gelesen. Keiner der Punkte trifft auf mich zu, oder ich habe meine Teilnahme ärztlich abgeklärt.</span></label>
+          <label class="haken"><input type="checkbox" name="nuechtern" value="Ja" required data-kurz="Nüchtern"><span>Ich nehme nüchtern teil, also ohne Alkohol oder andere Substanzen.</span></label>
+          <label class="haken"><input type="checkbox" name="prozesse" value="Ja" required data-kurz="Eigenverantwortung für Prozesse"><span>Mir ist bewusst, dass somatische Arbeit und Breathwork intensive körperliche und emotionale Prozesse in Gang setzen können und dass ich für meine eigenen Prozesse verantwortlich bin.</span></label>
+          <label class="haken"><input type="checkbox" name="freiwillig" value="Ja" required data-kurz="Freiwillig, eigene Grenzen"><span>Ich nehme freiwillig und in Eigenverantwortung teil. Ich achte auf mich und meine Grenzen und darf jederzeit pausieren, aufhören oder die Session verlassen.</span></label>
+          <label class="haken"><input type="checkbox" name="stabil" value="Ja" required data-kurz="Bei Instabilität später"><span>Wenn ich mich gerade sehr instabil oder dysreguliert fühle, nehme ich lieber zu einem anderen Zeitpunkt teil.</span></label>
+          <label class="haken"><input type="checkbox" name="keine-therapie" value="Ja" required data-kurz="Keine Therapie"><span>Die Community und die Sessions sind keine Therapie und keine medizinische Behandlung, sondern ein Raum für Selbsterfahrung.</span></label>
+          <label class="haken"><input type="checkbox" name="volljaehrig" value="Ja" required data-kurz="Mindestens 18"><span>Ich bin mindestens 18 Jahre alt.</span></label>
+          <label class="haken"><input type="checkbox" name="whatsapp-datenschutz" value="Ja" required data-kurz="Nummer sichtbar / Datenschutz"><span>Ich bin einverstanden, dass meine Nummer in der WhatsApp-Gruppe für die anderen Mitglieder sichtbar ist, und habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen.</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>Deine Wünsche für die Sessions <span class="freiwillig">optional</span></legend>
+        <p>Damit ich die Sessions so gestalten kann, dass sie gut für Dich passen.</p>
+
+        <div class="frage" role="radiogroup" aria-labelledby="f-art" data-frage="Art der Sessions">
+          <p class="gruppen-titel" id="f-art">Welche Art von Sessions spricht Dich an? <span class="anzahl">eine Antwort</span></p>
+          <label class="haken"><input type="radio" name="art" value="Somatik und Breathwork zusammen (Spirit of Body and Breath)"><span>Somatik und Breathwork zusammen (Spirit of Body and Breath)</span></label>
+          <label class="haken"><input type="radio" name="art" value="Beides, aber getrennt"><span>Beides, aber getrennt</span></label>
+          <label class="haken"><input type="radio" name="art" value="Nur somatische Sessions"><span>Nur somatische Sessions</span></label>
+          <label class="haken"><input type="radio" name="art" value="Nur Breathwork"><span>Nur Breathwork</span></label>
+          <label class="haken"><input type="radio" name="art" value="Mir ist alles recht"><span>Mir ist alles recht</span></label>
+        </div>
+
+        <div class="frage" role="radiogroup" aria-labelledby="f-offen" data-frage="Offen oder Themen">
+          <p class="gruppen-titel" id="f-offen">Was ist Dir lieber? <span class="anzahl">eine Antwort</span></p>
+          <label class="haken"><input type="radio" name="offen" value="Offene Sessions zu dem, was bei mir gerade da ist"><span>Offene Sessions zu dem, was bei mir gerade da ist</span></label>
+          <label class="haken"><input type="radio" name="offen" value="Sessions zu bestimmten Themen"><span>Sessions zu bestimmten Themen</span></label>
+          <label class="haken"><input type="radio" name="offen" value="Beides"><span>Beides</span></label>
+        </div>
+
+        <div class="frage" role="group" aria-labelledby="f-interesse" data-frage="Interesse an">
+          <p class="gruppen-titel" id="f-interesse">Ich hätte außerdem Interesse an: <span class="anzahl">mehrere möglich</span></p>
+          <label class="haken"><input type="checkbox" name="interesse" value="Yin Yoga"><span>Yin Yoga</span></label>
+          <label class="haken"><input type="checkbox" name="interesse" value="Sharing Circles"><span>Sharing Circles</span></label>
+          <label class="haken"><input type="checkbox" name="interesse" value="Aufeinander aufbauenden Sessions"><span>Aufeinander aufbauenden Sessions</span></label>
+          <label class="haken haken-sonst"><input type="checkbox" name="interesse" value="Sonstiges" data-sonst="interesse-sonst"><span>Sonstiges:</span></label>
+          <input class="sonst-feld" type="text" id="interesse-sonst" name="interesse-sonst" aria-label="Sonstiges, bitte beschreiben">
+        </div>
+
+        <div class="frage" role="group" aria-labelledby="f-zeit" data-frage="Passende Zeiten">
+          <p class="gruppen-titel" id="f-zeit">Wann passt es Dir am besten? <span class="anzahl">mehrere möglich, deutsche Zeit</span></p>
+          <label class="haken"><input type="checkbox" name="zeit" value="Wochenende vormittags"><span>Wochenende vormittags</span></label>
+          <label class="haken"><input type="checkbox" name="zeit" value="Wochenende nachmittags"><span>Wochenende nachmittags</span></label>
+          <label class="haken"><input type="checkbox" name="zeit" value="Wochenende abends"><span>Wochenende abends</span></label>
+          <label class="haken"><input type="checkbox" name="zeit" value="Unter der Woche vormittags"><span>Unter der Woche vormittags</span></label>
+          <label class="haken"><input type="checkbox" name="zeit" value="Unter der Woche nachmittags"><span>Unter der Woche nachmittags</span></label>
+          <label class="haken"><input type="checkbox" name="zeit" value="Unter der Woche abends"><span>Unter der Woche abends</span></label>
+        </div>
+
+        <div class="frage" role="group" aria-labelledby="f-dauer" data-frage="Länge einer Session">
+          <p class="gruppen-titel" id="f-dauer">Wie lang darf eine Session sein? <span class="anzahl">mehrere möglich</span></p>
+          <label class="haken"><input type="checkbox" name="dauer" value="1 Stunde"><span>1 Stunde</span></label>
+          <label class="haken"><input type="checkbox" name="dauer" value="1,5 Stunden"><span>1,5 Stunden</span></label>
+          <label class="haken"><input type="checkbox" name="dauer" value="2 Stunden"><span>2 Stunden</span></label>
+        </div>
+
+        <div class="frage" role="radiogroup" aria-labelledby="f-termine" data-frage="Termine">
+          <p class="gruppen-titel" id="f-termine">Wie möchtest Du Termine am liebsten? <span class="anzahl">eine Antwort</span></p>
+          <label class="haken"><input type="radio" name="termine" value="Ein fester Termin im Monat"><span>Ein fester Termin im Monat</span></label>
+          <label class="haken"><input type="radio" name="termine" value="Umfragen zu den einzelnen Terminen"><span>Umfragen zu den einzelnen Terminen</span></label>
+          <label class="haken"><input type="radio" name="termine" value="Mir ist beides recht"><span>Mir ist beides recht</span></label>
+        </div>
+
+        <div class="feld">
+          <label for="mitgeben">Gibt es sonst etwas, das Du mir mitgeben möchtest?</label>
+          <textarea id="mitgeben" name="mitgeben" data-frage="Sonst noch etwas"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>E-Mail-Adresse <span class="freiwillig">optional</span></legend>
+        <div class="feld">
+          <label for="email">E-Mail-Adresse</label>
+          <input id="email" name="email" type="email" autocomplete="email" data-frage="E-Mail-Adresse" data-pruefung="email">
+        </div>
+        <div class="haken-liste">
+          <label class="haken"><input type="checkbox" name="newsletter" value="Ja" data-frage="Infos per E-Mail" data-braucht="email"><span>Ich bin einverstanden, per E-Mail über zukünftige Angebote informiert zu werden. (Jederzeit abbestellbar.)</span></label>
+        </div>
+      </fieldset>
+
+      <label class="honig" aria-hidden="true">
+        Bitte leer lassen <input type="text" name="botcheck" tabindex="-1" autocomplete="off">
+      </label>
+
+      <p class="meldung formular-meldung" role="alert" aria-live="assertive"></p>
+      <button class="knopf" type="submit" data-text="Absenden">
+        Absenden
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+
+    <!-- Wird nach erfolgreichem Absenden statt des Formulars gezeigt.
+         Den WhatsApp-Link setzt formular.js aus der Antwort des Google-Skripts ein. -->
+    <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
+      <h1 id="danke-titel">Danke Dir!</h1>
+      <p class="danke-gross">Deine Anmeldung ist bei mir angekommen. <span aria-hidden="true">🤍</span></p>
+      <p>Hier kannst Du der Community jetzt beitreten:</p>
+      <p><a class="knopf" data-danke-link href="#" target="_blank" rel="noopener">Zur Community
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a></p>
+      <p>Du wirst zunächst dem Ankündigungskanal hinzugefügt und kannst dann selbstständig den Gruppen beitreten. Ich bestätige Deinen Beitritt, sobald ich Deine Anmeldung gesehen habe. Das kann ein bis zwei Tage dauern.</p>
+      <p class="danke-gruss">Ich freu mich auf Dich! xx love, Lilly</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="buehne">
+    <div class="fuss-marke">
+      <img src="assets/img/siegel-120.webp" width="46" height="47" alt=""
+           srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="46px">
+      <span>
+        <b>Lilly Stradner</b>
+        <i>Spirit of Body and Breath</i>
+      </span>
+    </div>
+
+    <div class="fuss-reihen">
+      <nav class="fuss-links" aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="agb.html">AGB</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="en.html">English version</a>
+      </nav>
+
+      <!-- 01.12. (Lilly): beide Instagram-Konten verlinkt. Podcast vorerst raus,
+           kommt wieder, wenn er aktuell ist. Links ohne Tracking-Anhang. -->
+      <div class="sozial">
+        <a class="sozial-link" href="https://www.instagram.com/echt.lilly/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.2a1.6 1.6 0 1 1-1.6-1.6 1.6 1.6 0 0 1 1.6 1.6z"/></svg>
+          Instagram DE <span>@echt.lilly</span>
+        </a>
+        <a class="sozial-link" href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.2a1.6 1.6 0 1 1-1.6-1.6 1.6 1.6 0 0 1 1.6 1.6z"/></svg>
+          Instagram EN <span>@thewitchylilly</span>
+        </a>
+      </div>
+    </div>
+
+    <p class="handschrift">Handgebaut in Landsberg am Lech. Keine Cookies, keine Tracker,
+      Schriften liegen auf diesem Server.</p>
+  </div>
+</footer>
+
+<script src="assets/formular.js?v=2026-12-01b" defer></script>
+</body>
+</html>
