@@ -17,9 +17,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… zusammen mit index.html hochzaehlen -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-01b">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-01b">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-01b">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-01c">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-01c">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-01c">
 </head>
 <body class="seite-formular">
 
@@ -49,14 +49,6 @@
 
 <main id="inhalt" class="formular-seite">
   <div class="formular-buehne">
-
-    <section class="community-info" aria-labelledby="info-titel">
-      <p class="plakette">Kostenlos und unverbindlich</p>
-      <h2 id="info-titel">Transformation geschieht nicht allein.</h2>
-      <p>So lange habe ich es alleine versucht, mir eingeredet, ich bräuchte niemanden, alleine geht es mir besser. Dabei war ich tief im Inneren einsam und Verbindung für mich einfach nicht sicher.<br><strong>Heute weiß ich: Verbindung kann wieder sicher werden und ist kein Extra, sondern Teil der Arbeit.</strong></p>
-      <p>Deshalb baue ich eine Community auf, in der wir uns begegnen und gemeinsam an der Arbeit dranbleiben. Sie entsteht gerade, heißt, Du kannst von Anfang an mitgestalten.<br>Los geht’s ganz niederschwellig über WhatsApp: Wir stimmen dort Themen und Termine ab, und je nach Nachfrage entstehen Online-Breathwork- und Somatics-Sessions mit optionalen Sharings.</p>
-      <p class="klein">Kein Spam! Du landest erstmal nur im Ankündigungskanal, dort schreibe nur ich. Ob Du den Austausch-Kanälen beitrittst, entscheidest Du selbst. Die Community ist kostenfrei und unverbindlich. Du zahlst nur für Sessions, zu denen Du Dich anmeldest, und kannst jederzeit selbstständig austreten.</p>
-    </section>
 
     <!-- data-ziel: Web-App-Adresse aus Lillys Google-Skript (kommt nach der Einrichtung).
          data-formular: Name des Formulars, im Google-Skript unter FORMULARE eingetragen. -->
@@ -109,9 +101,11 @@
         </div>
       </fieldset>
 
+      <!-- 01.12. (Lilly): Wünsche aufklappbar, damit man nicht alles durchscrollen muss -->
+      <details class="aufklapp-block">
+        <summary><span><span class="freiwillig">Optional</span>Magst Du mir ein paar Infos zu den Sessions geben? Dann kann ich sie besser für Dich gestalten.</span><span class="format-pfeil" aria-hidden="true"></span></summary>
       <fieldset class="block">
-        <legend>Deine Wünsche für die Sessions <span class="freiwillig">optional</span></legend>
-        <p>Damit ich die Sessions so gestalten kann, dass sie gut für Dich passen.</p>
+        <legend class="sr">Deine Wünsche für die Sessions</legend>
 
         <div class="frage" role="radiogroup" aria-labelledby="f-art" data-frage="Art der Sessions">
           <p class="gruppen-titel" id="f-art">Welche Art von Sessions spricht Dich an? <span class="anzahl">eine Antwort</span></p>
@@ -167,6 +161,7 @@
           <textarea id="mitgeben" name="mitgeben" data-frage="Sonst noch etwas"></textarea>
         </div>
       </fieldset>
+      </details>
 
       <fieldset class="block">
         <legend>E-Mail-Adresse <span class="freiwillig">optional</span></legend>
@@ -199,7 +194,7 @@
       <p><a class="knopf" data-danke-link href="#" target="_blank" rel="noopener">Zur Community
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a></p>
-      <p>Du wirst zunächst dem Ankündigungskanal hinzugefügt und kannst dann selbstständig den Gruppen beitreten. Ich bestätige Deinen Beitritt, sobald ich Deine Anmeldung gesehen habe. Das kann ein bis zwei Tage dauern.</p>
+      <p>Du wirst zunächst dem Ankündigungskanal hinzugefügt und kannst dann selbstständig den Gruppen beitreten. Ich bestätige Deinen Beitritt zeitnah.</p>
       <p class="danke-gruss">Ich freu mich auf Dich! xx love, Lilly</p>
     </section>
 
@@ -244,6 +239,6 @@
   </div>
 </footer>
 
-<script src="assets/formular.js?v=2026-12-01b" defer></script>
+<script src="assets/formular.js?v=2026-12-01c" defer></script>
 </body>
 </html>

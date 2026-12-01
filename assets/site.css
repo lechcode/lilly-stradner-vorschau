@@ -975,3 +975,16 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .danke .knopf{background:#8B0F1E; color:#FBF3EA}
 .danke .knopf:hover{background:#6A0B17}
 .danke-gruss{font-style:italic; margin-top:1.6rem}
+
+/* Aufklappbarer Bereich im Formular (Session-Wünsche, 01.12.) */
+.aufklapp-block{margin:2.4rem 0 0; background:#fff; border:1px solid var(--linie); border-radius:8px}
+.aufklapp-block > summary{
+  display:flex; align-items:center; justify-content:space-between; gap:1rem; cursor:pointer; list-style:none;
+  padding:1rem 1.1rem; font:400 1.02rem/1.45 var(--kopf); color:var(--tinte);
+}
+.aufklapp-block > summary::-webkit-details-marker{display:none}
+.aufklapp-block > summary .freiwillig{display:block; margin-bottom:.25rem; font:600 .72rem/1 var(--kopf); letter-spacing:.14em; text-transform:uppercase; color:var(--bordeaux)}
+.aufklapp-block .format-pfeil{border-color:var(--bordeaux)}
+.aufklapp-block[open] .format-pfeil{transform:translateY(2px) rotate(-135deg)}
+.aufklapp-block > .block{margin:0; padding:0 1.1rem 1.2rem}
+.aufklapp-block .frage .gruppen-titel{margin-top:1.2rem}

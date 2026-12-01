@@ -34,6 +34,8 @@
 
   /* Fehlermeldung direkt am Feld (bzw. am Häkchen) anzeigen */
   function markieren(ziel, nachricht){
+    var zu = ziel.closest('details');
+    if (zu) zu.open = true;               /* Fehler im zugeklappten Bereich sichtbar machen */
     var halter = ziel.closest('.feld, .haken, .frage') || ziel;
     halter.classList.add('fehlerhaft');
     var id = (ziel.id || ziel.name) + '-fehler';
