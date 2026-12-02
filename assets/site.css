@@ -1047,3 +1047,29 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .danke-community h2{font-size:var(--h3); margin:0 0 1rem}
 .unter-frage{margin:.9rem 0 0 1.6rem}
 .danke a:not(.knopf){color:var(--bordeaux)}
+
+/* ── 02.12. (Lilly): neue Texte ─────────────────────────────── */
+.einleitung-klein{max-width:var(--text-breite); margin:.6rem auto 0; font-size:var(--klein); text-align:center; color:inherit; opacity:.85}
+.punkte{margin:0 0 1.4rem; padding-left:1.2rem}
+.punkte li{margin-bottom:.45rem}
+.punkte li::marker{color:#C9A35B}
+.einszueins-mehr{margin-top:2.6rem}
+.einszueins-mehr .gross{margin-top:2rem}
+.arbeit-schluss{margin-top:3.2rem}
+.arbeit-schluss a,.essen-text a{color:var(--bordeaux); text-decoration:underline; text-underline-offset:3px; text-decoration-color:#C9A35B}
+#essen{scroll-margin-top:96px}
+.essen-text .klein{color:var(--tinte-2); margin-top:1.2rem}
+.boden-glut .liste-titel{color:var(--auf-bordeaux)}
+.gruppe-teaser .klein,.offline-teil .klein{font-size:var(--klein); opacity:.85; margin-top:1rem}
+.hinweis a{text-decoration:underline; text-underline-offset:3px}
+
+/* 02.12. (Lilly): keine umlaufenden Rahmen mehr um größere Felder */
+.gruppe-teaser,.nur-deutsch-teaser{border:0}
+.hilfe{border:0}
+.falte{border:0}
+.aufklapp-block{border:0}
+.kennenlernen-block.karte{box-shadow:0 14px 34px #00000026}
+/* Gruppenmentoring-Karte steht jetzt auf Bordeaux: Schrift dunkel halten */
+.boden-glut .gruppe-teaser .marke{color:var(--bordeaux)}
+.boden-glut .gruppe-teaser .liste-titel,.boden-glut .gruppe-teaser h3{color:var(--tinte)}
+.gruppe-teaser .liste-titel{margin:1.2rem 0 .4rem}

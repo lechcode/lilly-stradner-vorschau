@@ -391,3 +391,21 @@
   if (breit.addEventListener) breit.addEventListener('change', planen);
   planen();
 })();
+
+/* ── Aufklappfeld über Link öffnen (02.12.) ──────────────────────────────
+   Menüpunkt „Thema Essen" (#essen) und andere Links auf ein Aufklappfeld:
+   hinspringen und gleich aufklappen. */
+(function(){
+  function aufklappen(hash){
+    if (!hash || hash.length < 2) return;
+    var ziel = document.getElementById(hash.slice(1));
+    var d = ziel && (ziel.matches('details') ? ziel : ziel.querySelector(':scope > details'));
+    if (d) d.open = true;
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a) aufklappen(a.getAttribute('href'));
+  });
+  window.addEventListener('hashchange', function(){ aufklappen(location.hash); });
+  aufklappen(location.hash);
+})();

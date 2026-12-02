@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02g">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02g">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02g">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02i">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02i">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02i">
 </head>
 <body>
 
@@ -103,10 +103,11 @@
   <ol>
     <li><a href="#ueber-mich"><span>01</span> Über mich</a></li>
     <li><a href="#arbeit"><span>02</span> Meine Arbeit</a></li>
+    <li class="unter"><a href="#essen" data-aufklappen><span>2a</span> Thema Essen</a></li>
     <li><a href="#begleitung"><span>03</span> Online</a></li>
     <li class="unter"><a href="#einszueins"><span>3a</span> 1:1-Begleitung</a></li>
-    <li class="unter"><a href="#community"><span>3b</span> Community</a></li>
-    <li class="unter"><a href="#gruppen"><span>3c</span> Gruppenmentoring</a></li>
+    <li class="unter"><a href="#gruppen"><span>3b</span> Gruppenmentoring</a></li>
+    <li class="unter"><a href="#community"><span>3c</span> Community</a></li>
     <li><a href="#offline"><span>04</span> Offline</a></li>
     <li class="unter"><a href="#gruppenangebote"><span>4a</span> Gruppenangebote &amp; Kooperationen</a></li>
     <li class="unter"><a href="#offline-1zu1"><span>4b</span> 1:1-Sessions</a></li>
@@ -179,6 +180,12 @@
     <!-- W12: Trigger-Hinweis vor der Geschichte. -->
     <div class="hinweis reveal">
       <strong>Kurz vorweg:</strong> In diesem Kapitel spreche ich offen über Essstörung, Suizidgedanken und sexuelle Gewalt. Wenn Dir das gerade zu nah geht, springe hier gern direkt zu <a href="#arbeit">meiner Arbeit</a>.
+      <!--nur-de-->
+      Und wenn es Dir gerade akut schlecht geht, findest Du <a href="#hilfe">hier Hilfe und Anlaufstellen</a>.
+      <!--/nur-de-->
+      <!--nur-en
+      And if you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.
+      nur-en-->
     </div>
 
     <div class="kapitel-kopf reveal"><h2>Stell Dir vor, Du wächst in einer augenscheinlich „ganz normalen Familie“ auf.</h2></div>
@@ -299,7 +306,13 @@
 
     <div class="arbeit-auftakt">
       <div class="lese reveal">
-        <p class="szene">Stell Dir vor, Du machst Dir an einem aufregenden Tag zwischendurch Dein Lieblingsgetränk und setzt Dich für einen Moment gemütlich hin.<br>Eine innere Stimme sagt Dir, dafür hättest Du keine Zeit. Du umarmst sie gedanklich, schließt Deine Augen und schenkst Dir einen tiefen Atemzug. Mhhhhhhhhh.<br>Du spürst eine sprudelnde Energie in Deinem Körper, fühlst Dich lebendig, aber dennoch sicher. Es ist aufregend und manchmal herausfordernd, für die Dinge loszugehen, die Dir wichtig sind. Doch gleichzeitig bist Du tief im Vertrauen, dass Du Dich selbst liebevoll durch die Höhen und Tiefen Deines Lebens begleiten kannst. Du bist stolz und dankbar. Du schätzt Deinen Körper und Dein Lebendigsein zutiefst. Und Du freust Dich auf Dein Date mit Dir selbst, das Du Dir für morgen eingeplant hast …</p>
+        <!-- 02.12. (Lilly): Spiegel-Szene, Bild mit Spiegel folgt -->
+        <!--nur-de-->
+        <p class="szene">Du schaust Dir selbst im Spiegel tief in die Augen. Gänsehaut. Du siehst Kraft und Vertrauen. Du siehst Dich selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im Brustraum. Wie sicher Du Dich fühlst. Wie sehr Du Dich selbst magst.<br>Wow, Du kannst kaum glauben, wie sehr Du im Frieden mit Dir selbst bist und Dein Leben genießt.<br>Du nimmst Dich selbst in den Arm, bist dankbar für Deinen Körper und dafür, diese menschliche Erfahrung machen zu dürfen.</p>
+        <!--/nur-de-->
+        <!--nur-en
+        <p class="szene">You look deep into your own eyes in the mirror. Goosebumps. You see strength and trust. You see yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your chest. How safe you feel. How much you like yourself.<br>Wow, you can hardly believe how much at peace you are with yourself and how much you enjoy your life.<br>You wrap your arms around yourself, grateful for your body and for being allowed to have this human experience.</p>
+        nur-en-->
 
         <!-- 30.11. (Lilly): Platzhalter für die Sprachnachricht vorerst entfernt. -->
       </div>
@@ -500,20 +513,53 @@
       </div>
     </div>
 
-    <!-- 02.12. (Lilly): Kennenlern-Ablauf als Baustein, überall gleich. Inhalt steht in gen-en.py (BAUSTEIN_DE) -->
-    <div class="kennenlernen-block karte reveal" id="kennenlernen-schritte">
-      <!--baustein:kennenlernen-->
-      <h3>Lass uns kennenlernen</h3>
-      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
-      <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Check-in-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
-      </ol>
-      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-      <!--/baustein:kennenlernen-->
+    <!-- 02.12. (Lilly): neuer Abschluss von „Meine Arbeit“ mit Essens-Aufklappfeld (#essen, auch im Menü) -->
+    <!--nur-de-->
+    <div class="arbeit-schluss lese reveal">
+      <p>Wenn das für Dich spannend klingt, schau Dir gern meine <a href="#einszueins">1:1-Begleitung</a> an und buch Dir einen Check-in-Call.</p>
+      <p>Du hast ein Thema mit Deinem Essverhalten und Deinem Körper? Dann lies gern hier weiter.</p>
     </div>
-    <p class="mehr-angebot reveal"><a href="#begleitung">Hier erfährst Du mehr über mein Angebot</a></p>
+    <div class="falten reveal" id="essen">
+      <details class="falte">
+        <summary>Wenn Du ein Thema mit dem Essen hast</summary>
+        <div class="inhalt essen-text">
+          <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das niemals Deine Schuld. Du bist nicht schwach. Und mit Dir ist nichts falsch!</p>
+          <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: Das Essen und Dein Körper sind nie das eigentliche Problem. Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
+          <p>Und genau das machen wir auch in meiner 1:1-Begleitung, mit meiner Methode Spirit of Body and Breath.</p>
+          <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen ist nicht das Ziel meiner Arbeit.</p>
+          <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. Das ist Dein Nervensystem, das Dich schützt.</p>
+          <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren. Es darf dauern.</p>
+          <p><b>Meine Devise: Annahme vor Abnahme.</b></p>
+          <p>Ziel meiner Arbeit ist es immer, einen liebevollen Umgang mit Dir selbst zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
+          <p class="klein">Wenn Du gerade mitten in einer akuten Essstörung steckst, ist ärztliche oder therapeutische Begleitung der erste wichtige Schritt. Meine Arbeit ersetzt keine Therapie und keinen Arztbesuch, kann aber gut zusätzlich oder im Anschluss funktionieren. Sprich mich im Check-in-Call gern darauf an, dann schauen wir gemeinsam darauf. Wenn es Dir gerade akut schlecht geht, findest Du <a href="#hilfe">hier Hilfe und Anlaufstellen</a>.</p>
+          <p>Wenn dieser Ansatz für Dich stimmig klingt, schau Dir meine <a href="#einszueins">1:1-Begleitung</a> an und lass uns kennenlernen!</p>
+        </div>
+      </details>
+    </div>
+    <!--/nur-de-->
+    <!--nur-en
+    <div class="arbeit-schluss lese reveal">
+      <p>If this sounds exciting to you, have a look at my <a href="#einszueins">1:1 journey</a> and book a check-in call.</p>
+      <p>Do you struggle with food and your body? Then read on here.</p>
+    </div>
+    <div class="falten reveal" id="essen">
+      <details class="falte">
+        <summary>If you struggle with food</summary>
+        <div class="inhalt essen-text">
+          <p>First things first: if you’re struggling with your body and your eating, it is never your fault. You are not weak. And there is nothing wrong with you!</p>
+          <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: food and your body are never the real problem. They are an expression of something underneath. And that’s exactly what we can look at and transform.</p>
+          <p>That’s what we do in my 1:1 journey, with my method Spirit of Body and Breath.</p>
+          <p>At the same time, let me be really clear: getting rid of food or losing weight as fast as possible is not the goal of my work.</p>
+          <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. This is your nervous system protecting you.</p>
+          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first. It’s allowed to take time.</p>
+          <p><b>My motto: acceptance before weight loss.</b></p>
+          <p>The goal of my work is always to develop a loving relationship with yourself, and to learn to navigate towards your goals step by step, from a healthy intention.</p>
+          <p class="klein">If you’re in the middle of an acute eating disorder right now, medical or therapeutic support is the first important step. My work doesn’t replace therapy or a doctor, but it can work well alongside or afterwards. Feel free to bring it up in our check-in call and we’ll look at it together. If you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.</p>
+          <p>If this approach feels right to you, have a look at my <a href="#einszueins">1:1 journey</a> and let’s get to know each other!</p>
+        </div>
+      </details>
+    </div>
+    nur-en-->
   </div>
 </section>
 
@@ -524,7 +570,12 @@
   <div class="buehne">
     <div class="kapitel-kopf reveal">
       <p class="marke">03 — Online-Begleitungen</p>
-      <h2 class="lang">Meine Online-Begleitungen erstrecken sich über einen längeren Zeitraum und richten sich an Menschen, die wirklich etwas verändern wollen.</h2>
+      <!--nur-de-->
+      <p class="einleitung-klein">Meine Online-Begleitungen gehen über einen längeren Zeitraum und sind für Menschen, die wirklich etwas verändern wollen.</p>
+      <!--/nur-de-->
+      <!--nur-en
+      <p class="einleitung-klein">My online journeys run over a longer period and are for people who truly want to change something.</p>
+      nur-en-->
     </div>
     <div class="lese reveal">
       <p>Es geht darum umzusetzen, auszuprobieren, zu fühlen, Dich selbst zu erfahren.<br>Meine Arbeit ist nicht für Dich, wenn Du Dich berieseln lassen möchtest, auf der Suche nach einem „Quick Fix“ bist oder gerettet werden möchtest.</p>
@@ -537,10 +588,30 @@
     <div class="paar gedreht" id="einszueins">
       <div class="reveal">
         <p class="marke">03a — 1:1-Prozessbegleitung</p>
-        <p>Meine 1:1-Prozessbegleitung ist perfekt für Dich, wenn Du Dich entscheidest, Dich selbst endlich wirklich ernst zu nehmen.</p>
-        <p>In regelmäßigen Online-Sessions via Zoom gehen wir anhand meiner Methode „Spirit of Body and Breath“ Deine Themen ganzheitlich an. (<a href="#methode">siehe hier</a>)<br>Zwischen den Sessions bin ich via WhatsApp für Dich da und wir checken regelmäßig miteinander ein.</p>
-        <p>Es gibt zusätzliche Materialien wie Audiotrainings, aufgezeichnete Sessions, Workbooks und andere Aufgaben. Wichtig ist hier: Es gibt kein allgemeines Schema X, das Du durchläufst. Wir erforschen gemeinsam, was Du genau brauchst und in welchem Tempo.</p>
-        <p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen Raum zu kreieren, in dem Du Dich wahrhaftig gesehen fühlst und in dem ausnahmslos alles da sein darf. Genau hier liegt oft schon ein riesiger Teil der Transformation.</p>
+        <!--nur-de-->
+        <p>In meiner 1:1-Begleitung bin ich am nächsten an Dir dran. Gemeinsam schauen wir intensiv auf Deine Themen und gehen Schritt für Schritt in Deine Transformation. Meine Methode Spirit of Body and Breath gibt den Rahmen, alles andere passt sich ganz individuell an Dich und Deine Bedürfnisse an.</p>
+        <p class="liste-titel"><strong>Im Überblick</strong></p>
+        <ul class="punkte">
+          <li>3 oder 5 Monate</li>
+          <li>Regelmäßige Sessions über Zoom</li>
+          <li>Darunter eine ausführliche Analyse-Session: Anhand Deiner Geschichte erstellen wir Deine Innere Landkarte, einen Überblick über Deine Muster und Zusammenhänge.</li>
+          <li>WhatsApp-Begleitung zwischen den Sessions</li>
+          <li>Weiterführende Materialien: Audios, Videos, Worksheets</li>
+          <li>Während der Begleitung kostenloser Zugang zu allen Sessions der Online-Community</li>
+        </ul>
+        <!--/nur-de-->
+        <!--nur-en
+        <p>In my 1:1 journey I’m closest to you. Together we take a deep look at your themes and move step by step into your transformation. My method Spirit of Body and Breath provides the frame, everything else is tailored to you and your needs.</p>
+        <p class="liste-titel"><strong>At a glance</strong></p>
+        <ul class="punkte">
+          <li>3 or 5 months</li>
+          <li>Regular sessions via Zoom</li>
+          <li>Including an in-depth analysis session: based on your story, we create your Inner Map, an overview of your patterns and how they connect.</li>
+          <li>WhatsApp support between sessions</li>
+          <li>Additional materials: audios, videos, worksheets</li>
+          <li>During the journey: free access to all sessions of my online community (currently in German)</li>
+        </ul>
+        nur-en-->
       </div>
 
       <figure class="bild reveal">
@@ -554,6 +625,61 @@
         </picture>
       </figure>
     </div>
+
+    <!--nur-de-->
+    <div class="einszueins-mehr lese reveal">
+      <p class="liste-titel"><strong>Vielleicht erkennst Du Dich hier wieder:</strong></p>
+      <ul class="punkte">
+        <li>Du hast eine sehr laute innere Kritikerin, die Dir sagt, dass Du nie genug bist und nie etwas richtig machst.</li>
+        <li>Du bist ständig gestresst und hast das Gefühl, nur zu funktionieren und zu überleben.</li>
+        <li>Du lehnst Deinen Körper ab und fühlst Dich unwohl mit Deinem Essverhalten.</li>
+        <li>Du machst es allen recht und bist Dir selbst am wenigsten wichtig.</li>
+        <li>Du bist schnell überfordert oder getriggert, oder Du hast das Gefühl, Dich gar nicht zu spüren.</li>
+        <li>Du bist müde und antriebslos und hast das Gefühl, Dein Leben gar nicht so richtig zu leben.</li>
+        <li>Du hast das Gefühl, gar nicht so richtig Du selbst zu sein.</li>
+        <li>Du hast schon einiges verstanden, aber die Umsetzung klappt nicht. Du weißt es, aber Du fühlst es nicht.</li>
+        <li>Du hast schon viel ausprobiert, Bücher, Podcasts, vielleicht Therapie. Und trotzdem sitzt da noch etwas.</li>
+      </ul>
+      <p>Wenn Du Dich in einem, mehreren oder ganz anderen Punkten wiedererkennst und ehrlich hinschauen und wirklich etwas verändern willst, dann ist meine Begleitung für Dich.</p>
+      <p>Ich arbeite mit Menschen, die endlich ehrlich zu sich sein wollen, die bereit sind zu spüren, auch wenn es unangenehm wird, und die das Ganze wirklich umsetzen und verkörpern wollen. (Natürlich immer im eigenen Tempo.)</p>
+      <p class="liste-titel"><strong>Diese Begleitung ist nicht für Dich, wenn Du</strong></p>
+      <ul class="punkte">
+        <li>Dich berieseln lassen möchtest</li>
+        <li>nach einem Quick Fix suchst</li>
+        <li>im Kopf bleiben willst, ohne umzusetzen</li>
+        <li>gerettet werden willst</li>
+      </ul>
+      <p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen Raum zu schaffen, in dem Du Dich wirklich gesehen fühlst und in dem ausnahmslos alles da sein darf. Genau hier beginnt oft schon ein großer Teil der Transformation.</p>
+      <p>Wenn sich das für Dich stimmig anfühlt, lass uns ganz entspannt und unverbindlich kennenlernen.</p>
+    </div>
+    <!--/nur-de-->
+    <!--nur-en
+    <div class="einszueins-mehr lese reveal">
+      <p class="liste-titel"><strong>Maybe you recognise yourself here:</strong></p>
+      <ul class="punkte">
+        <li>You have a very loud inner critic telling you you’re never enough and never get anything right.</li>
+        <li>You’re constantly stressed and feel like you’re just functioning and surviving.</li>
+        <li>You reject your body and feel uncomfortable with your eating.</li>
+        <li>You please everyone and put yourself last.</li>
+        <li>You get overwhelmed or triggered quickly, or you feel like you can’t feel yourself at all.</li>
+        <li>You’re tired and unmotivated and feel like you’re not really living your life.</li>
+        <li>You feel like you’re not really yourself.</li>
+        <li>You’ve already understood a lot, but putting it into practice doesn’t work. You know it, but you don’t feel it.</li>
+        <li>You’ve already tried a lot: books, podcasts, maybe therapy. And still something is stuck.</li>
+      </ul>
+      <p>If you recognise yourself in one, several or completely different points and want to look honestly and truly change something, this journey is for you.</p>
+      <p>I work with people who finally want to be honest with themselves, who are ready to feel even when it gets uncomfortable, and who really want to put it into practice and embody it. (Always at your own pace, of course.)</p>
+      <p class="liste-titel"><strong>This journey is not for you if you</strong></p>
+      <ul class="punkte">
+        <li>just want to be passively inspired</li>
+        <li>are looking for a quick fix</li>
+        <li>want to stay in your head without putting things into practice</li>
+        <li>want to be rescued</li>
+      </ul>
+      <p class="gross">What I ask of myself is to create a space with you where you feel truly seen and where absolutely everything is allowed to be there. This is often where a big part of the transformation begins.</p>
+      <p>If this feels right to you, let’s get to know each other, relaxed and with no strings attached.</p>
+    </div>
+    nur-en-->
 
     <!-- Kennenlern-Ablauf (Baustein, siehe gen-en.py) -->
     <div class="kennenlernen-block karte reveal">
@@ -569,10 +695,45 @@
       <!--/baustein:kennenlernen-->
     </div>
 
-    <div class="hinweis reveal">
-      <strong>Für wen das nicht das Richtige ist:</strong> Ich bin keine Therapeutin und mache keine Psychotherapie. Wenn Du gerade in einer akuten Krise steckst, in einer psychischen Erkrankung, die Behandlung braucht, oder in einer akuten Essstörung, bist Du bei einer Ärztin oder einem Psychotherapeuten besser aufgehoben. Sag mir das gern im Gespräch — ich bin da ehrlich zu Dir.
-    </div>
 
+
+    <!--nur-de-->
+    <!-- 03b · Gruppenmentoring (02.12.: steht jetzt vor der Community, am Ende von 03).
+         Auf Englisch steht die Kurzfassung (nur-en), die bleibt unverändert. -->
+    <div class="gruppe-teaser reveal" id="gruppen">
+      <p class="marke">03b — Gruppenmentoring</p>
+      <h3>Gruppenmentoring „Verkörpert Unperfekt“ 2.0</h3>
+      <p>Eine tiefe Reise für Frauen, die endlich mehr sie selbst sein wollen. Nicht allein, sondern in Verbindung.</p>
+      <p>Von der Wurzel bis nach oben, hin zu innerer Sicherheit, Selbstwert und Verkörperung. Unperfekt, dafür echt. Mit somatischer Arbeit, Breathwork, Schwesternschaft und vielem mehr.</p>
+      <p class="liste-titel"><strong>Im Überblick</strong></p>
+      <ul class="community-liste">
+        <li>13 Wochen</li>
+        <li>Intime Kleingruppe</li>
+        <li>Wöchentliche Live-Sessions mit somatischer Arbeit und Breathwork (die Praxis wird aufgezeichnet, die Austauschrunden bleiben privat)</li>
+        <li>Wöchentliche Inhalte, Impulse und Übungen</li>
+        <li>WhatsApp-Gruppe für Austausch und Verbindung</li>
+        <li>Optional: 1:1-Upgrade</li>
+      </ul>
+      <p>Wann die nächste Runde startet, steht noch nicht fest. Trag Dich auf die Warteliste ein, dann erfährst Du es als Erste. Und wenn Du magst, gestaltest Du mit. Ich freu mich sehr auf Dich!</p>
+      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="warteliste-gruppenmentoring.html">Warteliste
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a></p>
+      <p class="klein">Offen für alle Frauen und FLINTA*.</p>
+    </div>
+    <!--/nur-de-->
+    <!--nur-en
+    <div class="gruppe-teaser reveal" id="gruppen">
+      <p class="marke">03b — Group journey</p>
+      <h3>Verkörpert Unperfekt</h3>
+      <p class="teaser-unterzeile">My online group journey (embodied, imperfect). So far only in German.</p>
+      <p>13 weeks online in a small, intimate group. Step by step through the body, from the roots upwards, with somatic work and breathwork. Every week there are impulses and practices for your everyday life, a live session and a group to share with.<br>
+        <span class="teaser-betont">You don’t have to walk this path alone. Safety grows in connection.</span></p>
+      <p>Right now this journey only exists in German. If you feel drawn to it, join the waitlist. As soon as there is an English round, you will be part of it from the very beginning and the first to hear about it.</p>
+      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="english-offers.html?auswahl=i-gruppe">Join the waitlist
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a></p>
+    </div>
+    nur-en-->
   </div>
 </section>
 
@@ -582,7 +743,7 @@
      nur auf Deutsch; die englische Seite zeigt je eine Kurzfassung (nur-en). -->
 <section id="community">
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">03b — Online-Community</p></div>
+    <div class="kapitel-kopf reveal"><p class="marke">03c — Online-Community</p></div>
     <!--nur-de-->
     <div class="paar gedreht">
       <div class="reveal">
@@ -637,39 +798,6 @@
     </div>
     nur-en-->
 
-    <!--nur-de-->
-    <!-- 03c · Gruppenmentoring (deutsche Fassung). Steht seit 20.11. nach der
-         Community. Auf Englisch steht stattdessen die Kurzfassung (nur-en).
-         20.11. (Lilly): bewusst kleiner, ruhiger Teaser statt Hauptangebot.
-         Warteliste-Link folgt (Formular kommt spaeter). -->
-    <div class="gruppe-teaser reveal" id="gruppen">
-      <p class="marke">03c — Gruppenmentoring</p>
-      <h3>Verkörpert Unperfekt</h3>
-      <p class="teaser-unterzeile">Mein Gruppenmentoring geht in die nächste Runde.</p>
-      <p>Stell Dir vor, Du bist ganz bei Dir. Du vertraust Dir, fühlst Dich sicher in Deinem Körper und nimmst Dich an, mit all Deinen Seiten.<br>
-        <span class="teaser-betont">Nicht perfekt. Verkörpert unperfekt.</span></p>
-      <p>Diesem Gefühl gehen wir gemeinsam entgegen: 13 Wochen online in einer kleinen, intimen Gruppe. Schritt für Schritt durch den Körper, von den Wurzeln bis nach oben, mit somatischer Arbeit und Breathwork.<br>
-        Denn diesen Weg musst Du nicht allein gehen. Sicherheit wächst in Verbindung.<br>
-        Jede Woche gibt es Impulse und Übungen für Deinen Alltag, eine Live-Session und eine Gruppe zum Austauschen.</p>
-      <p>Wann die nächste Runde startet, steht noch nicht fest. Wenn Du Lust hast, trag Dich ganz unverbindlich auf die Warteliste ein. Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir. Und Du kannst mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden.</p>
-      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="warteliste-gruppenmentoring.html">Auf die Warteliste
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a></p>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="gruppe-teaser reveal" id="gruppen">
-      <p class="marke">03c — Group journey</p>
-      <h3>Verkörpert Unperfekt</h3>
-      <p class="teaser-unterzeile">My online group journey (embodied, imperfect). So far only in German.</p>
-      <p>13 weeks online in a small, intimate group. Step by step through the body, from the roots upwards, with somatic work and breathwork. Every week there are impulses and practices for your everyday life, a live session and a group to share with.<br>
-        <span class="teaser-betont">You don’t have to walk this path alone. Safety grows in connection.</span></p>
-      <p>Right now this journey only exists in German. If you feel drawn to it, join the waitlist. As soon as there is an English round, you will be part of it from the very beginning and the first to hear about it.</p>
-      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="english-offers.html?auswahl=i-gruppe">Join the waitlist
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a></p>
-    </div>
-    nur-en-->
   </div>
 </section>
 
@@ -742,8 +870,12 @@
     <div class="offline-teil reveal" id="offline-1zu1">
       <p class="marke">04b — 1:1-Sessions</p>
       <div class="lese">
-        <p>Wenn wir länger am selben Ort sind, begleite ich Dich gerne über mehrere Sessions vor Ort. Mit somatischer Arbeit, Breathwork oder beidem, gerne auch in Kombination mit einer Online-Begleitung. Einzelne 1:1-Sessions sind natürlich auch möglich.</p>
-        <p><a class="knopf" href="#kontakt" data-thema="1:1-Session">1:1-Session anfragen
+        <p>Als Einzelsession, im Paket mit mehreren Sessions oder als Teil einer längeren Online-Begleitung.</p>
+        <p>Mit meiner Methode Spirit of Body and Breath als Rahmen halte ich Dir in Präsenz einen kraftvollen, sicheren Raum. Hier kannst Du Dir, Deinem Körper und Deinen Themen tief begegnen.</p>
+        <p>Vor Ort kann ich Dich auch über Berührung und körperliche Unterstützung in Deinem Prozess begleiten, natürlich immer nur mit Deinem Einverständnis. Sowohl mit der somatischen als auch mit der Atemarbeit können wir offline richtig viel bewegen.</p>
+        <p>Dabei bleibst Du immer in Kontrolle und entscheidest über Grenzen und Tempo.</p>
+        <p>Wenn Du Interesse hast, schick mir einfach eine Anfrage. Dann schauen wir gemeinsam, wann, wie und wo wir das möglich machen.</p>
+        <p><a class="knopf" href="#kontakt" data-thema="1:1-Session">Anfrage
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
       </div>
@@ -753,12 +885,13 @@
       <p class="marke">04c — Retreat</p>
       <div class="lese">
         <p class="plakette">In Planung</p>
-        <p>Offline in Verbindung zu gehen und uns gegenseitig wirklich in Präsenz zu spüren, ist noch mal etwas ganz anderes. Deshalb habe ich vor, ein Retreat zu hosten.</p>
-        <p>Ein Retreat ist für mich kein reines Wellness-Programm. Natürlich gibt es Zeit zum Entspannen, Runterkommen, Fühlen und einfach Sein. Und gleichzeitig machen wir die Arbeit gemeinsam, in Verbindung. Ein Raum, den wir zusammen vor Ort halten, ist dafür unglaublich kraftvoll.</p>
-        <p>Wann, wo und wie genau, steht noch nicht fest. Wenn Du Interesse hast, trag Dich ganz unverbindlich ein. Ich melde mich bei Dir, und Du kannst bei Zeit, Ort und Rahmen mitentscheiden.</p>
-        <p><a class="knopf" href="warteliste-retreat.html">Interesse am Retreat melden
+        <p>Yeiiii, ich plane mein erstes Retreat! Das wird magisch. Eine Reise zurück zu Dir. Ein Raum für tiefe Selbsterfahrung, echte Verbindung und Schwesternschaft.</p>
+        <p>Ort und Zeitraum stehen noch nicht fest. Trag Dich auf die Warteliste ein, dann erfährst Du es als Erste. Und wenn Du magst, gestaltest Du mit.</p>
+        <p>Ich freu mich riesig auf Dich!</p>
+        <p><a class="knopf" href="warteliste-retreat.html">Warteliste
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
+        <p class="klein">Offen für alle Frauen und FLINTA*.</p>
       </div>
     </div>
     <!--/nur-de-->
@@ -824,8 +957,12 @@
     <div class="offline-teil reveal" id="offline-1zu1">
       <p class="marke">04b — 1:1 sessions</p>
       <div class="lese">
-        <p>If we are in the same place for a while, I would love to accompany you through several sessions in person. With somatic work, breathwork or both, and if you like, combined with an online journey. Single 1:1 sessions are possible too.</p>
-        <p><a class="knopf" href="#kontakt" data-thema="1:1 session">Ask about a 1:1 session
+        <p>As a single session, a package of several sessions, or as part of a longer online journey.</p>
+        <p>With my method Spirit of Body and Breath as the frame, I hold a powerful, safe space for you in person, where you can meet yourself, your body and your themes deeply.</p>
+        <p>In person I can also support your process through touch and physical guidance, of course only ever with your consent. With both somatic work and breathwork, we can move so much in person.</p>
+        <p>You always stay in control and decide on boundaries and pace.</p>
+        <p>If you’re interested, just send me a request and we’ll figure out together when, how and where we can make it happen.</p>
+        <p><a class="knopf" href="#kontakt" data-thema="1:1 session">Request
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
       </div>
@@ -850,7 +987,7 @@
 
 <!-- ══════════ HILFE ══════════
      Ruhig und eigenstaendig, aber sichtbar — nicht im Kleingedruckten. -->
-<section class="hilfe-kapitel">
+<section class="hilfe-kapitel" id="hilfe">
   <div class="buehne">
     <div class="hilfe reveal">
       <h3>Wenn es gerade akut ist</h3>
@@ -859,7 +996,14 @@
         <li><b>Telefonseelsorge</b> — <a href="tel:08001110111">0800 111 0 111</a> und <a href="tel:08001110222">0800 111 0 222</a>, kostenlos, Tag und Nacht</li>
         <li><b>Bundesweites Info-Telefon Depression</b> — <a href="tel:08003344533">0800 33 44 533</a></li>
         <li><b>Essstörungen</b> — Beratung der BZgA: <a href="tel:022189920411">0221 89 20 411</a></li>
+        <!--nur-de-->
         <li>Im Notfall: <b>112</b> oder die nächste psychiatrische Klinik</li>
+        <li>Du bist nicht in Deutschland? Auf <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> findest Du kostenlose, vertrauliche Hilfsangebote in Deinem Land.</li>
+        <!--/nur-de-->
+        <!--nur-en
+        <li>Outside Germany: On <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> you’ll find free, confidential helplines in your country, also for eating and body image.</li>
+        <li>In an emergency: call your local emergency number (for example 112 in the EU and India, 911 in the US) or go to the nearest hospital.</li>
+        nur-en-->
       </ul>
     </div>
   </div>
@@ -967,6 +1111,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-12-02g" defer></script>
+<script src="assets/site.js?v=2026-12-02i" defer></script>
 </body>
 </html>

@@ -44,8 +44,8 @@ BAUSTEIN_EN = """      <h3>Let’s get to know each other</h3>
       <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book a check-in call SVG</a></p>""".replace("SVG", '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 _neu, _n = re.subn(r"(<!--baustein:kennenlernen-->\n).*?([ \t]*<!--/baustein:kennenlernen-->)",
                    lambda m: m.group(1) + BAUSTEIN_DE + "\n" + m.group(2), quelle, flags=re.S)
-if _n < 3:
-    sys.exit(f"ABBRUCH: erwartet mind. 3 Kennenlern-Bausteine in index.html, gefunden {_n}")
+if _n < 2:
+    sys.exit(f"ABBRUCH: erwartet mind. 2 Kennenlern-Bausteine in index.html, gefunden {_n}")
 if _neu != quelle:
     (W / "index.html").write_text(_neu, encoding="utf-8")
     quelle = _neu
@@ -121,7 +121,8 @@ PAARE = [
     ('<span>01</span> Über mich</a>', '<span>01</span> About me</a>'),
     ('<span>02</span> Meine Arbeit</a>', '<span>02</span> My work</a>'),
     ('<span>3a</span> 1:1-Begleitung</a>', '<span>3a</span> 1:1 journey</a>'),
-    ('<span>3c</span> Gruppenmentoring</a>', '<span>3c</span> Group journey</a>'),
+    ('<span>3b</span> Gruppenmentoring</a>', '<span>3b</span> Group journey</a>'),
+    ('<span>2a</span> Thema Essen</a>', '<span>2a</span> Food &amp; body</a>'),
     ('<span>4a</span> Gruppenangebote &amp; Kooperationen</a>', '<span>4a</span> Group offerings &amp; collaborations</a>'),
     ('<span>4b</span> 1:1-Sessions</a>', '<span>4b</span> 1:1 sessions</a>'),
     ('<span>→</span> Kontakt &amp; Kennenlerncall</a>',
@@ -214,8 +215,6 @@ PAARE = [
 
     # ── 02 · Meine Arbeit ────────────────────────────────────────────────
     ('<p class="marke">02 — Meine Arbeit</p>', '<p class="marke">02 — My work</p>'),
-    ('<p class="szene">Stell Dir vor, Du machst Dir an einem aufregenden Tag zwischendurch Dein Lieblingsgetränk und setzt Dich für einen Moment gemütlich hin.<br>Eine innere Stimme sagt Dir, dafür hättest Du keine Zeit. Du umarmst sie gedanklich, schließt Deine Augen und schenkst Dir einen tiefen Atemzug. Mhhhhhhhhh.<br>Du spürst eine sprudelnde Energie in Deinem Körper, fühlst Dich lebendig, aber dennoch sicher. Es ist aufregend und manchmal herausfordernd, für die Dinge loszugehen, die Dir wichtig sind. Doch gleichzeitig bist Du tief im Vertrauen, dass Du Dich selbst liebevoll durch die Höhen und Tiefen Deines Lebens begleiten kannst. Du bist stolz und dankbar. Du schätzt Deinen Körper und Dein Lebendigsein zutiefst. Und Du freust Dich auf Dein Date mit Dir selbst, das Du Dir für morgen eingeplant hast …</p>',
-     '<p class="szene">Imagine, it’s a very exciting day in your life. You make yourself your favourite drink and sit down comfortably for a moment.<br>An inner voice tells you that you have no time for this. You hug it in your mind, close your eyes and give yourself a deep breath. Mhhhhhhhhh.<br>You feel a bubbling energy in your body, you feel alive and yet safe. It is exciting and sometimes challenging to go for the things that matter to you. But at the same time you trust deeply that you can lovingly accompany yourself through the highs and lows of your life. You are proud and grateful. You appreciate your body and being alive deeply.</p>'),
     ('<li class="l1">Körper &amp; Nervensystem</li>', '<li class="l1">Body &amp; nervous system</li>'),
     ('<li class="l2">Somatische Aufarbeitung</li>', '<li class="l2">Somatic processing</li>'),
     ('<li class="l3">Systembewusstsein</li>', '<li class="l3">Systemic awareness</li>'),
@@ -283,32 +282,19 @@ PAARE = [
     ('    <div class="werdegang reveal" id="werdegang">\n      <div class="lese">\n        <h3>Mein Weg</h3>\n        <p class="weg-einleitung">Seit Anfang 2024 begleite ich Menschen und halte Räume. Das hat mich auf meinem Weg zu dieser Arbeit geprägt:</p>\n        <ul class="weg-liste">\n          <li><b>Coachings und Kurse für meine eigene Entwicklung</b><span>Lernen, vor allem über Erfahrung. Denn jeder Weg beginnt bei uns selbst.</span></li>\n          <li><b>Studium Internationale Beziehungen, Hochschule Rhein-Waal</b><span>Ein tiefes Verständnis dafür, wie sehr uns die Systeme prägen, in denen wir leben.</span></li>\n          <li><b>Reisen in andere Länder und Kulturen</b><span>Die Erfahrung, dass Leben auch ganz anders gehen kann, als wir es im Westen gewohnt sind.</span></li>\n          <li><b>Praktikum als Coachin und Beraterin bei Soul Food, Jackie Freitag</b><span>Erste Erfahrungen als Begleitung, selbst begleitet und im Team.</span></li>\n          <li><b>200 Stunden Multi-Style Yoga und Yin Yoga, Bhagsu Yoga Institute, Indien</b><span>Der Beginn meiner tiefen Reise in den Körper.</span></li>\n          <li><b>Reiki Grad 1, 2a und 2b, Bhagsu Yoga Institute, Indien</b><span>Die energetische und spirituelle Ebene.</span></li>\n          <li class="betont"><b>Ausbildung zur traumainformierten Embodiment-Coachin, Soma Akademie (online)</b><span>Ganzheitliche somatische Arbeit, fundiertes Wissen über das Nervensystem und das Halten von Online-Räumen.</span></li>\n          <li class="betont"><b>Conscious Connected Breathwork Facilitator, Evolution of Breath (300 Stunden, vor Ort in Indien)</b><span>Räume, Sessions und Begleitungen vor Ort halten. Die Kraft des Atems.</span></li>\n        </ul>\n        <p class="weg-schluss">Durch all das ist meine Arbeit heute kein typisches Coaching, sondern eine Reise zurück zu Dir.</p>\n      </div>\n    </div>',
      '    <div class="werdegang reveal" id="werdegang">\n      <div class="lese">\n        <h3>My path</h3>\n        <p class="weg-einleitung">Since early 2024 I have been guiding people and holding space. This is what shaped me on the way to my work:</p>\n        <ul class="weg-liste">\n          <li><b>Various coachings and courses for my own growth</b><span>Learning, above all through experience. Because every path starts with ourselves.</span></li>\n          <li><b>Studies in International Relations, Rhine-Waal University of Applied Sciences</b><span>A deep understanding of how much we are shaped by the systems we live in.</span></li>\n          <li><b>Travelling to other countries and cultures</b><span>Experiencing that life can work completely differently from what we are used to in our part of the world.</span></li>\n          <li><b>Internship as a coach and consultant at Soul Food, Jackie Freitag</b><span>First experiences of coaching others, being coached myself and working in a team.</span></li>\n          <li><b>200 hours of Multi-Style Yoga and Yin Yoga, Bhagsu Yoga Institute, India</b><span>The start of my deep journey into the body.</span></li>\n          <li><b>Reiki levels 1, 2a and 2b, Bhagsu Yoga Institute, India</b><span>The energetic and spiritual level.</span></li>\n          <li class="betont"><b>Training as a trauma-informed embodiment coach, Soma Akademie (online)</b><span>Holistic somatic work, solid knowledge of the nervous system and holding online spaces.</span></li>\n          <li class="betont"><b>Conscious Connected Breathwork Facilitator, Evolution of Breath (300 hours, in person in India)</b><span>Holding spaces, sessions and journeys in person. The power of the breath.</span></li>\n        </ul>\n        <p class="weg-schluss">Through all of this, my work today isn’t typical coaching, but a journey back to yourself.</p>\n      </div>\n    </div>'),
     # Link unter „Lass uns kennenlernen“ in „Meine Arbeit“
-    ('<a href="#begleitung">Hier erfährst Du mehr über mein Angebot</a>', '<a href="#begleitung">Find out more about my offers here</a>'),
 
     # ── 03 · Online-Begleitungen ─────────────────────────────────────────
     ('<p class="marke">03 — Online-Begleitungen</p>', '<p class="marke">03 — Online journeys</p>'),
-    ('Meine Online-Begleitungen erstrecken sich über einen längeren Zeitraum und richten sich an Menschen, die wirklich etwas verändern wollen.',
-     'My online journeys run over a longer period and are for people who truly want to transform.'),
     ('<p>Es geht darum umzusetzen, auszuprobieren, zu fühlen, Dich selbst zu erfahren.<br>Meine Arbeit ist nicht für Dich, wenn Du Dich berieseln lassen möchtest, auf der Suche nach einem „Quick Fix“ bist oder gerettet werden möchtest.</p>',
      '<p>It is about putting things into practice, trying things out, feeling, experiencing yourself.<br>My work is not for you if you want to be passively entertained, are looking for a “quick fix” or want to be rescued.</p>'),
     ('<blockquote>„Ich will mich meinem Shit stellen. Und ich wünsche mir einen Raum, der mich dabei hält.“</blockquote>',
      '<blockquote>“I want to face my shit. And I want a space that holds me while I do.”</blockquote>'),
     ('<p class="marke">03a — 1:1-Prozessbegleitung</p>', '<p class="marke">03a — 1:1 somatic process journey</p>'),
-    ('<p>Meine 1:1-Prozessbegleitung ist perfekt für Dich, wenn Du Dich entscheidest, Dich selbst endlich wirklich ernst zu nehmen.</p>',
-     '<p>My 1:1 process journey is perfect for you if you decide to finally take yourself seriously.</p>'),
-    ('<p>In regelmäßigen Online-Sessions via Zoom gehen wir anhand meiner Methode „Spirit of Body and Breath“ Deine Themen ganzheitlich an. (<a href="#methode">siehe hier</a>)<br>Zwischen den Sessions bin ich via WhatsApp für Dich da und wir checken regelmäßig miteinander ein.</p>',
-     '<p>In regular online sessions via Zoom we approach your themes holistically, based on my method “Spirit of Body and Breath” (<a href="#methode">see here</a>).<br>Between sessions I am there for you on WhatsApp, and we check in with each other regularly.</p>'),
-    ('<p>Es gibt zusätzliche Materialien wie Audiotrainings, aufgezeichnete Sessions, Workbooks und andere Aufgaben. Wichtig ist hier: Es gibt kein allgemeines Schema X, das Du durchläufst. Wir erforschen gemeinsam, was Du genau brauchst und in welchem Tempo.</p>',
-     '<p>There are additional materials such as audio trainings, recorded sessions, workbooks and other exercises. What matters here: there is no one-size-fits-all scheme you are put through. Together we explore what exactly you need and at what pace.</p>'),
-    ('<p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen Raum zu kreieren, in dem Du Dich wahrhaftig gesehen fühlst und in dem ausnahmslos alles da sein darf. Genau hier liegt oft schon ein riesiger Teil der Transformation.</p>',
-     '<p class="gross">What I ask of myself is to create a space with you in which you feel truly seen and in which absolutely everything is allowed to be there. This alone is often a huge part of the transformation.</p>'),
     ('alt="Laptop mit laufender Online-Session, daneben eine brennende Kerze."',
      'alt="Laptop with an online session running, a lit candle beside it."'),
-    ('<strong>Für wen das nicht das Richtige ist:</strong> Ich bin keine Therapeutin und mache keine Psychotherapie. Wenn Du gerade in einer akuten Krise steckst, in einer psychischen Erkrankung, die Behandlung braucht, oder in einer akuten Essstörung, bist Du bei einer Ärztin oder einem Psychotherapeuten besser aufgehoben. Sag mir das gern im Gespräch — ich bin da ehrlich zu Dir.',
-     '<strong>Who this is not right for:</strong> I am not a therapist and I do not offer psychotherapy. If you are in an acute crisis, living with a mental illness that needs treatment, or in an acute eating disorder, a doctor or psychotherapist is the better place for you. Feel free to tell me in our call — I will be honest with you.'),
 
     # ── 04 · Community ───────────────────────────────────────────────────
-    ('<p class="marke">03b — Online-Community</p>', '<p class="marke">03b — Online community</p>'),
+    ('<p class="marke">03c — Online-Community</p>', '<p class="marke">03c — Online community</p>'),
 
     # ── 04 · Offline: steht seit 20.11. getrennt auf Deutsch (nur-de) und Englisch (nur-en) in index.html
 
@@ -320,8 +306,6 @@ PAARE = [
      '<li><b>Telefonseelsorge</b> (crisis line) — <a href="tel:08001110111">0800 111 0 111</a> and <a href="tel:08001110222">0800 111 0 222</a>, free, day and night</li>'),
     ('<li><b>Bundesweites Info-Telefon Depression</b>', '<li><b>National depression helpline</b>'),
     ('<li><b>Essstörungen</b> — Beratung der BZgA:', '<li><b>Eating disorders</b> — BZgA counselling:'),
-    ('<li>Im Notfall: <b>112</b> oder die nächste psychiatrische Klinik</li>',
-     '<li>In an emergency: <b>112</b> or the nearest psychiatric hospital</li>'),
 
     # ── Kontakt ──────────────────────────────────────────────────────────
     ('<p class="marke">Kontakt &amp; Kennenlerncall</p>', '<p class="marke">Contact &amp; introductory call</p>'),
