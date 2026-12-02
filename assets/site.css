@@ -1144,3 +1144,133 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
   .abschnitt-nav{bottom:max(1rem, env(safe-area-inset-bottom)); right:.7rem}
   .abschnitt-nav button{width:40px; height:40px}
 }
+
+/* ══ Großer Website-Check ═════════════════════════════════════════════ */
+/* Abschnitte abwechselnd hell und dunkel */
+.boden-creme{background:var(--creme)}
+.boden-rosa{background:var(--bordeaux-zart)}
+.boden-rosa .hinweis,.boden-rosa .weiter-text{background:#FBF3EA}
+#essen .falte{background:var(--bordeaux-zart)}
+
+/* Cremefarbene Boxen auf Dunkelrot (3a, 4a, 4b, 4c) */
+.box,.boden-glut .offline-teil{
+  background:var(--creme); color:var(--tinte); border-radius:12px;
+  padding:clamp(1.4rem,4vw,2.6rem); margin:clamp(2rem,4vw,3rem) auto 0; max-width:64rem;
+  box-shadow:0 18px 40px #00000033; scroll-margin-top:84px;
+}
+.box > .paar{margin-top:0}
+.box .marke,.boden-glut .offline-teil .marke{color:var(--bordeaux)}
+.box .liste-titel,.box h3,.box h4,.box .gross,.boden-glut .offline-teil h3{color:var(--tinte)}
+.box a:not(.knopf),.boden-glut .offline-teil a:not(.knopf){color:var(--bordeaux)}
+.box .knopf,.boden-glut .offline-teil .knopf{background:var(--bordeaux); color:#fff}
+.box .knopf:hover,.boden-glut .offline-teil .knopf:hover{background:var(--bordeaux-tief)}
+.box .bild img{box-shadow:0 12px 28px #2b1a1726}
+.box .kennenlernen-block.karte{box-shadow:0 10px 26px #2b1a171f; background:#FBF3EA}
+.boden-glut .offline-teil{max-width:52rem}
+.boden-glut .offline-teil .lese{max-width:none}
+.boden-glut .offline-teil .plakette{background:var(--wald-zart); color:var(--wald)}
+/* Formate in der hellen Box */
+.boden-glut .offline-teil .format{background:#EFE5D6}
+.boden-glut .offline-teil .format summary{color:var(--tinte)}
+.boden-glut .offline-teil .format-label{color:var(--bordeaux)}
+.boden-glut .offline-teil .format-dauer{color:#8A6A2E}
+.boden-glut .offline-teil .format-hinweis{color:var(--tinte-2); opacity:1}
+.boden-glut .offline-teil .format-pfeil{border-color:var(--bordeaux)}
+.boden-glut .offline-teil .format-text{color:var(--tinte-2)}
+.boden-glut .offline-teil .format summary:focus-visible{background:#2b1a170d}
+
+/* FLINTA-Zeilen: klein, kursiv, grau */
+.flinta,.format-text.flinta{font-size:var(--klein); font-style:italic; color:var(--tinte-2); opacity:1; margin-top:.8rem}
+.boden-glut .flinta{color:var(--tinte-2)}
+
+/* 03 Einstieg */
+.einstieg-gross{max-width:46rem; margin:0 auto; text-align:center; font:400 clamp(1.15rem,1.9vw,1.45rem)/1.5 var(--leib); color:var(--auf-bordeaux)}
+.einstieg-gross strong{color:#fff}
+.einstieg-gross a{color:var(--auf-bordeaux); text-decoration:underline; text-underline-offset:3px; text-decoration-color:#C9A35B}
+
+/* 01: rot gesetzter Satz */
+.rot-satz{color:#8B0F1E; font-weight:600}
+/* 3a Zwischenüberschrift */
+.zwischen{font-size:var(--h4, 1.15rem); margin:2rem 0 .6rem; color:var(--bordeaux)}
+.schritte-zusatz{font-style:italic; color:var(--tinte-2); margin:-.6rem 0 1.6rem}
+
+/* Andock-Zeile mit Knopf im Text */
+.andock{text-align:center; margin:2.4rem auto 0; max-width:40rem}
+.andock-frage{font:400 clamp(1.05rem,1.6vw,1.2rem)/1.4 var(--kopf); margin:0 0 .9rem}
+.andock-knopf{justify-content:center}
+.box .andock{margin-top:1.8rem; text-align:left}
+
+/* Startseite: Fotos am Handy auf gleicher Höhe */
+@media (max-width:1023.98px){ .dipt figure:last-child{margin-top:0} }
+.dipt figcaption{letter-spacing:0; font-style:italic; line-height:1.3}
+
+/* Skala */
+.skala{background:var(--creme); border-radius:12px; padding:clamp(1rem,2.5vw,1.6rem) 0 0; margin:0 0 clamp(1.4rem,3vw,2rem); max-width:34rem}
+.skala p{margin:0}
+.skala-zitat{font-style:italic; color:var(--tinte-2); margin-bottom:.5rem !important}
+.skala-kennst{font:600 var(--klein)/1.2 var(--kopf); letter-spacing:.14em; text-transform:uppercase; color:var(--bordeaux); margin-bottom:.35rem !important}
+.skala-frage{font:400 clamp(1.25rem,2.1vw,1.6rem)/1.3 var(--kopf); color:var(--tinte); margin-bottom:.35rem !important}
+.skala-legende{font-size:var(--klein); color:var(--tinte-2); margin-bottom:.9rem !important}
+.skala-regler{position:relative; padding:0 11px}
+.skala input[type=range]{
+  --wert:50%;
+  -webkit-appearance:none; appearance:none; width:100%; height:8px; border-radius:999px; margin:10px 0;
+  background:linear-gradient(to right, #8B0F1E var(--wert), #E9D9C6 var(--wert)); outline:none; cursor:pointer;
+}
+.skala input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; width:26px; height:26px; border-radius:50%; background:#8B0F1E; border:3px solid #fff; box-shadow:0 2px 8px #2b1a1740}
+.skala input[type=range]::-moz-range-thumb{width:22px; height:22px; border-radius:50%; background:#8B0F1E; border:3px solid #fff; box-shadow:0 2px 8px #2b1a1740}
+.skala input[type=range]:focus-visible{outline:3px solid #8B0F1E; outline-offset:6px}
+.skala-zahlen{display:flex; justify-content:space-between; margin:0 -11px}
+.skala-zahl{width:22px; height:30px; padding:0; border:0; background:none; cursor:pointer; font:600 .85rem/1 var(--kopf); color:var(--tinte-2); border-radius:6px}
+.skala-zahl.an{color:#fff; background:#8B0F1E}
+@media (max-width:600px){ .skala-zahl{width:26px; height:34px; font-size:.95rem} }
+.skala-aktion{display:flex; align-items:center; gap:1rem; margin-top:1rem !important; flex-wrap:wrap}
+.skala-anzeige{font:400 2.2rem/1 var(--kopf); color:#8B0F1E; min-width:2.2ch; text-align:center}
+.skala-knopf{min-height:46px; padding:.7rem 1.4rem}
+.skala-antwort > div{margin-top:1.1rem; padding:1rem 1.2rem; background:#FBF3EA; border-radius:10px; border-left:3px solid #C9A35B}
+.skala-antwort p + p{margin-top:.8rem}
+.skala-antwort .knopf{min-height:44px; padding:.65rem 1.3rem}
+.skala-hilfe{font-size:var(--klein); color:var(--tinte-2)}
+.skala-hilfe a{color:#8B0F1E}
+@media (min-width:1024px){
+  .hero-gitter{grid-template-areas:"title ." "photos quote" "skala ." "text ." "cta ."; grid-template-rows:auto auto auto auto auto}
+  .hero .skala{grid-area:skala; justify-self:center; width:100%; max-width:42rem; margin:1rem var(--vor-linie) .4rem 0; padding-top:.4rem}
+  .hero .skala .skala-frage{font-size:1.35rem}
+  .hero .skala-zitat,.hero .skala-kennst{display:inline; margin-right:.5rem !important}
+  .hero .skala-kennst{display:inline-block}
+}
+@media (min-width:900px) and (max-width:1023.98px){
+  .hero-gitter{grid-template-areas:". bilder" "titel bilder" "skala bilder" "kern bilder" "absatz bilder" "zeile bilder" "wege bilder" ". bilder"}
+  .hero .skala{grid-area:skala}
+}
+
+/* 02: kleines Modell am Handy neben der Liste */
+@media (max-width:859.98px){
+  .methode-mini{order:0; max-width:none; display:grid; grid-template-columns:34% minmax(0,1fr); column-gap:1rem; align-items:center; justify-self:stretch}
+  .methode-mini svg{grid-row:1 / span 2}
+  .methode-mini figcaption{text-align:left; margin-top:0}
+  .methode-mini .legende{justify-items:start; margin-top:.4rem}
+}
+/* großes Modell: Schnittfelder etwas kleiner */
+.venn [data-feld="12"] text,.venn [data-feld="13"] text,.venn [data-feld="23"] text{font-size:14px}
+@media (max-width:600px){ .venn [data-feld="12"] text,.venn [data-feld="13"] text,.venn [data-feld="23"] text{font-size:14.5px} }
+/* 2a: Pfeil senkrecht mittig, Titel darf zweizeilig sein */
+#essen .falte summary{flex-wrap:nowrap; align-items:center}
+#essen .falte summary::after{transform:rotate(45deg); align-self:center}
+#essen .falte[open] summary::after{transform:rotate(-135deg)}
+.skala input[type=range]{height:8px; min-height:0; padding:0; border:0; box-shadow:none; font:inherit}
+@media (min-width:1024px){
+  .hero .skala{display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:1.4rem; align-items:end}
+  .hero .skala > p,.hero .skala .skala-antwort{grid-column:1 / -1}
+  .hero .skala .skala-regler{grid-column:1}
+  .hero .skala .skala-aktion{grid-column:2; margin:0 0 .35rem !important}
+  .hero .skala-anzeige{font-size:1.8rem}
+}
+/* Einstieg 02: eine durchgehende Linie statt einzelner Stücke */
+.szene{margin-bottom:0; padding-bottom:1.1em}
+.szene:last-of-type{padding-bottom:0}
+.andock{margin-bottom:2.8rem}
+.box .andock{margin-bottom:0}
+/* Unterzeile ist jetzt länger: darf am Handy zweizeilig sein */
+.zeile{white-space:normal; font-size:min(.82rem, 3.3vw); line-height:1.45; text-wrap:balance}
+.rot-satz{font-weight:inherit}

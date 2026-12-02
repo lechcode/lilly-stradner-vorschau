@@ -7,15 +7,15 @@
 
 <!-- ENTFERNEN, sobald Impressum + Datenschutz vollstaendig sind und Lilly freigegeben hat -->
 
-<title>Somatische Prozessbegleitung &amp; Atemarbeit | Lilly Stradner</title>
-<meta name="description" content="Lilly Stradner begleitet Menschen hin zu einer liebevollen Beziehung zu sich selbst und ihrem Körper — mit somatischer Arbeit, Nervensystemarbeit und Atemarbeit. Unverbindlicher Kennenlerncall.">
+<title>Lilly Stradner | Traumainformierte somatische Prozessbegleitung &amp; Breathwork</title>
+<meta name="description" content="Lilly Stradner, traumainformierte somatische Prozessbegleitung. Für eine gesunde, liebevolle Beziehung zu Dir selbst und Deinem Körper. Mit somatischer Arbeit und Breathwork, online und vor Ort. Unverbindlicher Check-in-Call.">
 <link rel="canonical" href="https://lillystradner.de/">
 <link rel="alternate" hreflang="de" href="https://lillystradner.de/">
 <link rel="alternate" hreflang="en" href="https://lillystradner.de/en.html">
 <link rel="alternate" hreflang="x-default" href="https://lillystradner.de/">
 
 <meta property="og:title" content="Lilly Stradner · Spirit of Body and Breath">
-<meta property="og:description" content="Somatische Prozessbegleitung &amp; Atemarbeit. Transformation ist möglich.">
+<meta property="og:description" content="Lilly Stradner, traumainformierte somatische Prozessbegleitung. Für eine gesunde, liebevolle Beziehung zu Dir selbst und Deinem Körper. Mit somatischer Arbeit und Breathwork, online und vor Ort. Unverbindlicher Check-in-Call.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <!-- Vorschau-URL, NICHT die spaetere Kundendomain -->
@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02m">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02m">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02m">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02p">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02p">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02p">
 </head>
 <body>
 
@@ -92,7 +92,7 @@
 <nav class="rail" aria-label="Kapitel">
   <a href="#ueber-mich"  data-titel="Über mich"><span class="sr">Über mich</span></a>
   <a href="#arbeit"      data-titel="Meine Arbeit"><span class="sr">Meine Arbeit</span></a>
-  <a href="#begleitung"  data-titel="Online-Begleitungen"><span class="sr">Online-Begleitungen</span></a>
+  <a href="#begleitung"  data-titel="Online-Angebote"><span class="sr">Online-Angebote</span></a>
   <a href="#community"   data-titel="Online-Community"><span class="sr">Online-Community</span></a>
   <a href="#offline"     data-titel="Offline &amp; Kooperationen"><span class="sr">Offline &amp; Kooperationen</span></a>
   <a href="#kontakt"     data-titel="Kontakt"><span class="sr">Kontakt</span></a>
@@ -130,9 +130,6 @@
        mittig. Handy: Ueberschrift, Grundlage, Fotos, Zitat, Absatz, Zeile, Knoepfe. -->
   <div class="buehne hero-gitter">
     <h1>Transformation ist möglich.</h1>
-
-    <p class="grundlage">Und die Grundlage dafür:<br> eine gesunde und liebevolle Beziehung zu Dir selbst. <span class="herz" aria-hidden="true">❤</span></p>
-
     <div class="dipt">
       <figure>
         <picture>
@@ -144,7 +141,7 @@
              alt="Lilly vor zehn Jahren in einer Höhle: weißes Shirt, Haare hochgesteckt, vorsichtiges Lächeln.">
         </picture>
         <!-- Jahreszahl aus den Aufnahmedaten der Dateien — Lilly bestaetigen lassen -->
-        <figcaption>2016</figcaption>
+        <figcaption>Ich, ungefähr bei einer 2</figcaption>
       </figure>
       <figure>
         <picture>
@@ -152,15 +149,53 @@
                width="440" height="616" fetchpriority="high"
              alt="Lilly heute lachend vor einer roten Wand: gemustertes Top, tätowierter Arm, offenes Lächeln.">
         </picture>
-        <figcaption>2026</figcaption>
+        <figcaption>Ich heute: zwischen 9 und 10</figcaption>
       </figure>
     </div>
 
-    <p class="kern">Jahrelang habe ich mich und meinen Körper gehasst. Heute weiß ich:<br> <em>Wir waren nie das wirkliche Problem!</em></p>
-    <p class="hero-absatz">Genau deshalb ist es meine Mission, Dich <strong>zurück zu Dir</strong> zu begleiten: in eine tiefe, liebevolle Verbindung mit Dir und Deinem Körper, in der Du Dich <strong>sicher fühlst und Dir vertraust</strong>. Damit von hier aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
+    <!-- Großer Website-Check: interaktive Skala. Die Zahl wird nirgends gespeichert oder gesendet. -->
+    <!--nur-de-->
+    <div class="skala" id="skala">
+      <p class="skala-zitat">„Ich weiß doch eigentlich, dass ich gut genug bin. Warum fühle ich es nicht?“</p>
+      <p class="skala-kennst">Kennst Du das?</p>
+      <p class="skala-frage" id="skala-frage">Sag mal ehrlich: Wie sehr magst Du Dich gerade selbst?</p>
+      <p class="skala-legende" id="skala-legende">0 = gar nicht · 10 = zu 100&nbsp;%</p>
+      <div class="skala-regler">
+        <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
+        <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
+      </div>
+      <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">Das ist meine Zahl</button></p>
+      <div class="skala-antwort" aria-live="polite">
+        <div data-bereich="hoch" hidden><p>Wow, ich feier Dich! Und falls es morgen mal eine 6 ist: Auch das darf sein. Wir fühlen uns nicht jeden Tag gleich.</p></div>
+        <div data-bereich="mitte" hidden><p>Danke, dass Du so ehrlich mit Dir bist. Mit Deiner Zahl ist nichts falsch, sie zeigt nur, wo Du gerade stehst. Und genau das ist meine Mission: Dich näher zu Dir zu begleiten. Nicht zu einer perfekten 10. Sondern zu Dir.</p><p><a class="knopf" href="#kontakt">Lass uns kennenlernen</a></p></div>
+        <div data-bereich="tief" hidden><p>Danke, dass Du so ehrlich mit Dir bist. Mit Deiner Zahl ist nichts falsch, sie zeigt nur, wo Du gerade stehst. Und genau das ist meine Mission: Dich näher zu Dir zu begleiten. Nicht zu einer perfekten 10. Sondern zu Dir.</p><p><a class="knopf" href="#kontakt">Lass uns kennenlernen</a></p><p class="skala-hilfe">Wenn es Dir gerade richtig schwer geht: Hier findest Du sofort <a href="#hilfe">Hilfe und Anlaufstellen</a>.</p></div>
+      </div>
+    </div>
+    <!--/nur-de-->
+    <!--nur-en
+    <div class="skala" id="skala">
+      <p class="skala-zitat">“I know I’m good enough. So why don’t I feel it?”</p>
+      <p class="skala-kennst">Sound familiar?</p>
+      <p class="skala-frage" id="skala-frage">Be honest: how much do you like yourself right now?</p>
+      <p class="skala-legende" id="skala-legende">0 = not at all · 10 = 100&nbsp;%</p>
+      <div class="skala-regler">
+        <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
+        <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
+      </div>
+      <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">That’s my number</button></p>
+      <div class="skala-antwort" aria-live="polite">
+        <div data-bereich="hoch" hidden><p>Wow, I celebrate you! And if it’s a 6 tomorrow: that’s okay too. We don’t feel the same every day.</p></div>
+        <div data-bereich="mitte" hidden><p>Thank you for being so honest with yourself. There’s nothing wrong with your number, it just shows where you are right now. And that’s exactly my mission: to guide you closer to yourself. Not to a perfect 10. To you.</p><p><a class="knopf" href="#kontakt">Let’s get to know each other</a></p></div>
+        <div data-bereich="tief" hidden><p>Thank you for being so honest with yourself. There’s nothing wrong with your number, it just shows where you are right now. And that’s exactly my mission: to guide you closer to yourself. Not to a perfect 10. To you.</p><p><a class="knopf" href="#kontakt">Let’s get to know each other</a></p><p class="skala-hilfe">If things feel really hard right now: here you can find <a href="#hilfe">help and support</a> straight away.</p></div>
+      </div>
+    </div>
+    nur-en-->
+
+    <p class="kern">Jahrelang habe ich mich und meinen Körper gehasst. Heute weiß ich:<br> <em>Wir waren nie das wirkliche Problem.</em></p>
+    <p class="hero-absatz">Online- und später Offline-Räume haben mich genau da rausgeholt. Deshalb ist es heute meine Mission, Dich ebenso <strong>zurück zu Dir</strong> zu begleiten: in eine tiefe, liebevolle Verbindung mit Dir und Deinem Körper, in der Du Dich <strong>sicher fühlst und Dir vertraust</strong>. Denn das ist das Fundament, von dem aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
 
     <!-- Runde 2: ohne Strich davor, „&" statt Punkt, am Handy in EINER Zeile. -->
-    <p class="zeile">Somatische Prozessbegleitung &amp; Atemarbeit</p>
+    <p class="zeile">Traumainformierte somatische Prozessbegleitung &amp; Breathwork</p>
 
     <div class="hero-wege">
       <a class="weiter-runter" href="#ueber-mich" aria-label="Weiter zu Über mich"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -171,9 +206,9 @@
 
 <!-- ══════════ 01 · ÜBER MICH ══════════
      Text 1:1 aus Lillys PDF (Runde 2). -->
-<section id="ueber-mich">
+<section id="ueber-mich" class="boden-rosa">
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">01 — Über mich und meine Geschichte</p></div>
+    <div class="kapitel-kopf reveal"><p class="marke">01 · Über mich und meine Geschichte</p></div>
 
     <!-- W12: Trigger-Hinweis vor der Geschichte. -->
     <div class="hinweis reveal">
@@ -191,7 +226,7 @@
     <div class="lese reveal">
       <p>Haus, Garten, Schule, Urlaub.<br>Doch trotzdem <strong>hasst Du Dich selbst abgrundtief</strong>, seitdem Du denken kannst.<br>Du kannst nicht anders, als ständig zu essen, <strong>schämst Dich für Deinen Körper</strong> und verstehst einfach nicht, warum Du so viel schlimmer bist als alle anderen.</p>
 
-      <p class="satz-gross">That’s the story of my life.</p>
+      <p class="satz-gross">The story of my life.</p>
 
       <p>Trotz einer eigentlich schönen Kindheit hat schon immer „irgendetwas mit mir nicht gestimmt“. Fressanfälle. Mein Gewicht. Die Angst, aufzufallen. Depressive Phasen und Zeiten, in denen ich mir selbst weh tue und nicht mehr leben will. Drogen, emotionale Abhängigkeiten und der Zwang, mich selbst immer weiter zu optimieren.<br>Das alles <strong>unter dem Deckmantel einer Essstörung</strong>, für die ich mich selbst verurteile.</p>
     </div>
@@ -201,8 +236,8 @@
     </figure>
 
     <div class="lese reveal">
-      <p><strong>Eine der größten Lügen</strong>, die uns unsere Gesellschaft erzählt und auch ich mir lange erzählt habe.<br><span class="beiseite">(Ich habe über 50 kg abgenommen und war trotzdem nicht glücklich. ;) )</span></p>
-      <p class="markiert">Heute weiß ich: Ob Betäubung, Kontrolle, Rückzug oder Ablenkung: Egal zu welcher Überlebensstrategie wir greifen, es sind <strong>intelligente Mechanismen von unserem System</strong>, die uns helfen, mit Dingen klarzukommen.</p>
+      <p><strong>Eine der größten Lügen</strong>, die uns unsere Gesellschaft erzählt und die auch ich mir lange erzählt habe:<br><span class="rot-satz">Ich habe über 50 kg abgenommen und war trotzdem nicht glücklich.</span></p>
+      <p class="markiert">Heute weiß ich: Ob Betäubung, Kontrolle, Rückzug oder Ablenkung, egal, zu welcher Überlebensstrategie wir greifen, es sind <strong>intelligente Mechanismen unseres Systems</strong>, die uns helfen zu überleben.</p>
     </div>
 
     <!-- Runde 2: Bilderreihe. Vier Phasen, gleiches Format, auch am Handy in
@@ -238,17 +273,16 @@
           <span>Hautstraffung &amp; Selbstoptimierung</span>
         </li>
       </ol>
-      <figcaption>Egal welche Schutzstrategie: Am Ende ist es immer unser System, das einen Weg findet zu überleben.</figcaption>
     </figure>
 
     <div class="lese reveal">
       <p>All das bedeutet nicht, dass mit uns etwas nicht stimmt, sondern dass wir <strong>hinschauen dürfen</strong>, was dahinter eigentlich unsere Aufmerksamkeit braucht.</p>
 
-      <p>Das musste ich allerdings erst schmerzhaft lernen.<br><strong>Mein Kartenhaus bricht in sich zusammen</strong>, als mein Papa, die einzig wirklich sichere Person in meinem Leben, viel zu früh aus dem Nichts stirbt. †</p>
+      <p>Das muss ich allerdings erst schmerzhaft lernen.<br><strong>Mein Kartenhaus bricht in sich zusammen</strong>, als mein Papa, die einzig wirklich sichere Person in meinem Leben, viel zu früh aus dem Nichts stirbt. †</p>
 
       <p>Doch gleichzeitig bricht in diesem schlimmsten Schmerz auch etwas auf.<br>Tief unter dieser Trauer beginnt ein Anteil zu rufen: <strong>„Hier steckt noch mehr dahinter.“</strong><br>Zunächst ganz leise, doch ich folge ihm.</p>
 
-      <p><strong>Ich beginne, mich selbst kennenzulernen</strong>, zu spüren. Reise. Coachings, Energiearbeit, eine Yogaausbildung. Mein erstes Praktikum im Coaching-Bereich.</p>
+      <p><strong>Ich beginne, mich selbst kennenzulernen</strong>, zu spüren. Reisen, Coachings, Energiearbeit, eine Yogaausbildung, mein erstes Praktikum im Coaching-Bereich.</p>
 
       <p>Vieles ändert sich zum Positiven. Schnell sogar.<br>Doch gleichzeitig spüre ich: Irgendetwas sitzt da noch. <strong>Ich nehme mich immer noch nicht ganz an.</strong></p>
     </div>
@@ -258,26 +292,27 @@
     </figure>
 
     <div class="lese reveal">
-      <p>Deshalb entscheide ich mich für eine Ausbildung zur traumainformierten Embodiment-Coachin. Ich lerne alles über somatische Arbeit, das Nervensystem und darüber, Raum für andere und mich selbst zu halten.<br>Und tatsächlich: Nach fünf Wochen täglicher somatischer Arbeit mit mir selbst offenbart sich mir <strong>das letzte große Puzzleteil</strong>.</p>
+      <p>Deshalb entscheide ich mich für eine Ausbildung zur traumainformierten Embodiment-Coachin.<br>Und tatsächlich: Nach fünf Wochen täglicher Körperarbeit mit mir selbst offenbart sich mir <strong>das letzte große Puzzleteil</strong>.</p>
 
       <!-- HIER: Dieser Absatz laesst sich in einem Stueck entfernen oder vertiefen.
            Wie tief Lillys Geschichte oeffentlich steht, entscheidet sie selbst. -->
-      <p>Nach über 20 Jahren erinnere ich mich daran, dass ein Mann mich im Alter von fünf Jahren vergewaltigt hat.</p>
+      <p><strong>Nach über 20 Jahren erinnere ich mich daran, dass ein Mann mich im Alter von fünf Jahren vergewaltigt hat.</strong></p>
 
       <p>Zunächst Schock, Zweifel, Unsicherheit.<br>Und dennoch die tiefe Gewissheit: <strong>Jetzt macht auf einmal alles Sinn.</strong></p>
 
-      <p>Ich nehme mich der vermutlich lebenslangen Aufgabe an, dies aufzuarbeiten. Suche mir erneut Unterstützung. Lerne, darüber zu sprechen. Mich zu zeigen. Zu fühlen, was da ist, ohne wegzulaufen.</p>
+      <p>Ich nehme mich der Aufgabe an, suche mir erneut Unterstützung, lerne, darüber zu sprechen, mich zu zeigen und zu fühlen, was da ist, ohne wegzulaufen.</p>
 
-      <p>Mit Erfolg. Heute habe ich selbst in schwierigen Zeiten tief verinnerlicht, <strong class="glut-text">dass ich liebevoll zu mir selbst bleiben darf.</strong></p>
-      <p>Mein Leben aus dieser gesunden Beziehung zu mir und meinem Körper heraus zu gestalten, fühlt sich komplett anders an.</p>
+      <p>Schritt für Schritt. Und heute weiß ich, auch in schwierigen Zeiten, tief in mir: <strong class="glut-text">Ich darf liebevoll zu mir selbst bleiben.</strong> Ich habe einen tief verankerten Selbstwert und bin dankbar für meinen Körper. Denn seit ich weiß, was mir passiert ist, weiß ich mit jeder Zelle: Alles, was mein Körper getan hat und heute tut, hat einen Grund. Und es ist okay.</p>
+      <p>Seitdem gestalte ich mein Leben aus dieser gesunden Beziehung zu mir und meinem Körper heraus und kann manchmal kaum glauben, wie viel Fülle dadurch entsteht.</p>
 
-      <p>Und mit dieser liebevollen Beziehung zu mir selbst verstehe ich, dass mir die Vergewaltigung vor allem eins genommen hat: <strong>echte Verbindung zu anderen Menschen</strong>.<br>Wahrhaftig gesehen und gefühlt zu werden, war für mein System lebensgefährlich geworden. Ich hatte eine Mauer gebaut, um Menschen immer auf sicherem Abstand zu halten.</p>
+      <p>Außerdem habe ich verstanden, dass mir die Vergewaltigung vor allem eins genommen hat: <strong>echte Verbindung</strong>.<br>Wahrhaftig gesehen und gefühlt zu werden, war für mein System lebensgefährlich geworden. Ich hatte eine Mauer gebaut, um Menschen immer auf sicherem Abstand zu halten. Ich war nie wirklich ich selbst.</p>
 
       <p>Dieser Kernangst stelle ich mich in meinem Breathwork Teacher Training vor Ort und lerne:</p>
       <p class="satz-gross">Gesehen werden kann heute sicher sein.</p>
 
-      <p><strong>Das verändert mein Leben komplett.</strong> Mit der Kraft des Atems gehe ich noch tiefer, durch generationales Trauma und Schichten, die älter sind als meine eigene Geschichte.</p>
-      <p>Heute glaube ich fest daran, dass genau das <strong>der Sinn des Lebens</strong> ist: uns selbst zu erforschen, die Schichten unserer Prägungen abzulegen und die Essenz unserer Seele auf diesen Planeten zu bringen.</p>
+      <p><strong>Das verändert mein Leben komplett.</strong> Mit der Kraft des Atems gehe ich noch tiefer, durch generationale Traumata und Schichten, die älter sind als meine eigene Geschichte.</p>
+      <p>Heute glaube ich fest daran, dass in unseren tiefsten Schmerzen oft auch unsere größten Geschenke liegen. Und dass genau das <strong>der Sinn des Lebens</strong> ist: uns selbst zu erforschen, uns weiterzuentwickeln, die Schichten unserer Prägungen abzulegen und die Essenz unserer Seele auf diesen Planeten zu bringen.</p>
+      <p>Daraus ist meine Mission entstanden: auch Dich zurück in Deine eigene Wahrheit zu begleiten.</p>
 
       <p>Du siehst, neben verschiedenen Ausbildungen prägt mich vor allem meine eigene Erfahrung.<br>Und genau darum geht es auch in meiner Arbeit: Vor allem begleite ich Dich und halte <strong>Raum für Deine eigene Selbsterfahrung</strong> und Dein Erforschen.</p>
     </div>
@@ -295,18 +330,24 @@
 
 
 <!-- ══════════ 02 · MEINE ARBEIT ══════════ -->
-<section id="arbeit" class="boden-zart">
+<section id="arbeit" class="boden-creme">
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">02 — Meine Arbeit</p></div>
+    <div class="kapitel-kopf reveal"><p class="marke">02 · Meine Arbeit</p></div>
 
     <div class="arbeit-auftakt">
       <div class="lese reveal">
-        <!-- 02.12. (Lilly): Spiegel-Szene, Bild mit Spiegel folgt -->
+        <!-- Großer Website-Check: neuer Einstieg (Spiegel-Foto folgt später) -->
         <!--nur-de-->
-        <p class="szene">Du schaust Dir selbst im Spiegel tief in die Augen.&nbsp;Gänsehaut.<br>Du siehst <strong>Kraft und Vertrauen</strong>. Du siehst Dich&nbsp;selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im&nbsp;Brustraum.<br>Wie <strong>sicher</strong> Du Dich fühlst. Wie sehr Du <strong>Dich selbst magst</strong>.<br>Wow, Du kannst kaum glauben, wie sehr Du <strong>im Frieden mit Dir selbst</strong> bist und Dein Leben&nbsp;genießt.<br>Du nimmst Dich selbst in den Arm, bist <strong>dankbar für Deinen Körper</strong> und dafür, diese menschliche Erfahrung machen zu&nbsp;dürfen.</p>
+        <p class="szene">Vielleicht schaust Du morgens beim Zähneputzen lieber schnell am Spiegel vorbei. Oder greifst vor dem Kleiderschrank am Ende doch wieder zum weiten&nbsp;Oberteil.</p>
+        <p class="szene">Und jetzt stell Dir vor: Du schaust Dir selbst im Spiegel tief in die Augen.&nbsp;Gänsehaut.<br>Du siehst <strong>Kraft und Vertrauen</strong>. Du siehst Dich&nbsp;selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im&nbsp;Brustraum.<br>Wie <strong>sicher</strong> Du Dich fühlst. Wie sehr Du <strong>Dich selbst magst</strong>.<br>Du nimmst Dich selbst in den Arm, bist <strong>dankbar für Deinen Körper</strong> und dafür, diese menschliche Erfahrung machen zu&nbsp;dürfen.</p>
+        <p class="szene">Und nein, das heißt nicht, dass nie wieder etwas hochkommt. Es passiert trotzdem etwas, das Dich früher komplett aus der Bahn geworfen hätte. Aber Du merkst: Halt, stopp. Das ist gerade eine Spirale, in die ich reinrutsche. Und sie ist nicht wahr. Es gibt Gründe dafür, und die darf ich mir anschauen. Aber <strong>ich bin nicht das Problem. Ich kann mich halten.</strong></p>
+        <p class="szene">Ohne dass Du dafür irgendetwas im Außen&nbsp;brauchst.</p>
         <!--/nur-de-->
         <!--nur-en
-        <p class="szene">You look deep into your own eyes in the mirror.&nbsp;Goosebumps.<br>You see <strong>strength and trust</strong>. You see&nbsp;yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your&nbsp;chest.<br>How <strong>safe</strong> you feel. How much you <strong>like yourself</strong>.<br>Wow, you can hardly believe how much <strong>at peace with yourself</strong> you are and how much you enjoy your&nbsp;life.<br>You wrap your arms around yourself, <strong>grateful for your body</strong> and for being allowed to have this human&nbsp;experience.</p>
+        <p class="szene">Maybe in the morning, brushing your teeth, you’d rather walk past the mirror quickly. Or in front of your wardrobe you end up reaching for the baggy top&nbsp;again.</p>
+        <p class="szene">And now imagine: you look deep into your own eyes in the mirror.&nbsp;Goosebumps.<br>You see <strong>strength and trust</strong>. You see&nbsp;yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your&nbsp;chest.<br>How <strong>safe</strong> you feel. How much you <strong>like yourself</strong>.<br>You wrap your arms around yourself, <strong>grateful for your body</strong> and for being allowed to have this human&nbsp;experience.</p>
+        <p class="szene">And no, that doesn’t mean nothing ever comes up again. Something still happens that would have completely thrown you off before. But you notice: wait, stop. This is a spiral I’m slipping into. And it isn’t true. There are reasons for it, and I’m allowed to look at them. But <strong>I am not the problem. I can hold myself.</strong></p>
+        <p class="szene">Without needing anything outside of&nbsp;yourself.</p>
         nur-en-->
 
         <!-- 30.11. (Lilly): Platzhalter für die Sprachnachricht vorerst entfernt. -->
@@ -350,15 +391,27 @@
         </ul>
       </figure>
     </div>
+    <!--nur-de-->
+    <div class="andock">
+      <p class="andock-frage">Du weißt schon, dass Du Dich auf den Weg machen willst?</p>
+      <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>
+    </div>
+    <!--/nur-de-->
+    <!--nur-en
+    <div class="andock">
+      <p class="andock-frage">Already know you’re ready to start?</p>
+      <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a>
+    </div>
+    nur-en-->
 
     <div class="lese reveal">
-      <p class="gross">Genau das ist das Ziel meiner Arbeit: Dass Du Dich selbst, Deinen Körper, Dein Nervensystem, Deine Emotionen und Energien <strong>kennst und liebst</strong>. Dass Du spürst, was Du wirklich brauchst, und danach handelst. Dass Du <strong>Dich sicher in Dir fühlst, Dir selbst vertraust</strong> und weißt, dass Du Dein Leben von innen heraus kreierst.</p>
+      <p class="gross">Genau das ist das Ziel meiner Arbeit.</p>
 
       <h3>Wie machen wir das?</h3>
       <p>Meine Arbeit ist <strong>kein klassisches Coaching, sondern eine Prozessbegleitung</strong>. Das bedeutet, in unseren gemeinsamen Räumen geht es darum, <strong>Referenzerfahrungen für Dein System</strong> zu kreieren, durch die Du lernst, dass heute neue Wege möglich sind.<br>Diese neuen Wege gilt es dann in realistischen Schritten auch im Alltag zu üben und umzusetzen, sodass Du Dir Stück für Stück eine neue Realität schaffen kannst.</p>
       <p class="markiert">Alles darf da sein und gefühlt werden, sodass es sich integrieren kann und seine unterbewusste Macht verliert.</p>
       <p><strong>Du bist genau richtig, wie Du bist</strong>, und von dort aus erforschen wir gemeinsam, was es braucht, um das auch zu fühlen und zu verkörpern. Ich halte Dir den Raum, teile mein Wissen und meine Erfahrung, wir begegnen uns <strong>auf Augenhöhe</strong>.</p>
-      <p>Ich arbeite <strong>trauma-informiert</strong> und gerade im 1:1 sehr individuell. Wir schauen, was Du in Deiner Lebensrealität brauchst.<br>Und damit wir eine Richtung haben, habe ich <strong>meine eigene Methode entwickelt</strong>, „Spirit of Body and Breath“:</p>
+      <p>Ich arbeite <strong>traumainformiert</strong> und gerade im 1:1 sehr individuell. Wir schauen, was Du in Deiner Lebensrealität brauchst.<br>Und damit wir eine Richtung haben, habe ich <strong>meine eigene Methode entwickelt</strong>, „Spirit of Body and Breath“:</p>
     </div>
 
     <!-- ── Die Methode: interaktives Modell (Runde 2) ──────────────────
@@ -419,12 +472,12 @@
           <div class="feld-text" data-feld="1">
             <p class="feld-nr">1</p>
             <h4>Körper &amp; Nervensystem</h4>
-            <p>Das Fundament besteht darin, überhaupt erstmal <strong>wieder eine Verbindung zu Deinem Körper aufzubauen</strong>. Du lernst ihn wieder zu spüren und zuzuhören. Außerdem geht es darum, <strong>Dein Nervensystem zu verstehen</strong>. Du lernst zu erkennen, wo Du mit Deinem Nervensystem gerade stehst, und Dich darin zu navigieren. Dabei geht es nicht darum, immer ruhig zu sein. Regulation heißt, flexibel zu sein und Dir zu geben, was Du gerade wirklich brauchst. Dadurch brauchen wir es mit der Zeit immer weniger, zu ungesunden Mechanismen zu greifen. Wir lernen, unseren Körper anzunehmen, mit all seinen Wegen, uns zu schützen.</p>
+            <p>Das Fundament besteht darin, überhaupt erstmal <strong>wieder eine Verbindung zu Deinem Körper aufzubauen</strong>, und wenn Du einen Zyklus hast, auch zu ihm. Du lernst ihn wieder zu spüren und zuzuhören. Außerdem geht es darum, <strong>Dein Nervensystem zu verstehen</strong>. Du lernst zu erkennen, wo Du mit Deinem Nervensystem gerade stehst, und Dich darin zu navigieren. Dabei geht es nicht darum, immer ruhig zu sein. Regulation heißt, flexibel zu sein und Dir zu geben, was Du gerade wirklich brauchst. Dadurch brauchen wir es mit der Zeit immer weniger, zu ungesunden Mechanismen zu greifen. Wir lernen, unseren Körper anzunehmen, mit all seinen Wegen, uns zu schützen.</p>
           </div>
           <div class="feld-text" data-feld="12">
             <p class="feld-nr">1 + 2</p>
             <h4>Frieden mit Deiner Geschichte</h4>
-            <p>Ein tiefes Vertrauen, dass Du Dich halten und navigieren kannst. <strong>Nichts von dem, was Dir passiert ist, ist Deine Schuld.</strong> Und gleichzeitig übernimmst Du heute die Verantwortung dafür und lernst daraus. Du würdigst, was Du erlebt hast und welchen Schmerz es Dir bereitet hat, und lässt Dich nicht mehr davon definieren.</p>
+            <p>Durch die Rückverbindung zu Deinem Körper und die somatische Aufarbeitung Deiner Geschichte kannst Du ein tiefes Vertrauen aufbauen, dass Du Dich halten und navigieren kannst. <strong>Nichts von dem, was Dir passiert ist, ist Deine Schuld.</strong> Und doch übernimmst Du heute die Verantwortung dafür und lernst daraus. Du würdigst, was Du erlebt hast und welchen Schmerz es Dir bereitet hat, und lässt Dich gleichzeitig nicht mehr davon definieren.</p>
           </div>
           <div class="feld-text" data-feld="2">
             <p class="feld-nr">2</p>
@@ -434,29 +487,29 @@
           <div class="feld-text" data-feld="23">
             <p class="feld-nr">2 + 3</p>
             <h4>Deine Aufgabe hier</h4>
-            <p>In unseren Erfahrungen und Schmerzen liegen oft auch <strong>Leidenschaft und Potenzial</strong>. Wenn wir anschauen, was uns geprägt und was es uns geschenkt hat, können wir eine tiefe Verbindung dazu finden, wer wir wirklich sind und warum wir hier sind.</p>
+            <p>Durch die somatische Aufarbeitung und das Systembewusstsein kannst Du eine tiefe Verbindung zu Deinem Warum aufbauen. Denn in den Erfahrungen und Schmerzen, die wir als Menschen in unserer heutigen Welt machen, liegen oft auch <strong>Leidenschaft und Potenzial</strong>. Wenn wir anschauen, was uns geprägt hat und was es uns geschenkt hat, finden wir oft zu dem, wer wir wirklich sind und warum wir hier sind.</p>
           </div>
           <div class="feld-text" data-feld="3">
             <p class="feld-nr">3</p>
             <h4>Systembewusstsein</h4>
-            <p>Wir sind eben nicht einfach nur wir, sondern Wesen, die ihr Leben lang in Systemen geprägt werden. Familiensysteme, Schulsysteme, Arbeitskontexte, gesellschaftliche Systeme wie Kapitalismus, Patriarchat, Neokolonialismus, Klassismus, soziale Normen, Medien, Politik und viele mehr. All diese wirken tagtäglich auf uns und werden das auch weiterhin tun. Nur wenn wir lernen, dies zu erkennen, sind wir dem <strong>nicht mehr machtlos ausgeliefert</strong>.</p>
+            <p>Wir sind eben nicht einfach nur wir, sondern Wesen, die ihr Leben lang in Systemen geprägt werden. Familiensysteme, Schulsysteme, Arbeitskontexte, gesellschaftliche Systeme wie Kapitalismus, Patriarchat, Neokolonialismus, Klassismus, soziale Normen, Medien, Politik und viele mehr. All diese wirken tagtäglich auf uns und werden das auch weiterhin tun. Wie sehr, sieht man zum Beispiel daran, wie wenig Platz unser Zyklus in einer Welt hat, die von uns erwartet, jeden Tag gleich zu funktionieren. Nur wenn wir lernen, all dies zu erkennen, sind wir dem <strong>nicht mehr machtlos ausgeliefert</strong>.</p>
           </div>
           <div class="feld-text" data-feld="13">
             <p class="feld-nr">1 + 3</p>
             <h4>Du in unserer heutigen Welt</h4>
-            <p>Anstatt im Funktionieren und im Überlebensmodus festzustecken, lernst Du, <strong>Dich in den Systemen, die Dich prägen, zu halten und zu navigieren</strong>. Wir leben nicht im luftleeren Raum, sondern dürfen lernen, mit der Welt um uns herum umzugehen.</p>
+            <p>Durch die Rückverbindung zu Deinem Körper und das Systembewusstsein verändert sich, wie Du Dich in unserer heutigen Welt bewegst: Anstatt im Funktionieren und im Überlebensmodus festzustecken, lernst Du, <strong>Dich und Deinen Körper in den Systemen, die Dich prägen, zu halten und zu navigieren</strong>. Wir leben nicht im luftleeren Raum, sondern dürfen lernen, mit der Welt um uns herum umzugehen.</p>
           </div>
           <div class="feld-text" data-feld="123">
             <p class="feld-nr">1 + 2 + 3</p>
             <h4>Sicherheit &amp; Selbstwert</h4>
-            <p>Du in Deiner <strong>unantastbaren Verbindung zu Dir</strong>. Auch wenn nicht immer alles Friede, Freude, Eierkuchen sein wird: Du weißt, Du kannst Dich liebevoll halten und begleiten. Du liebst Dich, fühlst Dich sicher in Dir und baust Dir von hier aus Dein ganz eigenes Leben.</p>
+            <p>Das Ziel: Du in Deiner <strong>unantastbaren Verbindung zu Dir</strong>. Auch wenn nicht immer alles Friede, Freude, Eierkuchen sein wird: Du weißt, Du kannst Dich liebevoll halten und begleiten. Du liebst Dich, fühlst Dich sicher in Dir und baust Dir von hier aus Dein ganz eigenes Leben. Im Frieden mit Dir selbst.</p>
           </div>
         </div>
       </div>
     </div>
 
     <div class="lese reveal">
-      <p class="gross">Meine Mission ist es, vom Verstand in den Körper zu kommen, in die Verkörperung.</p>
+      <p class="gross">Das Herzstück meiner Arbeit: vom Verstand in den Körper. In die Verkörperung.</p>
       <p>Oft wissen wir schon so viel. Doch <strong>Transformation geschieht, wenn wir lernen, es wirklich im Hier und Jetzt zu leben.</strong><br>Unseren wundervollen Kopf nehmen wir natürlich trotzdem mit, genauso wie alles, was sich jenseits von Worten zeigt, wenn Du dafür offen bist.</p>
     </div>
 
@@ -468,18 +521,18 @@
           <p class="einladung">Mehr als alles andere lade ich dazu ein, diese Arbeit einfach mal auszuprobieren, denn sie will <em>erfahren</em> werden, nicht verstanden. Aber für die, die mehr wissen wollen, hier die Essenz:</p>
 
           <h4>Somatische Arbeit</h4>
-          <p><b>Soma</b> kommt aus dem Griechischen und bedeutet Körper. Somatische Arbeit ist <strong>Arbeit mit und über den Körper</strong>.</p>
-          <p>Dein Nervensystem prüft ständig, ob Du sicher bist. Man nennt das <b>Neurozeption</b>. Sie läuft schneller, als Du denken kannst, und ist geprägt von allem, was Du erlebt hast, und bewertet nicht objektiv.<br>Daraus entstehen Muster, die wie von einer unbewussten Festplatte abgespielt werden. Darum kannst Du etwas wissen und trotzdem anders handeln oder fühlen. Deine unbewusste Festplatte hat die Führung.</p>
-          <p class="betont">Das ist kein Fehler, sondern <strong>Körperintelligenz</strong>: Jedes Muster hatte einmal einen guten Grund, Dein Überleben.</p>
+          <p><b>Soma</b> kommt aus dem Griechischen und bedeutet Körper. Somatische Arbeit ist <strong>Arbeit mit und über den Körper</strong>. Dein Körper kommuniziert 24/7 mit Dir, und diese Verbindung dürfen wir wieder aufbauen.</p>
+          <p>Genauso prüft Dein Nervensystem ständig, ob Du sicher bist. Man nennt das <b>Neurozeption</b>. Sie läuft schneller, als Du denken kannst, und ist geprägt von allem, was Du erlebt hast, und bewertet nicht objektiv.<br>Daraus entstehen Muster, die wie von einer unbewussten Festplatte abgespielt werden. Darum kannst Du etwas wissen und trotzdem anders handeln oder fühlen. Deine unbewusste Festplatte hat die Führung.</p>
+          <p class="betont">Das ist kein Fehler, sondern <strong>Körperintelligenz</strong>: Jedes Muster hatte einmal einen guten Grund, Dein Überleben. Dein Körper hält Dich sicher.</p>
           <p>Heute lernen Dein Körper und Dein Nervensystem nicht über mehr Argumente, sondern <strong>über neue Erfahrungen</strong>. Genau hier setzen wir an. Über Empfindungen, Fühlen, Bewegung, Atem und Stimme schaffen wir <strong>neue Erfahrungen von Sicherheit</strong>, die Dein System nach und nach abspeichert.</p>
-          <p>Möglich macht das die <b>Neuroplastizität</b>, die Fähigkeit des Nervensystems, sich durch Erfahrung zu verändern. Du kannst es Dir vorstellen, als würden wir Deine Festplatte updaten. Durch Wiederholung, in Deinem Tempo, und mit Strategien für Deinen Alltag. Wir trainieren die Kapazität Deines Nervensystems wie einen Muskel, damit Du halten und integrieren kannst, was Du früher unterdrücken oder verdrängen musstest.</p>
+          <p>Möglich macht das die <b>Neuroplastizität</b>, die Fähigkeit des Nervensystems, sich durch Erfahrung zu verändern. Du kannst es Dir vorstellen, als würden wir Deine Festplatte updaten. Durch Wiederholung, in Deinem Tempo, und mit Strategien für Deinen Alltag. Wir trainieren die Kapazität Deines Nervensystems wie einen Muskel, damit Du halten und integrieren kannst, was Du früher unterdrücken oder verdrängen musstest. So darf Dein Körper Stück für Stück lernen, dass er sicher ist, mit allem, was ist.</p>
 
           <h4>Conscious Connected Breathwork</h4>
-          <p>Hier atmest Du verbunden, <strong>ohne Pause zwischen Ein- und Ausatmen</strong>: durch die Nase ein, tief in den Bauch, hoch in die Brust und durch den Mund wieder aus.<br>Klingt simpel, ist es auch, zugleich aber äußerst kraftvoll.</p>
+          <p>Hier atmest Du verbunden, <strong>ohne Pause zwischen Ein- und Ausatmen</strong>: durch die Nase ein, tief in den Bauch, hoch in die Brust und durch den Mund wieder aus. Wie eine Welle, in einem fließenden Kreis.<br>Klingt simpel, ist es auch, zugleich aber äußerst kraftvoll.</p>
           <p>Unsere Atemmuster spiegeln die Prägungen unseres Nervensystems. <b>Wir begrenzen uns, indem wir unseren Atem begrenzen.</b> Darf der Atem wieder frei fließen, kommt auch in Bewegung, was lange festgehalten wurde.</p>
           <p>In der Atemarbeit beschreibt man, dass sich dabei der Zustand verändert: vom alltäglichen Denken (Beta-Wellen) hin zu tieferen Zuständen (Alpha und Theta), in denen der Zugang zu Gefühlen, Bildern und Erinnerungen leichter wird.</p>
           <p>Der Atem ist eine der wenigen Körperfunktionen, die von allein laufen und die wir gleichzeitig bewusst lenken können. <strong>Eine Brücke zwischen Bewusstem und Unbewusstem</strong>, zwischen Körper, Geist und Seele. In vielen Traditionen gilt er als der älteste Lehrer, den es gibt: <em>the Spirit of the Breath</em>.</p>
-          <p class="hinweis">Diese Form der Atemarbeit passt nicht in jede Lebensphase, zum Beispiel nicht in der Schwangerschaft oder bei bestimmten Herz-Kreislauf-Themen. Das klären wir vorher gemeinsam ab.</p>
+          <p class="hinweis">Diese Form der Atemarbeit passt nicht in jede Lebensphase, zum Beispiel nicht in der Schwangerschaft oder bei bestimmten Herz-Kreislauf-Themen. Mögliche Kontraindikationen klären wir vorher gemeinsam ab.</p>
 
           <h4>Warum beides zusammen?</h4>
           <p><strong>Die somatische Arbeit baut das Fundament</strong>, die Sicherheit im Körper. <strong>Der Atem öffnet die Tür</strong> zu dem, was darunter liegt.</p>
@@ -517,7 +570,7 @@
     </div>
     <div class="falten reveal" id="essen">
       <details class="falte">
-        <summary>Wenn Du ein Thema mit dem Essen hast</summary>
+        <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper hast</summary>
         <div class="inhalt essen-text">
           <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach. Und mit Dir ist nichts falsch!</p>
           <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: <strong>Das Essen und Dein Körper sind nie das eigentliche Problem.</strong> Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
@@ -526,6 +579,8 @@
           <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
           <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren. <strong>Es darf dauern.</strong></p>
           <p><b>Meine Devise: Annahme vor Abnahme.</b></p>
+          <p>Ich weiß, wie unmöglich das klingen mag. Doch genau darum geht es: <strong>Dein Wert hängt nicht an Deinem Gewicht.</strong> Er ist unantastbar.</p>
+          <p>Wenn wir verstehen, warum unser Körper das Gewicht trägt, können wir aufhören, gegen ihn zu kämpfen. Und wir können aus dem Spiel aussteigen, das uns das System eintrichtert: dass wir überhaupt irgendwelchen Idealen entsprechen müssen. Dann darf <strong>Veränderung aus Liebe</strong> entstehen statt aus Hass.</p>
           <p>Ziel meiner Arbeit ist es immer, <strong>einen liebevollen Umgang mit Dir selbst</strong> zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
           <p class="klein">Wenn Du gerade mitten in einer akuten Essstörung steckst, ist ärztliche oder therapeutische Begleitung der erste wichtige Schritt. Meine Arbeit ersetzt keine Therapie und keinen Arztbesuch, kann aber gut zusätzlich oder im Anschluss funktionieren. Sprich mich im Check-in-Call gern darauf an, dann schauen wir gemeinsam darauf. Wenn es Dir gerade akut schlecht geht, findest Du <a href="#hilfe">hier Hilfe und Anlaufstellen</a>.</p>
           <p>Wenn dieser Ansatz für Dich stimmig klingt, schau Dir meine <a href="#einszueins">1:1-Begleitung</a> an und lass uns kennenlernen!</p>
@@ -540,7 +595,7 @@
     </div>
     <div class="falten reveal" id="essen">
       <details class="falte">
-        <summary>If you struggle with food</summary>
+        <summary>If you struggle with food and your body</summary>
         <div class="inhalt essen-text">
           <p>First things first: if you’re struggling with your body and your eating, it is <strong>never your fault</strong>. You are not weak. And there is nothing wrong with you!</p>
           <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: <strong>food and your body are never the real problem.</strong> They are an expression of something underneath. And that’s exactly what we can look at and transform.</p>
@@ -549,6 +604,8 @@
           <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. <strong>This is your nervous system protecting you.</strong></p>
           <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first. <strong>It’s allowed to take time.</strong></p>
           <p><b>My motto: acceptance before weight loss.</b></p>
+          <p>I know how impossible that might sound. But that’s exactly the point: <strong>your worth doesn’t depend on your weight.</strong> It is untouchable.</p>
+          <p>When we understand why our body carries the weight, we can stop fighting against it. And we can step out of the game the system drills into us: that we have to live up to any ideals at all. Then <strong>change can come from love</strong> instead of hate.</p>
           <p>The goal of my work is always to develop <strong>a loving relationship with yourself</strong>, and to learn to navigate towards your goals step by step, from a healthy intention.</p>
           <p class="klein">If you’re in the middle of an acute eating disorder right now, medical or therapeutic support is the first important step. My work doesn’t replace therapy or a doctor, but it can work well alongside or afterwards. Feel free to bring it up in our check-in call and we’ll look at it together. If you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.</p>
           <p>If this approach feels right to you, have a look at my <a href="#einszueins">1:1 journey</a> and let’s get to know each other!</p>
@@ -565,41 +622,50 @@
 <section id="begleitung" class="boden-glut">
   <div class="buehne">
     <div class="kapitel-kopf reveal">
-      <p class="marke">03 — Online-Begleitungen</p>
+      <p class="marke">03 · Online-Angebote</p>
       <!--nur-de-->
-      <h2 class="lang">Meine Online-Begleitungen gehen über einen längeren Zeitraum und sind für Menschen, die <strong>wirklich etwas verändern</strong> wollen.</h2>
+      <p class="einstieg-gross"><strong>Für Dich, wenn Du es ernst meinst mit Dir.</strong> Meine Begleitungen gehen über einen längeren Zeitraum, weil echte Veränderung Zeit braucht. Es darf dauern. Und wenn Du erst mal reinschnuppern magst: Die <a href="#community">Community</a> ist kostenlos und unverbindlich.</p>
       <!--/nur-de-->
       <!--nur-en
-      <h2 class="lang">My online journeys run over a longer period and are for people who <strong>truly want to change something</strong>.</h2>
+      <p class="einstieg-gross"><strong>For you, if you’re serious about yourself.</strong> My journeys run over a longer period, because real change takes time. It’s allowed to take time.</p>
       nur-en-->
     </div>
 
+    <div class="box box-1zu1">
     <div class="paar gedreht" id="einszueins">
       <div class="reveal">
-        <p class="marke">03a — 1:1-Prozessbegleitung</p>
+        <p class="marke">03a · 1:1-Prozessbegleitung</p>
         <!--nur-de-->
         <p>In meiner 1:1-Begleitung bin ich <strong>am nächsten an Dir dran</strong>. Gemeinsam schauen wir intensiv auf Deine Themen und gehen Schritt für Schritt in Deine Transformation. Meine Methode Spirit of Body and Breath gibt den Rahmen, alles andere passt sich <strong>ganz individuell an Dich</strong> und Deine Bedürfnisse an.</p>
         <p class="liste-titel"><strong>Im Überblick</strong></p>
         <ul class="punkte">
-          <li>3 oder 5 Monate</li>
-          <li>Regelmäßige Sessions über Zoom</li>
-          <li>Darunter eine ausführliche Analyse-Session: Anhand Deiner Geschichte erstellen wir Deine Innere Landkarte, einen Überblick über Deine Muster und Zusammenhänge.</li>
-          <li>WhatsApp-Begleitung zwischen den Sessions</li>
-          <li>Weiterführende Materialien: Audios, Videos, Worksheets</li>
-          <li>Während der Begleitung kostenloser Zugang zu allen Sessions der Online-Community</li>
+          <li><strong>3 oder 5 Monate</strong></li>
+          <li><strong>Regelmäßige Sessions</strong> über Zoom</li>
+          <li>Darunter eine ausführliche <strong>Analyse-Session</strong>: Anhand Deiner Geschichte erstellen wir Deine Innere Landkarte, einen Überblick über Deine Muster und Zusammenhänge.</li>
+          <li><strong>WhatsApp-Begleitung</strong> zwischen den Sessions</li>
+          <li><strong>Weiterführende Materialien</strong>: Audios, Videos, Worksheets, auf Wunsch auch zur Zyklusarbeit</li>
+          <li>Während der Begleitung <strong>kostenloser Zugang</strong> zu allen Sessions der <strong>Online-Community</strong></li>
         </ul>
+        <div class="andock">
+          <p class="andock-frage">Du weißt schon, dass Du Dich auf den Weg machen willst?</p>
+          <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>
+        </div>
         <!--/nur-de-->
         <!--nur-en
         <p>In my 1:1 journey I’m <strong>closest to you</strong>. Together we take a deep look at your themes and move step by step into your transformation. My method Spirit of Body and Breath provides the frame, everything else is <strong>tailored to you</strong> and your needs.</p>
         <p class="liste-titel"><strong>At a glance</strong></p>
         <ul class="punkte">
-          <li>3 or 5 months</li>
-          <li>Regular sessions via Zoom</li>
-          <li>Including an in-depth analysis session: based on your story, we create your Inner Map, an overview of your patterns and how they connect.</li>
-          <li>WhatsApp support between sessions</li>
-          <li>Additional materials: audios, videos, worksheets</li>
-          <li>During the journey: free access to all sessions of my online community (currently in German)</li>
+          <li><strong>3 or 5 months</strong></li>
+          <li><strong>Regular sessions</strong> via Zoom</li>
+          <li>Including an in-depth <strong>analysis session</strong>: based on your story, we create your Inner Map, an overview of your patterns and how they connect.</li>
+          <li><strong>WhatsApp support</strong> between sessions</li>
+          <li><strong>Additional materials</strong>: audios, videos, worksheets, on request also for cycle work</li>
+          <li>During the journey: <strong>free access</strong> to all sessions of my <strong>online community</strong> (currently in German)</li>
         </ul>
+        <div class="andock">
+          <p class="andock-frage">Already know you’re ready to start?</p>
+          <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a>
+        </div>
         nur-en-->
       </div>
 
@@ -621,22 +687,28 @@
       <ul class="punkte">
         <li>Du hast eine <strong>sehr laute innere Kritikerin</strong>, die Dir sagt, dass Du nie genug bist und nie etwas richtig machst.</li>
         <li>Du bist <strong>ständig gestresst</strong> und hast das Gefühl, nur zu funktionieren und zu überleben.</li>
-        <li><strong>Du lehnst Deinen Körper ab</strong> und fühlst Dich <strong>unwohl mit Deinem Essverhalten</strong>.</li>
+        <li><strong>Du lehnst Deinen Körper ab</strong>, schaust im Spiegel lieber weg und fühlst Dich <strong>unwohl mit Deinem Essverhalten</strong>.</li>
         <li><strong>Du machst es allen recht</strong> und bist Dir selbst am wenigsten wichtig.</li>
-        <li>Du bist <strong>schnell überfordert oder getriggert</strong>, oder Du hast das Gefühl, <strong>Dich gar nicht zu spüren</strong>.</li>
+        <li>Du bist <strong>schnell überfordert oder getriggert</strong>, oder Du hast das Gefühl, <strong>Dich gar nicht zu spüren</strong>. Abends läuft Netflix oder Du scrollst, damit es nicht so still ist.</li>
         <li>Du bist <strong>müde und antriebslos</strong> und hast das Gefühl, Dein Leben gar nicht so richtig zu leben.</li>
         <li>Du hast das Gefühl, <strong>gar nicht so richtig Du selbst</strong> zu sein.</li>
         <li>Du hast <strong>schon einiges verstanden</strong>, aber <strong>die Umsetzung klappt nicht</strong>. Du weißt es, aber Du fühlst es nicht.</li>
         <li>Du hast <strong>schon viel ausprobiert</strong>, Bücher, Podcasts, vielleicht Therapie. Und trotzdem sitzt da noch etwas.</li>
       </ul>
-      <p>Wenn Du Dich in einem, mehreren oder ganz anderen Punkten wiedererkennst und ehrlich hinschauen und wirklich etwas verändern willst, <strong>dann ist meine Begleitung für Dich</strong>.</p>
-      <p>Ich arbeite mit Menschen, die endlich ehrlich zu sich sein wollen, die bereit sind zu spüren, auch wenn es unangenehm wird, und die das Ganze wirklich umsetzen und verkörpern wollen. (Natürlich immer im eigenen Tempo.)</p>
+      <p>Und mal ganz ehrlich: <strong>Wie viel kostet es Dich, gemein zu Dir selbst zu sein?</strong> An Energie, an Zeit, an Abenden, an denen Du Dich eigentlich hättest genießen können?</p>
+      <h4 class="zwischen">Wie es sich anfühlen kann</h4>
+      <p>Vielleicht sagst Du im nächsten Meeting einfach, was Du denkst. Oder Nein zu der Aufgabe, für die eigentlich keine Zeit ist. Vielleicht stellst Du Dich beim Gruppenfoto nicht mehr nach hinten. Vielleicht ist ein Abend allein zuhause plötzlich nicht mehr leer, sondern schön. Vielleicht kommt nach einem schwierigen Telefonat noch die alte Spirale. Und Du merkst sie, hältst Dich und gehst hindurch.</p>
+      <p><strong>Nicht, weil Du eine bessere Version von jemand anderem wirst. Sondern weil Du endlich bei Dir ankommst.</strong></p>
+      <p>Wenn Du Dich in einem, mehreren oder ganz anderen Punkten wiedererkennst und wirklich etwas verändern willst, <strong>dann ist meine Begleitung für Dich</strong>. Und vor allem:<br><strong>wenn Du wirklich bereit bist hinzuschauen.</strong></p>
+      <p>Ich arbeite mit Menschen, die endlich ehrlich zu sich sein wollen, die bereit sind zu spüren, auch wenn es unangenehm wird, und die das Ganze wirklich umsetzen und verkörpern wollen. Natürlich immer im eigenen Tempo: Ich führe Dich mit Klarheit durch den Prozess, und Du bestimmst, wie schnell und wie tief wir gehen.</p>
       <p class="liste-titel"><strong>Diese Begleitung ist nicht für Dich, wenn Du</strong></p>
       <ul class="punkte">
         <li>Dich berieseln lassen möchtest</li>
         <li>nach einem Quick Fix suchst</li>
         <li>im Kopf bleiben willst, ohne umzusetzen</li>
         <li>gerettet werden willst</li>
+        <li>vor allem möglichst schnell abnehmen willst</li>
+        <li>Dich gerade akut sehr instabil fühlst. Dann ist therapeutische oder ärztliche Begleitung der erste wichtige Schritt, und meine Arbeit kann später gut dazukommen.</li>
       </ul>
       <p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen <strong>Raum zu schaffen, in dem Du Dich wirklich gesehen fühlst</strong> und in dem ausnahmslos alles da sein darf. Genau hier beginnt oft schon ein großer Teil der Transformation.</p>
       <p>Wenn sich das für Dich stimmig anfühlt, lass uns ganz entspannt und unverbindlich kennenlernen.</p>
@@ -648,22 +720,28 @@
       <ul class="punkte">
         <li>You have a <strong>very loud inner critic</strong> telling you you’re never enough and never get anything right.</li>
         <li>You’re <strong>constantly stressed</strong> and feel like you’re just functioning and surviving.</li>
-        <li><strong>You reject your body</strong> and feel <strong>uncomfortable with your eating</strong>.</li>
+        <li><strong>You reject your body</strong>, would rather look away from the mirror and feel <strong>uncomfortable with your eating</strong>.</li>
         <li><strong>You please everyone</strong> and put yourself last.</li>
-        <li>You get <strong>overwhelmed or triggered quickly</strong>, or you feel like you <strong>can’t feel yourself at all</strong>.</li>
+        <li>You get <strong>overwhelmed or triggered quickly</strong>, or you feel like you <strong>can’t feel yourself at all</strong>. In the evening Netflix is on or you scroll, so it isn’t so quiet.</li>
         <li>You’re <strong>tired and unmotivated</strong> and feel like you’re not really living your life.</li>
         <li>You feel like you’re <strong>not really yourself</strong>.</li>
         <li>You’ve <strong>already understood a lot</strong>, but <strong>putting it into practice doesn’t work</strong>. You know it, but you don’t feel it.</li>
         <li>You’ve <strong>already tried a lot</strong>: books, podcasts, maybe therapy. And still something is stuck.</li>
       </ul>
-      <p>If you recognise yourself in one, several or completely different points and want to look honestly and truly change something, <strong>this journey is for you</strong>.</p>
-      <p>I work with people who finally want to be honest with themselves, who are ready to feel even when it gets uncomfortable, and who really want to put it into practice and embody it. (Always at your own pace, of course.)</p>
+      <p>And let’s be honest: <strong>how much does it cost you to be mean to yourself?</strong> In energy, in time, in evenings you could actually have enjoyed?</p>
+      <h4 class="zwischen">How it can feel</h4>
+      <p>Maybe in the next meeting you simply say what you think. Or no to the task there’s actually no time for. Maybe you no longer stand at the back in the group photo. Maybe an evening alone at home suddenly isn’t empty anymore, but lovely. Maybe after a difficult phone call the old spiral still comes. And you notice it, hold yourself and move through it.</p>
+      <p><strong>Not because you become a better version of someone else. But because you finally arrive at yourself.</strong></p>
+      <p>If you recognise yourself in one, several or completely different points and truly want to change something, <strong>this journey is for you</strong>. And above all:<br><strong>if you’re truly ready to look.</strong></p>
+      <p>I work with people who finally want to be honest with themselves, who are ready to feel even when it gets uncomfortable, and who really want to put it into practice and embody it. Always at your own pace, of course: I guide you through the process with clarity, and you decide how fast and how deep we go.</p>
       <p class="liste-titel"><strong>This journey is not for you if you</strong></p>
       <ul class="punkte">
         <li>just want to be passively inspired</li>
         <li>are looking for a quick fix</li>
         <li>want to stay in your head without putting things into practice</li>
         <li>want to be rescued</li>
+        <li>mainly want to lose weight as fast as possible</li>
+        <li>are feeling acutely very unstable right now. Then therapeutic or medical support is the first important step, and my work can come in well later on.</li>
       </ul>
       <p class="gross">What I ask of myself is to <strong>create a space with you where you feel truly seen</strong> and where absolutely everything is allowed to be there. This is often where a big part of the transformation begins.</p>
       <p>If this feels right to you, let’s get to know each other, relaxed and with no strings attached.</p>
@@ -680,8 +758,10 @@
         <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
         <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
       </ol>
+      <p class="schritte-zusatz">Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
       <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
       <!--/baustein:kennenlernen-->
+    </div>
     </div>
 
 
@@ -690,9 +770,9 @@
     <!-- 03b · Gruppenmentoring (02.12.: steht jetzt vor der Community, am Ende von 03).
          Auf Englisch steht die Kurzfassung (nur-en), die bleibt unverändert. -->
     <div class="gruppe-teaser reveal" id="gruppen">
-      <p class="marke">03b — Gruppenmentoring</p>
+      <p class="marke">03b · Gruppenmentoring</p>
       <h3>Gruppenmentoring „Verkörpert Unperfekt“ 2.0</h3>
-      <p><strong>Eine tiefe Reise für Frauen</strong>, die endlich mehr sie selbst sein wollen. Nicht allein, sondern in Verbindung.</p>
+      <p><strong>Für Dich, wenn Du nicht länger allein an Dir arbeiten willst.</strong> Eine tiefe Reise für Frauen, die endlich mehr sie selbst sein wollen. In Verbindung, mit Frauen, vor denen Du keine Maske mehr brauchst.</p>
       <p>Von der Wurzel bis nach oben, hin zu <strong>innerer Sicherheit, Selbstwert und Verkörperung</strong>. Unperfekt, dafür echt. Mit somatischer Arbeit, Breathwork, Schwesternschaft und vielem mehr.</p>
       <p class="liste-titel"><strong>Im Überblick</strong></p>
       <ul class="community-liste">
@@ -707,12 +787,12 @@
       <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="warteliste-gruppenmentoring.html">Warteliste
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a></p>
-      <p class="klein">Offen für alle Frauen und FLINTA*.</p>
+      <p class="flinta">Offen für alle Frauen und FLINTA*.</p>
     </div>
     <!--/nur-de-->
     <!--nur-en
     <div class="gruppe-teaser reveal" id="gruppen">
-      <p class="marke">03b — Group journey</p>
+      <p class="marke">03b · Group journey</p>
       <h3>Verkörpert Unperfekt</h3>
       <p class="teaser-unterzeile">My online group journey (embodied, imperfect). So far only in German.</p>
       <p>13 weeks online in a small, intimate group. Step by step through the body, from the roots upwards, with somatic work and breathwork. Every week there are impulses and practices for your everyday life, a live session and a group to share with.<br>
@@ -730,18 +810,17 @@
 <!-- ══════════ 03b · ONLINE-COMMUNITY + 03c · GRUPPENMENTORING ══════════
      20.11. (Lilly): Community vor dem Gruppenmentoring. Beides gibt es bisher
      nur auf Deutsch; die englische Seite zeigt je eine Kurzfassung (nur-en). -->
-<section id="community">
+<section id="community" class="boden-creme">
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">03c — Online-Community</p></div>
+    <div class="kapitel-kopf reveal"><p class="marke">03c · Online-Community</p></div>
     <!--nur-de-->
     <div class="paar gedreht">
       <div class="reveal">
         <p class="plakette">Kostenlos und unverbindlich</p>
         <h2>Transformation geschieht nicht allein.</h2>
         <!-- 01.12. (Lilly): neuer Community-Text, gleicher Text oben auf community.html -->
-        <p>Früher hatte ich immer das Gefühl, <strong>nirgends dazuzugehören</strong>. Nirgends reinzupassen. Jahrelang war ich <strong>super einsam</strong>. Gleichzeitig habe ich mir eingeredet: So bin ich halt, alleine geht’s mir besser.</p>
-        <p><strong>Online-Räume mit anderen Frauen</strong>, die auf einem ähnlichen Weg waren wie ich, haben mich da rausgeholt. Am Anfang hatte ich panische Angst. Doch Stück für Stück habe ich gelernt, mich einzulassen und zu öffnen.</p>
-        <p><strong>Heute weiß ich: Gemeinschaft und Verbindung sind so kraftvoll und so wundervoll. Wir sind nicht hier, um es alleine zu machen.</strong></p>
+        <p>Ich dachte nie, dass ich irgendwo <strong>dazugehören</strong> könnte. Jahrelang war ich <strong>super einsam</strong>. Und gleichzeitig habe ich mir eingeredet: So bin ich halt, alleine geht’s mir besser.</p>
+        <p><strong>Online-Räume mit anderen Frauen</strong> haben mir das Gegenteil gezeigt. Am Anfang mit panischer Angst, dann Stück für Stück. Heute weiß ich: <strong>Gemeinschaft und Verbindung sind so kraftvoll und so wundervoll. Wir sind nicht hier, um es alleine zu machen.</strong></p>
         <p>Deshalb lade ich Dich von Herzen ein, Teil unserer Online-Community unter Schwestern zu werden. Egal, wo Du gerade stehst, ob ganz am Anfang Deines Weges oder schon erfahren mit Somatics und Breathwork: <strong>Du bist willkommen, genau so, wie Du bist.</strong></p>
         <p>Aus der Gemütlichkeit und Sicherheit unseres Zuhauses begegnen wir uns und gehen gemeinsam in die Arbeit mit Körper und Atem. (Und wer weiß, was daraus offline entsteht. 😉)</p>
       </div>
@@ -767,7 +846,7 @@
             <li><strong>Kein Spam:</strong> Du landest zuerst im Ankündigungskanal, in dem nur ich schreibe. Ob Du den anderen Gruppen beitrittst, entscheidest Du.</li>
             <li>Du kannst jederzeit <strong>austreten</strong>.</li>
           </ul>
-          <p class="klein">Offen für alle Frauen und FLINTA*. Du bist ein Mann und interessierst Dich für meine Arbeit? Meld Dich gern direkt bei mir.</p>
+          <p class="flinta">Offen für alle Frauen und FLINTA*. Du bist ein Mann und interessierst Dich für meine Arbeit? Meld Dich gern direkt bei mir.</p>
           <p class="vorfreude">Wir freuen uns auf DICH!</p>
           <p><a class="knopf" href="community.html">Hier beitreten
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -799,7 +878,7 @@
          (nur-de / nur-en), weil das Retreat auf Englisch nur als Interessenhinweis erscheint. -->
     <!--nur-de-->
     <div class="kapitel-kopf reveal">
-      <p class="marke">04 — Offline-Angebote &amp; Kooperationen</p>
+      <p class="marke">04 · Offline-Angebote &amp; Kooperationen</p>
       <h2 class="lang">Gemeinsam in einem Raum.</h2>
     </div>
 
@@ -823,17 +902,17 @@
     </div>
 
     <div class="offline-teil reveal" id="gruppenangebote">
-      <p class="marke">04a — Gruppenangebote &amp; Kooperationen</p>
+      <p class="marke">04a · Gruppenangebote &amp; Kooperationen</p>
       <div class="lese">
         <p>Diese Sessions und Workshops halte ich für Gruppen.</p>
         <ul class="formate">
           <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu kommen.</p><p class="format-text">Über verschiedene Übungen tauchen wir in den Körper ein und erforschen, was gesehen werden will. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu sein.</p><p class="format-text">In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt kommen.</p></details></li>
-          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper zuzulassen?</p><p class="format-text">Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p class="format-text">Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem Weg.</p><p class="format-text">Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu entwickeln.</p></details></li>
+          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper zuzulassen?</p><p class="format-text">Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p class="format-text">Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem Weg.</p><p class="format-text">Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu entwickeln.</p><p class="format-text flinta">Offen für alle Frauen und FLINTA*.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Somatische Sessions</span><span class="format-dauer">~1 bis 1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Schattenarbeit, Anteilearbeit, Arbeit mit dem inneren Kind und mehr.</p><p class="format-text">Hier geben wir dem Raum, was wir sonst oft weghaben wollen. Nicht nur im Kopf, sondern mit dem ganzen Körper: fühlen, bewegen, erleben. Die Einladung, alles da sein zu lassen und neue Referenzerfahrungen für unser System zu machen.</p><p class="format-text">Mögliche Themen: Schatten, Anteile, inneres Kind, bestimmte Emotionen, Systeme und vieles mehr.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Verbundene Atemreisen</span><span class="format-dauer">~1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Conscious Connected Breathwork.</p><p class="format-text">Nach der nötigen Theorie geht es direkt in die verbundene Atemreise. Mit Atemhalten, Tönen und Berührung (wenn Du das möchtest) kannst Du tief mit Dir selbst in Kontakt kommen. Alles darf da sein.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Workshops: Nervensystem, innere Sicherheit und Selbstwert</span><span class="format-dauer">~1 bis 1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Nervensystemregulation ist in aller Munde. Aber was bedeutet es eigentlich, reguliert zu sein? Nicht, immer ruhig zu sein. Sondern flexibel zu sein und der Situation angemessen zu reagieren.</p><p class="format-text">Wie wir das erkennen, uns selbst begleiten und mehr Kapazität aufbauen, darum geht es in diesem Workshop. Verstehen und direkt im Körper erfahren. Denn ein chronisch dysreguliertes Nervensystem ist oft genau das, was uns von innerer Sicherheit und einem unantastbaren Selbstwert abhält.</p><p class="format-text">Und ja … es gibt auch ein paar „Regulationswerkzeuge“.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Somatisches Yin Yoga</span><span class="format-dauer">~1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Das perfekte Gegenstück zu den eher aktivierenden somatischen und Atem-Sessions. Yin Yoga ist eine Praxis der Hingabe, des Loslassens und der Ruhe: Sitzende und liegende Asanas werden mehrere Minuten gehalten, und jede Anspannung darf gehen. Klingt entspannt, ist aber manchmal gar nicht so leicht.</p><p class="format-text">Ich verbinde das mit Übungen zur Körperwahrnehmung und, je nach Thema, mit einer angeleiteten Meditation, um noch tiefer in den Körper einzutauchen.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Frauenkreise</span><span class="format-dauer">~1 bis 2 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Räume nur für Frauen* können so unglaublich nährend sein. Ich liebe es, wenn wir als Frauen zusammenkommen, uns sehen, halten und zelebrieren. Das ist pure Magie.</p><p class="format-text">Ich halte Frauenkreise zu ganz unterschiedlichen Themen und mit verschiedensten Übungen. Ein Raum, in dem jede genau so sein darf, wie sie in diesem Moment ist. Ohne Verurteilung, ohne Performance, ohne Konkurrenz.</p></details></li>
+          <li><details class="format"><summary><span class="format-name">Frauenkreise</span><span class="format-dauer">~1 bis 2 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Räume nur für Frauen können so unglaublich nährend sein. Ich liebe es, wenn wir als Frauen zusammenkommen, uns sehen, halten und zelebrieren. Das ist pure Magie.</p><p class="format-text">Ich halte Frauenkreise zu ganz unterschiedlichen Themen und mit verschiedensten Übungen. Ein Raum, in dem jede genau so sein darf, wie sie in diesem Moment ist. Ohne Verurteilung, ohne Performance, ohne Konkurrenz.</p><p class="format-text flinta">Offen für alle Frauen und FLINTA*.</p></details></li>
         </ul>
         <p>Alle meine Sessions und Workshops haben einen zeremoniellen Charakter, lassen sich individuell anpassen und finden auf Deutsch oder Englisch statt.</p>
         <details class="format ethik"><summary><span class="format-name">Meine Ethik</span><span class="format-pfeil" aria-hidden="true"></span></summary>
@@ -857,7 +936,7 @@
     </div>
 
     <div class="offline-teil reveal" id="offline-1zu1">
-      <p class="marke">04b — 1:1-Sessions</p>
+      <p class="marke">04b · 1:1-Sessions</p>
       <div class="lese">
         <p>Als Einzelsession, im Paket mit mehreren Sessions oder als Teil einer längeren Online-Begleitung.</p>
         <p>Mit meiner Methode Spirit of Body and Breath als Rahmen halte ich Dir in Präsenz einen <strong>kraftvollen, sicheren Raum</strong>. Hier kannst Du Dir, Deinem Körper und Deinen Themen tief begegnen.</p>
@@ -871,7 +950,7 @@
     </div>
 
     <div class="offline-teil reveal" id="retreat">
-      <p class="marke">04c — Retreat</p>
+      <p class="marke">04c · Retreat</p>
       <div class="lese">
         <p class="plakette">In Planung</p>
         <p>Yeiiii, <strong>ich plane mein erstes Retreat!</strong> Das wird magisch. Eine Reise zurück zu Dir. Ein Raum für <strong>tiefe Selbsterfahrung, echte Verbindung und Schwesternschaft</strong>.</p>
@@ -880,13 +959,13 @@
         <p><a class="knopf" href="warteliste-retreat.html">Warteliste
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
-        <p class="klein">Offen für alle Frauen und FLINTA*.</p>
+        <p class="flinta">Offen für alle Frauen und FLINTA*.</p>
       </div>
     </div>
     <!--/nur-de-->
     <!--nur-en
     <div class="kapitel-kopf reveal">
-      <p class="marke">04 — In person &amp; collaborations</p>
+      <p class="marke">04 · In person &amp; collaborations</p>
       <h2 class="lang">Together in one room.</h2>
     </div>
 
@@ -910,17 +989,17 @@
     </div>
 
     <div class="offline-teil reveal" id="gruppenangebote">
-      <p class="marke">04a — Group offerings &amp; collaborations</p>
+      <p class="marke">04a · Group offerings &amp; collaborations</p>
       <div class="lese">
         <p>These are the sessions and workshops I hold for groups.</p>
         <ul class="formate">
           <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Spirit of Body and Breath Session</span><span class="format-dauer">~2 to 2.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">My heart piece. A deep journey of somatic work and breath, to meet yourself more deeply and come into connection with the group.</p><p class="format-text">Through different exercises we dive into the body and explore what wants to be seen. No right, no wrong, just the permission to feel, experience, express and be.</p><p class="format-text">In the breath journey we surrender to the connected breath. With breath holds, sound and touch (if you want it), you can come into deep contact with yourself.</p></details></li>
-          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Female Rage Session<span class="format-hinweis">Content note: sexual violence</span></span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Everyone is talking about female empowerment and the patriarchy. But what does it mean to truly allow your rage, our collective rage at this system of oppression, in your body?</p><p class="format-text">It means power, expansion and newly released energy for everything you want to do and be. It means breaking patterns that are thousands of years old and have been passed down through generations.</p><p class="format-text">Having been raped by a man as a child, I know what it means to be an angry woman in the patriarchy. And I also know what it’s like to be cut off from that rage for 20 years, to have frightening outbursts and above all to be paralysed by guilt, shame and self-hatred. Finding access to my own rage and to our collective rage was probably the biggest breakthrough on my path.</p><p class="format-text">This process can be intense. That’s exactly what this space is for: a safe container to connect with this rage and everything that comes with it, among sisters, and to build a healthy relationship with it.</p></details></li>
+          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Female Rage Session<span class="format-hinweis">Content note: sexual violence</span></span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Everyone is talking about female empowerment and the patriarchy. But what does it mean to truly allow your rage, our collective rage at this system of oppression, in your body?</p><p class="format-text">It means power, expansion and newly released energy for everything you want to do and be. It means breaking patterns that are thousands of years old and have been passed down through generations.</p><p class="format-text">Having been raped by a man as a child, I know what it means to be an angry woman in the patriarchy. And I also know what it’s like to be cut off from that rage for 20 years, to have frightening outbursts and above all to be paralysed by guilt, shame and self-hatred. Finding access to my own rage and to our collective rage was probably the biggest breakthrough on my path.</p><p class="format-text">This process can be intense. That’s exactly what this space is for: a safe container to connect with this rage and everything that comes with it, among sisters, and to build a healthy relationship with it.</p><p class="format-text flinta">Open to all women and FLINTA*.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Somatic sessions</span><span class="format-dauer">~1 to 1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Shadow work, parts work, inner child work and more.</p><p class="format-text">Here we give space to what we usually want to push away. Not just in our heads, but with our whole body: feeling, moving, experiencing. An invitation to let everything be there and to create new reference experiences for our system.</p><p class="format-text">Possible themes: shadows, parts, the inner child, specific emotions, systems and much more.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Connected breath journeys</span><span class="format-dauer">~1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Conscious Connected Breathwork.</p><p class="format-text">After the theory you need, we go straight into the connected breath journey. With breath holds, sound and touch (if you’d like), you can come into deep contact with yourself. Everything is allowed to be there.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Workshops: nervous system, inner safety and self-worth</span><span class="format-dauer">~1 to 1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Nervous system regulation is everywhere right now. But what does it actually mean to be regulated? Not being calm all the time. But being flexible and responding in a way that fits the situation.</p><p class="format-text">How we recognise this, support ourselves and build more capacity is what this workshop is about. Understanding it and experiencing it directly in the body. Because a chronically dysregulated nervous system is often exactly what keeps us from inner safety and an unshakeable sense of self-worth.</p><p class="format-text">And yes … there are a few “regulation tools” too.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Somatic Yin Yoga</span><span class="format-dauer">~1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">The perfect counterpart to the more activating somatic and breath sessions. Yin Yoga is a practice of surrender, letting go and stillness: seated and lying asanas are held for several minutes, and every bit of tension is allowed to go. Sounds relaxing, but sometimes it’s not that easy at all.</p><p class="format-text">I combine it with body awareness exercises and, depending on the theme, a guided meditation to dive even deeper into the body.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Women’s circles</span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Spaces just for women* can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure magic.</p><p class="format-text">I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no competition.</p></details></li>
+          <li><details class="format"><summary><span class="format-name">Women’s circles</span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Spaces just for women* can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure magic.</p><p class="format-text">I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no competition.</p><p class="format-text flinta">Open to all women and FLINTA*.</p></details></li>
         </ul>
         <p>All my sessions and workshops have a ceremonial character, can be <strong>tailored to you</strong> and are held in German or English.</p>
         <details class="format ethik"><summary><span class="format-name">My ethics</span><span class="format-pfeil" aria-hidden="true"></span></summary>
@@ -944,7 +1023,7 @@
     </div>
 
     <div class="offline-teil reveal" id="offline-1zu1">
-      <p class="marke">04b — 1:1 sessions</p>
+      <p class="marke">04b · 1:1 sessions</p>
       <div class="lese">
         <p>As a single session, a package of several sessions, or as part of a longer online journey.</p>
         <p>With my method Spirit of Body and Breath as the frame, I hold a <strong>powerful, safe space</strong> for you in person, where you can meet yourself, your body and your themes deeply.</p>
@@ -958,7 +1037,7 @@
     </div>
 
     <div class="offline-teil reveal" id="retreat">
-      <p class="marke">04c — Retreat</p>
+      <p class="marke">04c · Retreat</p>
       <div class="lese">
         <p class="plakette">In planning, in German for now</p>
         <p>Connecting in person and really feeling each other in presence is something else entirely. That is why I am planning to host a retreat.</p>
@@ -977,11 +1056,27 @@
 
 
 <!-- ══════════ KONTAKT ══════════ -->
-<section id="kontakt" class="boden-zart">
+<section id="kontakt" class="boden-rosa">
   <div class="buehne">
     <div class="kapitel-kopf reveal">
-      <p class="marke">05 — Kontakt &amp; Check-in-Call</p>
+      <p class="marke">05 · Kontakt &amp; Check-in-Call</p>
     </div>
+    <!-- Großer Website-Check: zuerst Check-in-Call, dann Anfragen -->
+    <p class="lese reveal kontakt-einleitung kontakt-begleitung">Du interessierst Dich für eine <strong>langfristige Begleitung</strong>? Dann buch Dir hier gern einen ersten <strong>Check-in-Call</strong>.</p>
+    <div class="kennenlernen-block karte reveal">
+      <!--baustein:kennenlernen-->
+      <h3>Lass uns kennenlernen</h3>
+      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
+      <ol class="schritte">
+        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Check-in-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
+      </ol>
+      <p class="schritte-zusatz">Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
+      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <!--/baustein:kennenlernen-->
+    </div>
+
     <p class="lese reveal kontakt-einleitung">Für Anfragen zu <strong>Offline-Sessions</strong>, <strong>Kooperationen</strong> und alle anderen <strong>Fragen</strong> kannst Du mir hier direkt eine Nachricht schicken.</p>
 
     <form id="form" class="reveal" novalidate>
@@ -1012,21 +1107,6 @@
     </form>
 
     <p class="zweitweg kontakt-mail reveal">Lieber direkt per E-Mail? <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a></p>
-
-    <!-- 02.12. (Lilly): Abschluss mit dem Kennenlern-Ablauf -->
-    <p class="lese reveal kontakt-einleitung kontakt-begleitung">Du interessierst Dich für eine <strong>langfristige Begleitung</strong>? Dann buch Dir hier gern einen ersten <strong>Check-in-Call</strong>.</p>
-    <div class="kennenlernen-block karte reveal">
-      <!--baustein:kennenlernen-->
-      <h3>Lass uns kennenlernen</h3>
-      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
-      <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Check-in-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
-      </ol>
-      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-      <!--/baustein:kennenlernen-->
-    </div>
   </div>
 </section>
 
@@ -1039,9 +1119,9 @@
       <h3>Wenn es gerade akut ist</h3>
       <p>Meine Arbeit ersetzt keine Psychotherapie und keine ärztliche Behandlung. Wenn es Dir gerade sehr schlecht geht, wende Dich bitte an Menschen, die rund um die Uhr für Dich da sind:</p>
       <ul>
-        <li><b>Telefonseelsorge</b> — <a href="tel:08001110111">0800 111 0 111</a> und <a href="tel:08001110222">0800 111 0 222</a>, kostenlos, Tag und Nacht</li>
-        <li><b>Bundesweites Info-Telefon Depression</b> — <a href="tel:08003344533">0800 33 44 533</a></li>
-        <li><b>Essstörungen</b> — Beratung der BZgA: <a href="tel:022189920411">0221 89 20 411</a></li>
+        <li><b>Telefonseelsorge:</b> <a href="tel:08001110111">0800 111 0 111</a> und <a href="tel:08001110222">0800 111 0 222</a>, kostenlos, Tag und Nacht</li>
+        <li><b>Bundesweites Info-Telefon Depression:</b> <a href="tel:08003344533">0800 33 44 533</a></li>
+        <li><b>Essstörungen:</b> Beratung der BZgA, <a href="tel:022189920411">0221 89 20 411</a></li>
         <li>Im Notfall: <b>112</b> oder die nächste psychiatrische Klinik</li>
         <li>Du bist nicht in Deutschland? Auf <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> findest Du kostenlose, vertrauliche Hilfsangebote in Deinem Land.</li>
       </ul>
@@ -1105,6 +1185,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-12-02m" defer></script>
+<script src="assets/site.js?v=2026-12-02p" defer></script>
 </body>
 </html>

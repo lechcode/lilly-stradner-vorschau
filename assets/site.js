@@ -257,7 +257,10 @@
     var hoehe = window.innerHeight;
     var imKontakt = kontakt && kontakt.getBoundingClientRect().top < hoehe * 0.8;
     var imFuss = fuss && fuss.getBoundingClientRect().top < hoehe;
-    document.body.classList.toggle('cta-zeigen', nachHero && !imKontakt && !imFuss);
+    var angedockt = Array.prototype.some.call(document.querySelectorAll('.andock'), function(el){
+      var r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < hoehe;
+    });
+    document.body.classList.toggle('cta-zeigen', nachHero && !imKontakt && !imFuss && !angedockt);
   }
   window.addEventListener('scroll', ctaPruefen, {passive:true});
   window.addEventListener('resize', ctaPruefen);
@@ -355,7 +358,8 @@
         g1 = Math.floor(100 * ziel1 / breite100(h1) * 100) / 100;
     hero.style.setProperty('--h1-groesse', g1 + 'px');
 
-    /* 2. Grundlage: oben buendig, so gross wie moeglich bis 1,35vw */
+    /* 2. Grundlage: oben buendig (entfaellt, wenn die Zeile fehlt) */
+    if (grund) {
     var k1 = masse(h1, g1, 'T'),
         zielG = grund.getBoundingClientRect().width,
         wunsch = Math.min(21.6, Math.max(16, window.innerWidth * 0.0135)),
@@ -364,6 +368,7 @@
     hero.style.setProperty('--grund-groesse', gG + 'px');
     hero.style.setProperty('--grund-zeile', zeile + 'px');
     hero.style.setProperty('--grund-oben', (kappeOben(k1, g1) - kappeOben(masse(grund, gG, 'U'), zeile)) + 'px');
+    }
 
     /* 3. Fotohoehe: alles auf einen Bildschirm, hoechstens 50vh,
           und beide Fotos muessen nebeneinander in die Spalte passen */
@@ -372,12 +377,15 @@
         bild = dipt.querySelector('img').getBoundingClientRect(),
         jahr = dr.bottom - bild.bottom,
         as = getComputedStyle(absatz),
+        skala = hero.querySelector('.skala'),
+        sk = skala ? getComputedStyle(skala) : null,
         rest = jahr + absatz.getBoundingClientRect().height + parseFloat(as.marginTop) + parseFloat(as.marginBottom)
-               + wege.getBoundingClientRect().height,
+               + wege.getBoundingClientRect().height
+               + (skala ? skala.getBoundingClientRect().height + parseFloat(sk.marginTop) + parseFloat(sk.marginBottom) : 0),
         unten = Math.max(16, window.innerHeight * 0.035),
         frei = window.innerHeight - unten - (dr.top - hr.top) - rest,
         passt = (dr.width - 24) * 7 / 10,
-        hoehe = Math.max(220, Math.min(frei, window.innerHeight * 0.5, passt));
+        hoehe = Math.max(200, Math.min(frei, window.innerHeight * 0.5, passt));
     hero.style.setProperty('--foto-hoehe', Math.floor(hoehe) + 'px');
   }
 
@@ -496,4 +504,32 @@
   window.addEventListener('scroll', pruefen, { passive: true });
   window.addEventListener('resize', pruefen);
   pruefen();
+})();
+
+
+/* ── Skala auf der Startseite (Großer Website-Check) ─────────────────────
+   Die Zahl bleibt nur auf diesem Gerät im Browser. Sie wird nirgends
+   gespeichert oder gesendet. */
+(function(){
+  var skala = document.getElementById('skala');
+  if (!skala) return;
+  var regler = skala.querySelector('#skala-wert'),
+      anzeige = skala.querySelector('.skala-anzeige'),
+      knopf = skala.querySelector('.skala-knopf'),
+      zahlen = skala.querySelectorAll('.skala-zahl'),
+      teile = skala.querySelectorAll('.skala-antwort > div');
+  function setzen(w){
+    regler.value = w;
+    anzeige.textContent = w;
+    regler.style.setProperty('--wert', (w * 10) + '%');
+    zahlen.forEach(function(z){ z.classList.toggle('an', +z.dataset.zahl === +w); });
+  }
+  regler.addEventListener('input', function(){ setzen(regler.value); });
+  zahlen.forEach(function(z){ z.addEventListener('click', function(){ setzen(z.dataset.zahl); regler.focus(); }); });
+  knopf.addEventListener('click', function(){
+    var w = +regler.value, bereich = w >= 9 ? 'hoch' : (w >= 4 ? 'mitte' : 'tief');
+    teile.forEach(function(t){ t.hidden = t.dataset.bereich !== bereich; });
+    skala.classList.add('beantwortet');
+  });
+  setzen(regler.value);
 })();
