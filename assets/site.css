@@ -1394,3 +1394,32 @@ html,body{overflow-x:clip}
   .fenster-ganz::after{display:none}
   .fenster-ganz .fenster-inhalt{margin:0 auto; padding:2rem 0 2.6rem}
 }
+
+/* ── 03.12. Handy-Feinschliff ─────────────────────────────── */
+/* Pfeil am Ende von 01: oben und unten gleich viel Luft */
+#ueber-mich{padding-bottom:2rem}
+.abschnitt-pfeil{margin:2rem 0 0}
+/* Yoga-Foto flacher, weniger Abstand bis „Mein Weg" */
+.weg-bild.randlos img{aspect-ratio:2/1; object-position:50% 55%}
+.weg-bild + .werdegang{margin-top:1.6rem; padding-top:0; border-top:0}
+/* nach „Durch all das …" nur eine Zeile Abstand */
+.weg-schluss{margin-bottom:0}
+.werdegang + * .arbeit-schluss,.arbeit-schluss{margin-top:1.6rem}
+/* 03 am Handy: Text liegt hell auf dem Laptop-Foto, kein schwarzes Feld */
+@media (max-width:759.98px){
+  .fenster-ganz{display:flex; min-height:clamp(24rem,70vh,34rem); background:var(--creme)}
+  .fenster-ganz .fenster-bild{position:absolute; top:-12%; height:124%; object-fit:cover; transform:none}
+  .fenster-ganz::after{display:block; background:linear-gradient(180deg, #F7F0E6d9 0%, #F7F0E6c7 50%, #F7F0E6e0 100%)}
+  .fenster-ganz .fenster-inhalt{padding:clamp(3rem,8vw,5rem) 0}
+  .fenster-ganz .fenster-inhalt .marke{color:var(--bordeaux) !important}
+  .fenster-ganz .fenster-inhalt .marke::before,.fenster-ganz .fenster-inhalt .marke::after{background:var(--gold)}
+  .fenster-ganz .fenster-inhalt p:not(.marke),.fenster-ganz .fenster-inhalt .einstieg-gross{color:var(--tinte); text-shadow:none}
+  .fenster-ganz .fenster-inhalt strong{color:var(--tinte)}
+  .fenster-ganz .fenster-inhalt a{color:var(--bordeaux)}
+}
+@media (max-width:759.98px){
+  .fenster-inhalt h2{font-size:clamp(1.45rem,6.6vw,2rem)}
+  .arbeit-schluss{margin-top:.6rem}
+  .fenster-ganz::after{background:linear-gradient(180deg, #F7F0E6a6 0%, #F7F0E6c2 50%, #F7F0E6a6 100%)}
+  .fenster-ganz .fenster-inhalt a{color:var(--bordeaux) !important; text-decoration-color:var(--bordeaux)}
+}
