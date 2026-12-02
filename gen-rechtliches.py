@@ -115,8 +115,9 @@ SEITEN.append(dict(
       <h2>Angaben gemäß § 5 DDG</h2>
       <p>
         Lilly Stradner<br>
-        Im Strohsiek 11a<br>
-        33613 Bielefeld<br>
+        c/o Impressumservice Dein-Impressum<br>
+        Stettiner Str. 41<br>
+        35410 Hungen<br>
         Deutschland
       </p>
 
@@ -158,8 +159,9 @@ SEITEN.append(dict(
       <h2>Information under section 5 DDG</h2>
       <p>
         Lilly Stradner<br>
-        Im Strohsiek 11a<br>
-        33613 Bielefeld<br>
+        c/o Impressumservice Dein-Impressum<br>
+        Stettiner Str. 41<br>
+        35410 Hungen<br>
         Germany
       </p>
 
@@ -204,7 +206,7 @@ SEITEN.append(dict(
         Formulare schickst. Für die Anmeldung zur Community und zu den Wartelisten nutze ich Dienste von Google (mehr dazu unten).</p>
 
       <h2>Verantwortliche</h2>
-      <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
+      <p>Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
 
       <h2>Hosting</h2>
       <p>Diese Seite wird bei <strong>GitHub Pages</strong> gehostet (GitHub Inc., 88 Colin P Kelly Jr
@@ -303,7 +305,7 @@ SEITEN.append(dict(
         signing up to the community and the waiting lists, I use services provided by Google (see below).</p>
 
       <h2>Controller</h2>
-      <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
+      <p>Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
 
       <h2>Hosting</h2>
       <p>This site is hosted on <strong>GitHub Pages</strong> (GitHub Inc., 88 Colin P Kelly Jr Street,
@@ -399,7 +401,7 @@ SEITEN.append(dict(
     <div class="spalte">
       <h2>1 · Geltungsbereich</h2>
       <p>Diese Bedingungen gelten für alle Begleitungen, Sessions, Gruppenangebote und digitalen
-        Inhalte von Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld.</p>
+        Inhalte von Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen.</p>
 
       <h2>2 · Was diese Arbeit ist — und was nicht</h2>
       <p>Die Begleitung ist eine somatische Prozessbegleitung. Sie ist <strong>keine Heilbehandlung,
@@ -456,7 +458,7 @@ SEITEN.append(dict(
     <div class="spalte">
       <h2>1 · Scope</h2>
       <p>These terms apply to all sessions, group offerings and digital content provided by
-        Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, Germany.</p>
+        Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany.</p>
 
       <h2>2 · What this work is — and what it is not</h2>
       <p>This is somatic process facilitation. It is <strong>not medical treatment, not psychotherapy
