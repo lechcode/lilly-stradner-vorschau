@@ -90,7 +90,7 @@ ALLE = [
     ('alt="Ein Altar aus orangen und roten Blüten mit einer Kerze in der Mitte."', 'alt="An altar of orange and red flowers with a candle in the middle."'),
     ('content="Lilly Stradner, traumainformierte somatische Prozessbegleitung. Für eine gesunde, liebevolle Beziehung zu Dir selbst und Deinem Körper. Mit somatischer Arbeit und Breathwork, online und vor Ort. Unverbindlicher Check-in-Call."', 'content="Lilly Stradner, trauma-informed somatic process facilitation. For a healthy, loving relationship with yourself and your body. With somatic work and breathwork, online and in person. Free, no-strings check-in call."'),
     ('<figcaption>Ich, ungefähr bei einer 2</figcaption>', '<figcaption>Me at around a 2</figcaption>'),
-    ('<figcaption>Ich heute: zwischen 9 und 10</figcaption>', '<figcaption>Me today: between 9 and 10</figcaption>'),
+    ('<figcaption>Ich heute: meist zwischen einer 9&nbsp;und&nbsp;10</figcaption>', '<figcaption>Me today: mostly between a 9&nbsp;and&nbsp;a&nbsp;10</figcaption>'),
     ('<span>Tippe auf ein Feld, um zu erfahren, worum es darin geht.</span>', '<span>Tap a field to find out what it is about.</span>'),
     ('<span class="mini-vor">Meine Methode:</span>', '<span class="mini-vor">My method:</span>'),
     ('<span>03</span> Online-Angebote</a>', '<span>03</span> Online offers</a>'),
