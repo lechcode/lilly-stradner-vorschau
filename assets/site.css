@@ -1437,3 +1437,20 @@ html,body{overflow-x:clip}
   .fenster-ganz .fenster-inhalt strong{color:#fff}
   .fenster-ganz .fenster-inhalt a{color:#fff !important; text-decoration-color:#D9BC86}
 }
+
+/* ── 03.12. (Lilly): Handy-Feinschliff Start und Skala ───────── */
+/* Knopf immer genau mittig: Zahl links daneben, ohne den Knopf zu verschieben */
+.skala-band .skala-aktion{display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:1rem; align-items:center}
+.skala-band .skala-anzeige{justify-self:end}
+@media (max-width:1023.98px){
+  /* weniger Luft zwischen Pfeil und „Ich weiß doch eigentlich …" */
+  .hero{padding-bottom:.6rem}
+  .skala-band{padding-top:1.6rem}
+  /* Unterzeile mittig */
+  .hero .zeile{text-align:center}
+}
+@media (max-width:600px){
+  /* Hand näher an die Skala: unten links neben der Legende */
+  .skala-band .skala-frage{position:relative; display:block}
+  .skala-band .skala .hand{position:absolute; left:1.4rem; top:calc(100% + .7rem); width:1.5rem; height:1.5rem; margin:0}
+}
