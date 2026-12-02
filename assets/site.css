@@ -1349,3 +1349,26 @@ section.hat-fenster{padding-top:0}
 .fenster-unten .fenster-inhalt{padding-bottom:clamp(1.6rem,4vw,2.6rem)}
 .fenster-unten::after{background:linear-gradient(180deg, #1a0f0c33 0%, #1a0f0c33 40%, #1a0f0cd9 100%)}
 @media (min-width:760px){ .fenster-unten .fenster-bild{object-position:50% 52% !important} }
+
+/* ── 03.12. Fotos Runde 2 ─────────────────────────────────── */
+/* Foto-Fenster als Karte im Text (abgerundet, nicht randlos) */
+.fenster-karte{border-radius:14px; max-width:64rem; margin:clamp(2.4rem,5vw,3.6rem) auto; min-height:clamp(20rem,52vh,30rem)}
+.fenster-karte .fenster-inhalt{width:min(100% - 2.5rem, 42rem)}
+.fenster-dunkel::after{background:linear-gradient(180deg, #140b09b3 0%, #140b0999 45%, #140b09c7 100%)}
+.fenster-titel,.fenster-inhalt .fenster-titel{font:400 var(--h2)/1.2 var(--kopf) !important; color:#fff !important; margin-top:.4rem !important}
+.fenster-inhalt .satz-gross{color:#fff; font-size:clamp(1.6rem,3.2vw,2.4rem); margin:.6rem 0 0}
+.fenster-inhalt h3{color:#fff; font-size:var(--h2); margin:0 0 .8rem}
+.fenster-inhalt .weg-einleitung{font-size:clamp(1.05rem,1.6vw,1.2rem); color:#FBF3EA}
+/* Text auf Foto in der 1:1-Box */
+.foto-text{margin:2.4rem 0}
+.foto-text .fenster-inhalt{text-align:left; width:min(100% - 2.4rem, 40rem)}
+.foto-text .zwischen{color:#F3E2C4; margin-top:0}
+.foto-text p{color:#FBF3EA}
+/* Einstiegssatz in 01, etwas größer als der Text */
+.einstieg-satz{max-width:var(--text-breite); margin:2.4rem auto 0; font:400 clamp(1.3rem,2.2vw,1.65rem)/1.35 var(--kopf); color:var(--tinte)}
+/* Mein Weg: Ausbildungen farbig hinterlegt */
+.weg-liste li.betont{background:#EDE1CA; border-left:3px solid #C9A35B; border-radius:0 8px 8px 0; padding:.8rem 1rem .8rem 14px}
+/* Abschnitte ohne Foto daneben */
+.paar.einzeln{grid-template-columns:minmax(0,1fr) !important; max-width:var(--text-breite)}
+.fenster-karte.fenster-unten .fenster-bild{object-position:50% 18% !important}
+.fenster-karte.fenster-unten::after{background:linear-gradient(180deg, #140b0940 0%, #140b0966 40%, #140b09e6 100%)}
