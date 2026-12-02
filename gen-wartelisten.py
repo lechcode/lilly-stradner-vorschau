@@ -29,17 +29,6 @@ FUSS = vorlage[FUSS_START:]
 
 HERZ = '<svg class="herz-zeichen" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
 
-# Community-Abschnitt aus index.html übernehmen (für die Danke-Ansicht), damit er immer gleich ist
-_index = (W / "index.html").read_text(encoding="utf-8")
-_c = _index[_index.index('<section id="community">'):]
-_heute = re.search(r'\n(\s*<p><strong>Heute weiß ich:.*?)\n\s*</div>', _c, re.S).group(1)
-_weiter = re.search(r'<div class="community-weiter reveal">\n(.*?)\n    </div>', _c, re.S).group(1)
-_heute = _heute.split('\n      </div>')[0]
-COMMUNITY = ('      <div class="danke-community">\n'
-             '        <p class="plakette">Kostenlos und unverbindlich</p>\n'
-             '        <h2>Transformation geschieht nicht allein.</h2>\n'
-             + _heute.strip('\n') + '\n' + _weiter + '\n      </div>\n')
-
 PFEIL = '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 
@@ -182,7 +171,11 @@ def seite(datei, titel, beschreibung, h1, gruss, haupt, einwilligung, zusatz_tei
       <h1 id="danke-titel">Juhuuu, ich freu mich! {HERZ}</h1>
       <p class="danke-gross">Voll cool, dass Du dabei bist. Ich melde mich bei Dir, sobald es so weit ist.</p>
       <p>Bis dahin schau Dir doch super gerne meine Online-Community an:</p>
-{COMMUNITY}      <p class="danke-gruss">xx love, Lilly</p>
+      <!-- 02.12. (Lilly): kein Text hier, sondern ein Link zum normalen Abschnitt auf der Startseite -->
+      <p><a class="knopf" href="index.html#community">Zur Online-Community
+        {PFEIL}
+      </a></p>
+      <p class="danke-gruss">xx love, Lilly</p>
     </section>
 
   </div>
@@ -335,7 +328,10 @@ def seite_en():
     <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
       <h1 id="danke-titel">Yaaay, thank you! {HERZ}</h1>
       <p class="danke-gross">I’m so happy you’re here. As soon as I open up English offers, I’ll get back to you.</p>
-      <p>Until then, come and say hi on Instagram: <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a></p>
+      <p>Until then, feel free to check out my online 1:1 journey:</p>
+      <p><a class="knopf" href="en.html#begleitung">My 1:1 journey
+        {PFEIL}
+      </a></p>
       <p class="danke-gruss">xx love, Lilly</p>
     </section>
 
