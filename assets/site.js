@@ -551,3 +551,25 @@
   });
   setzen(regler.value);
 })();
+
+/* ── Foto-Fenster: Bild wandert beim Scrollen langsamer mit (03.12.) ── */
+(function(){
+  var fenster = Array.prototype.slice.call(document.querySelectorAll('[data-fenster]'));
+  if (!fenster.length) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var laeuft = false;
+  function bewegen(){
+    laeuft = false;
+    var h = window.innerHeight;
+    fenster.forEach(function(f){
+      var r = f.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > h + 100) return;
+      var anteil = (r.top + r.height / 2 - h / 2) / (h + r.height);   /* -0,5 … 0,5 */
+      f.querySelector('.fenster-bild').style.transform = 'translate3d(0,' + (anteil * -22).toFixed(2) + '%,0)';
+    });
+  }
+  function planen(){ if (!laeuft){ laeuft = true; (window.requestAnimationFrame || setTimeout)(bewegen); } }
+  window.addEventListener('scroll', planen, { passive: true });
+  window.addEventListener('resize', planen);
+  setTimeout(bewegen, 50);
+})();

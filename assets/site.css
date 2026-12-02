@@ -1303,3 +1303,49 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
 /* solange der Schieber noch wandert: keine feste Zahl anzeigen */
 .skala:not(.beruehrt) .skala-anzeige{visibility:hidden}
 .skala:not(.beruehrt) .skala-zahl.an{background:none; color:var(--tinte-2)}
+
+/* ── 03.12.: Goldbeige statt Pink ─────────────────────────── */
+.boden-rosa{background:#EDE1CA}
+#essen .falte{background:#EDE1CA}
+
+/* ── Foto-Fenster: abgedunkeltes Foto mit dem Abschnittskopf ── */
+section.hat-fenster{padding-top:0}
+.fenster{position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center;
+  min-height:clamp(22rem, 62vh, 36rem); margin-bottom:clamp(2.6rem,6vw,4.5rem); background:#1d1310; isolation:isolate}
+.fenster-bild{position:absolute; left:0; top:-12%; width:100%; height:124%; object-fit:cover; z-index:-2; will-change:transform}
+.fenster::after{content:''; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(180deg, #1a0f0c8c 0%, #1a0f0c66 45%, #1a0f0ca6 100%)}
+.fenster-inhalt{width:min(100% - 2.5rem, 48rem); padding:clamp(3rem,8vw,5rem) 0; text-align:center; color:#FBF3EA}
+.fenster-inhalt .kapitel-kopf{margin:0 auto}
+.fenster-inhalt .marke{color:#F3E2C4 !important}
+.fenster-inhalt .marke::before,.fenster-inhalt .marke::after{background:#D9BC86}
+.fenster-inhalt h2,.fenster-inhalt h2.lang{color:#fff; margin-top:.4rem; text-shadow:0 2px 18px #00000059}
+.fenster-inhalt p:not(.marke){color:#FBF3EA; text-shadow:0 1px 12px #00000066}
+.fenster-inhalt .fenster-satz,.fenster-inhalt .einstieg-gross{font:400 clamp(1.15rem,2vw,1.5rem)/1.5 var(--kopf); max-width:40rem; margin:.6rem auto 0; text-align:center}
+.fenster-inhalt strong{color:#fff}
+.fenster-inhalt a{color:#fff; text-decoration-color:#D9BC86}
+.fenster-inhalt .reveal{opacity:1 !important; transform:none !important}
+/* auf dunkelroten Abschnitten: Fenster ohne Lücke darunter, Inhalt beginnt mit Abstand */
+.boden-glut .fenster{margin-bottom:clamp(2.6rem,6vw,4rem)}
+
+/* Fotos in den Abschnitten */
+.weg-bild{max-width:56rem; margin:3.4rem auto 0}
+.weg-bild img,.teaser-bild img,.box-bild img,.reihe-bild img{width:100%; height:auto; display:block; border-radius:10px; box-shadow:0 12px 28px #2b1a1726}
+.weg-bild img{aspect-ratio:16/8; object-fit:cover; object-position:50% 40%}
+.weg-bild + .werdegang{margin-top:2.4rem}
+.teaser-bild{margin:.4rem 0 1.4rem}
+.teaser-bild img{aspect-ratio:4/3; object-fit:cover}
+.box-bild{margin:.4rem 0 1.6rem}
+.box-bild.breit img{aspect-ratio:2/1; object-fit:cover}
+@media (min-width:760px){
+  .box-bild.seite{float:right; width:38%; margin:0 0 1.2rem 1.8rem}
+}
+.box-bild.seite img{aspect-ratio:4/5; object-fit:cover}
+.bild-reihe{display:grid; grid-template-columns:repeat(3,1fr); gap:.7rem; margin:.4rem 0 1.6rem}
+.reihe-bild{margin:0}
+.reihe-bild img{aspect-ratio:4/5; object-fit:cover; box-shadow:0 8px 20px #2b1a1726}
+.offline-teil::after{content:''; display:block; clear:both}
+.fenster-unten{align-items:flex-end}
+.fenster-unten .fenster-inhalt{padding-bottom:clamp(1.6rem,4vw,2.6rem)}
+.fenster-unten::after{background:linear-gradient(180deg, #1a0f0c33 0%, #1a0f0c33 40%, #1a0f0cd9 100%)}
+@media (min-width:760px){ .fenster-unten .fenster-bild{object-position:50% 52% !important} }

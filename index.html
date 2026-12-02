@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02q">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02q">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02q">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-03c">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-03c">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-03c">
 </head>
 <body>
 
@@ -212,10 +212,15 @@
 
 <!-- ══════════ 01 · ÜBER MICH ══════════
      Text 1:1 aus Lillys PDF (Runde 2). -->
-<section id="ueber-mich" class="boden-rosa">
-  <div class="buehne">
+<section id="ueber-mich" class="hat-fenster boden-rosa">
+  <div class="fenster" data-fenster>
+    <img class="fenster-bild" src="assets/img/fenster-meer-1100.jpg" srcset="assets/img/fenster-meer-700.jpg 700w, assets/img/fenster-meer-1100.jpg 1100w" sizes="100vw" style="object-position:50% 22%" loading="lazy" decoding="async" alt="Lilly sitzt bei Sonnenuntergang im Meer und hält das Gesicht ins Licht.">
+    <div class="fenster-inhalt">
     <div class="kapitel-kopf reveal"><p class="marke">01 · Über mich und meine Geschichte</p></div>
-
+    <div class="kapitel-kopf reveal"><h2>Stell Dir vor, Du wächst in einer augenscheinlich „ganz normalen Familie“ auf.</h2></div>
+    </div>
+  </div>
+  <div class="buehne">
     <!-- W12: Trigger-Hinweis vor der Geschichte. -->
     <div class="hinweis reveal">
       <strong>Kurz vorweg:</strong> In diesem Kapitel spreche ich offen über Essstörung, Suizidgedanken und sexuelle Gewalt. Wenn Dir das gerade zu nah geht, springe hier gern direkt zu <a href="#arbeit">meiner Arbeit</a>.
@@ -226,8 +231,6 @@
       And if you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.
       nur-en-->
     </div>
-
-    <div class="kapitel-kopf reveal"><h2>Stell Dir vor, Du wächst in einer augenscheinlich „ganz normalen Familie“ auf.</h2></div>
 
     <div class="lese reveal">
       <p>Haus, Garten, Schule, Urlaub.<br>Doch trotzdem <strong>hasst Du Dich selbst abgrundtief</strong>, seitdem Du denken kannst.<br>Du kannst nicht anders, als ständig zu essen, <strong>schämst Dich für Deinen Körper</strong> und verstehst einfach nicht, warum Du so viel schlimmer bist als alle anderen.</p>
@@ -336,10 +339,16 @@
 
 
 <!-- ══════════ 02 · MEINE ARBEIT ══════════ -->
-<section id="arbeit" class="boden-creme">
+<section id="arbeit" class="hat-fenster boden-creme">
+  <div class="fenster" data-fenster>
+    <img class="fenster-bild" src="assets/img/fenster-see-1100.jpg" srcset="assets/img/fenster-see-700.jpg 700w, assets/img/fenster-see-1100.jpg 1100w" sizes="100vw" style="object-position:50% 60%" loading="lazy" decoding="async" alt="Lilly steht barfuß in einem grünen See zwischen Bäumen.">
+    <div class="fenster-inhalt">
+    <div class="kapitel-kopf reveal"><p class="marke">02 · Meine Arbeit</p>
+      <p class="gross fenster-satz">Das Herzstück meiner Arbeit: vom Verstand in den Körper. In die Verkörperung.</p>
+    </div>
+    </div>
+  </div>
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">02 · Meine Arbeit</p></div>
-
     <div class="arbeit-auftakt">
       <!-- Runde 2: das Modell einmal klein vorweg — nicht klickbar, nur das Bild.
            Das grosse, interaktive steht weiter unten bei #methode. -->
@@ -515,7 +524,6 @@
     </div>
 
     <div class="lese reveal">
-      <p class="gross">Das Herzstück meiner Arbeit: vom Verstand in den Körper. In die Verkörperung.</p>
       <p>Oft wissen wir schon so viel. Doch <strong>Transformation geschieht, wenn wir lernen, es wirklich im Hier und Jetzt zu leben.</strong><br>Unseren wundervollen Kopf nehmen wir natürlich trotzdem mit, genauso wie alles, was sich jenseits von Worten zeigt, wenn Du dafür offen bist.</p>
     </div>
 
@@ -550,6 +558,7 @@
     <!-- 20.11. (Lilly): „Woher ich komme" heisst jetzt „Mein Weg". Das Foto ist
          vorerst raus (neues Bild folgt), der Text nimmt die Breite ein.
          Darunter „Lass uns kennenlernen" statt des alten Kennenlern-Knopfs. -->
+    <figure class="weg-bild reveal"><img src="assets/img/weg-yoga-783.jpg" srcset="assets/img/weg-yoga-783.jpg 783w" sizes="(min-width:900px) 40rem, 90vw" loading="lazy" decoding="async" alt="Lilly in einer Yogahaltung in einem hellen Raum vor großen Fenstern."></figure>
     <div class="werdegang reveal" id="werdegang">
       <div class="lese">
         <h3>Mein Weg</h3>
@@ -625,8 +634,10 @@
 
 <!-- ══════════ 03 · ONLINE-BEGLEITUNGEN ══════════
      Runde 2: Bordeaux-Boden — Lilly will mehr Rot statt Schwarz. -->
-<section id="begleitung" class="boden-glut">
-  <div class="buehne">
+<section id="begleitung" class="hat-fenster boden-glut">
+  <div class="fenster" data-fenster>
+    <img class="fenster-bild" src="assets/img/fenster-kerze-1100.jpg" srcset="assets/img/fenster-kerze-700.jpg 700w, assets/img/fenster-kerze-1100.jpg 1100w" sizes="100vw" style="object-position:50% 55%" loading="lazy" decoding="async" alt="Lilly an einem Tisch mit brennender Kerze vor hohen Fenstern, aus ihrer Hand steigt Rauch auf.">
+    <div class="fenster-inhalt">
     <div class="kapitel-kopf reveal">
       <p class="marke">03 · Online-Angebote</p>
       <!--nur-de-->
@@ -636,7 +647,9 @@
       <p class="einstieg-gross"><strong>For you, if you’re serious about yourself.</strong> My journeys run over a longer period, because real change takes time. It’s allowed to take time.</p>
       nur-en-->
     </div>
-
+    </div>
+  </div>
+  <div class="buehne">
     <div class="box box-1zu1">
     <div class="paar gedreht" id="einszueins">
       <div class="reveal">
@@ -777,6 +790,7 @@
          Auf Englisch steht die Kurzfassung (nur-en), die bleibt unverändert. -->
     <div class="gruppe-teaser reveal" id="gruppen">
       <p class="marke">03b · Gruppenmentoring</p>
+      <figure class="teaser-bild"><img src="assets/img/gruppe-zoom-1100.jpg" srcset="assets/img/gruppe-zoom-600.jpg 600w, assets/img/gruppe-zoom-1100.jpg 1100w" sizes="(min-width:900px) 40rem, 90vw" loading="lazy" decoding="async" alt="Laptop mit einer Online-Gruppensession, viele Teilnehmende in kleinen Kacheln."></figure>
       <h3>Gruppenmentoring „Verkörpert Unperfekt“ 2.0</h3>
       <p><strong>Für Dich, wenn Du nicht länger allein an Dir arbeiten willst.</strong> Eine tiefe Reise für Frauen, die endlich mehr sie selbst sein wollen. In Verbindung, mit Frauen, vor denen Du keine Maske mehr brauchst.</p>
       <p>Von der Wurzel bis nach oben, hin zu <strong>innerer Sicherheit, Selbstwert und Verkörperung</strong>. Unperfekt, dafür echt. Mit somatischer Arbeit, Breathwork, Schwesternschaft und vielem mehr.</p>
@@ -799,6 +813,7 @@
     <!--nur-en
     <div class="gruppe-teaser reveal" id="gruppen">
       <p class="marke">03b · Group journey</p>
+      <figure class="teaser-bild"><img src="assets/img/gruppe-zoom-1100.jpg" srcset="assets/img/gruppe-zoom-600.jpg 600w, assets/img/gruppe-zoom-1100.jpg 1100w" sizes="(min-width:900px) 40rem, 90vw" loading="lazy" decoding="async" alt="Laptop mit einer Online-Gruppensession, viele Teilnehmende in kleinen Kacheln."></figure>
       <h3>Verkörpert Unperfekt</h3>
       <p class="teaser-unterzeile">My online group journey (embodied, imperfect). So far only in German.</p>
       <p>13 weeks online in a small, intimate group. Step by step through the body, from the roots upwards, with somatic work and breathwork. Every week there are impulses and practices for your everyday life, a live session and a group to share with.<br>
@@ -816,14 +831,22 @@
 <!-- ══════════ 03b · ONLINE-COMMUNITY + 03c · GRUPPENMENTORING ══════════
      20.11. (Lilly): Community vor dem Gruppenmentoring. Beides gibt es bisher
      nur auf Deutsch; die englische Seite zeigt je eine Kurzfassung (nur-en). -->
-<section id="community" class="boden-creme">
+<section id="community" class="hat-fenster boden-creme">
+  <div class="fenster" data-fenster>
+    <img class="fenster-bild" src="assets/img/fenster-zuhause-1100.jpg" srcset="assets/img/fenster-zuhause-700.jpg 700w, assets/img/fenster-zuhause-1100.jpg 1100w" sizes="100vw" style="object-position:50% 55%" loading="lazy" decoding="async" alt="Eine brennende Kerze und ein Tablet mit einer Online-Session auf einem Teppich am Boden.">
+    <div class="fenster-inhalt">
+    <div class="kapitel-kopf reveal"><p class="marke">03c · Online-Community</p>
+      <!--nur-de-->
+      <h2>Transformation geschieht nicht allein.</h2>
+      <!--/nur-de-->
+    </div>
+    </div>
+  </div>
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">03c · Online-Community</p></div>
     <!--nur-de-->
     <div class="paar gedreht">
       <div class="reveal">
         <p class="plakette">Kostenlos und unverbindlich</p>
-        <h2>Transformation geschieht nicht allein.</h2>
         <!-- 01.12. (Lilly): neuer Community-Text, gleicher Text oben auf community.html -->
         <p>Ich dachte nie, dass ich irgendwo <strong>dazugehören</strong> könnte. Jahrelang war ich <strong>super einsam</strong>. Und gleichzeitig habe ich mir eingeredet: So bin ich halt, alleine geht’s mir besser.</p>
         <p><strong>Online-Räume mit anderen Frauen</strong> haben mir das Gegenteil gezeigt. Am Anfang mit panischer Angst, dann Stück für Stück. Heute weiß ich: <strong>Gemeinschaft und Verbindung sind so kraftvoll und so wundervoll. Wir sind nicht hier, um es alleine zu machen.</strong></p>
@@ -877,27 +900,32 @@
 
 
 <!-- ══════════ 04 · OFFLINE & KOOPERATIONEN ══════════ -->
-<section id="offline" class="boden-glut">
-  <div class="buehne">
-    <!-- 01.12. (Lilly): neu gegliedert in 4a Gruppenangebote & Kooperationen,
-         4b 1:1-Sessions, 4c Retreat. Deutsch und Englisch stehen hier getrennt
-         (nur-de / nur-en), weil das Retreat auf Englisch nur als Interessenhinweis erscheint. -->
+<section id="offline" class="hat-fenster boden-glut">
+  <div class="fenster" data-fenster>
+    <img class="fenster-bild" src="assets/img/fenster-festival-1100.jpg" srcset="assets/img/fenster-festival-700.jpg 700w, assets/img/fenster-festival-1100.jpg 1100w" sizes="100vw" style="object-position:50% 40%" loading="lazy" decoding="async" alt="Lilly steht in einem großen Festivalzelt vor vielen Menschen, die auf Matten liegen.">
+    <div class="fenster-inhalt">
     <!--nur-de-->
     <div class="kapitel-kopf reveal">
       <p class="marke">04 · Offline-Angebote &amp; Kooperationen</p>
       <h2 class="lang">Gemeinsam in einem Raum.</h2>
     </div>
-
+    <!--/nur-de-->
+    <!--nur-en
+    <div class="kapitel-kopf reveal">
+      <p class="marke">04 · In person &amp; collaborations</p>
+      <h2 class="lang">Together in one room.</h2>
+    </div>
+    nur-en-->
+    </div>
+  </div>
+  <div class="buehne">
+    <!-- 01.12. (Lilly): neu gegliedert in 4a Gruppenangebote & Kooperationen,
+         4b 1:1-Sessions, 4c Retreat. Deutsch und Englisch stehen hier getrennt
+         (nur-de / nur-en), weil das Retreat auf Englisch nur als Interessenhinweis erscheint. -->
+    <!--nur-de-->
     <div class="paar">
       <figure class="bild reveal">
-        <picture>
-          <source type="image/webp" srcset="assets/img/offline-580.webp 580w, assets/img/offline-1160.webp 1160w" sizes="(min-width:820px) 46vw, 90vw">
-          <img src="assets/img/offline-580.jpg"
-               srcset="assets/img/offline-580.jpg 580w, assets/img/offline-1160.jpg 1160w"
-               sizes="(min-width:820px) 46vw, 90vw"
-               width="580" height="387" loading="lazy" decoding="async"
-             alt="Blick von oben in einen vorbereiteten Retreat-Raum mit Matten und Klangschalen.">
-        </picture>
+        <picture><img src="assets/img/offline-raum-1200.jpg" srcset="assets/img/offline-raum-600.jpg 600w, assets/img/offline-raum-1200.jpg 1200w" sizes="(min-width:820px) 46vw, 90vw" width="1200" height="675" loading="lazy" decoding="async" alt="Ein vorbereiteter Raum mit Matten, Decken und Kissen, im Hintergrund Bäume."></picture>
       </figure>
       <div class="reveal">
         <p>Im selben Raum zu sitzen, gemeinsam zu atmen, uns zu spüren und wirklich zu begegnen: Das hat eine ganz eigene Kraft. Die Kraft von Co-Regulation, Begegnung und Verbindung in Präsenz.</p>
@@ -909,6 +937,7 @@
 
     <div class="offline-teil reveal" id="gruppenangebote">
       <p class="marke">04a · Gruppenangebote &amp; Kooperationen</p>
+        <figure class="box-bild breit"><img src="assets/img/gruppe-shala-1400.jpg" srcset="assets/img/gruppe-shala-700.jpg 700w, assets/img/gruppe-shala-1400.jpg 1400w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Viele Menschen sitzen auf Matten in einer großen, hellen Halle."></figure>
       <div class="lese">
         <p>Diese Sessions und Workshops halte ich für Gruppen.</p>
         <ul class="formate">
@@ -944,6 +973,7 @@
     <div class="offline-teil reveal" id="offline-1zu1">
       <p class="marke">04b · 1:1-Sessions</p>
       <div class="lese">
+        <figure class="box-bild seite"><img src="assets/img/einzel-offline-1000.jpg" srcset="assets/img/einzel-offline-500.jpg 500w, assets/img/einzel-offline-1000.jpg 1000w" sizes="(min-width:900px) 20rem, 90vw" loading="lazy" decoding="async" alt="Lilly begleitet eine Person, die auf einer Matte liegt, mit ihren Händen."></figure>
         <p>Als Einzelsession, im Paket mit mehreren Sessions oder als Teil einer längeren Online-Begleitung.</p>
         <p>Mit meiner Methode Spirit of Body and Breath als Rahmen halte ich Dir in Präsenz einen <strong>kraftvollen, sicheren Raum</strong>. Hier kannst Du Dir, Deinem Körper und Deinen Themen tief begegnen.</p>
         <p>Vor Ort kann ich Dich auch über <strong>Berührung und körperliche Unterstützung</strong> in Deinem Prozess begleiten, natürlich immer nur mit Deinem Einverständnis. Sowohl mit der somatischen als auch mit der Atemarbeit können wir offline richtig viel bewegen.</p>
@@ -958,6 +988,11 @@
     <div class="offline-teil reveal" id="retreat">
       <p class="marke">04c · Retreat</p>
       <div class="lese">
+        <div class="bild-reihe">
+          <figure class="reihe-bild"><img src="assets/img/retreat-kerzen-800.jpg" srcset="assets/img/retreat-kerzen-400.jpg 400w, assets/img/retreat-kerzen-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Füße im Kreis um eine Mitte aus Kerzen am Boden."></figure>
+          <figure class="reihe-bild"><img src="assets/img/retreat-kakao-800.jpg" srcset="assets/img/retreat-kakao-400.jpg 400w, assets/img/retreat-kakao-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Hände halten Tassen mit Kakao im Kreis, in lila Licht."></figure>
+          <figure class="reihe-bild"><img src="assets/img/retreat-altar-800.jpg" srcset="assets/img/retreat-altar-400.jpg 400w, assets/img/retreat-altar-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Ein Altar aus orangen und roten Blüten mit einer Kerze in der Mitte."></figure>
+        </div>
         <p class="plakette">In Planung</p>
         <p>Yeiiii, <strong>ich plane mein erstes Retreat!</strong> Das wird magisch. Eine Reise zurück zu Dir. Ein Raum für <strong>tiefe Selbsterfahrung, echte Verbindung und Schwesternschaft</strong>.</p>
         <p>Ort und Zeitraum stehen noch nicht fest. Trag Dich auf die Warteliste ein, dann erfährst Du es als Erste. Und wenn Du magst, gestaltest Du mit.</p>
@@ -970,21 +1005,9 @@
     </div>
     <!--/nur-de-->
     <!--nur-en
-    <div class="kapitel-kopf reveal">
-      <p class="marke">04 · In person &amp; collaborations</p>
-      <h2 class="lang">Together in one room.</h2>
-    </div>
-
     <div class="paar">
       <figure class="bild reveal">
-        <picture>
-          <source type="image/webp" srcset="assets/img/offline-580.webp 580w, assets/img/offline-1160.webp 1160w" sizes="(min-width:820px) 46vw, 90vw">
-          <img src="assets/img/offline-580.jpg"
-               srcset="assets/img/offline-580.jpg 580w, assets/img/offline-1160.jpg 1160w"
-               sizes="(min-width:820px) 46vw, 90vw"
-               width="580" height="387" loading="lazy" decoding="async"
-             alt="View from above into a prepared retreat room with mats and singing bowls.">
-        </picture>
+        <picture><img src="assets/img/offline-raum-1200.jpg" srcset="assets/img/offline-raum-600.jpg 600w, assets/img/offline-raum-1200.jpg 1200w" sizes="(min-width:820px) 46vw, 90vw" width="1200" height="675" loading="lazy" decoding="async" alt="Ein vorbereiteter Raum mit Matten, Decken und Kissen, im Hintergrund Bäume."></picture>
       </figure>
       <div class="reveal">
         <p>Sitting in the same room, breathing together, feeling ourselves and really meeting each other: that has a power all of its own. The power of co-regulation, connection and meeting each other in presence.</p>
@@ -996,6 +1019,7 @@
 
     <div class="offline-teil reveal" id="gruppenangebote">
       <p class="marke">04a · Group offerings &amp; collaborations</p>
+        <figure class="box-bild breit"><img src="assets/img/gruppe-shala-1400.jpg" srcset="assets/img/gruppe-shala-700.jpg 700w, assets/img/gruppe-shala-1400.jpg 1400w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Viele Menschen sitzen auf Matten in einer großen, hellen Halle."></figure>
       <div class="lese">
         <p>These are the sessions and workshops I hold for groups.</p>
         <ul class="formate">
@@ -1031,6 +1055,7 @@
     <div class="offline-teil reveal" id="offline-1zu1">
       <p class="marke">04b · 1:1 sessions</p>
       <div class="lese">
+        <figure class="box-bild seite"><img src="assets/img/einzel-offline-1000.jpg" srcset="assets/img/einzel-offline-500.jpg 500w, assets/img/einzel-offline-1000.jpg 1000w" sizes="(min-width:900px) 20rem, 90vw" loading="lazy" decoding="async" alt="Lilly begleitet eine Person, die auf einer Matte liegt, mit ihren Händen."></figure>
         <p>As a single session, a package of several sessions, or as part of a longer online journey.</p>
         <p>With my method Spirit of Body and Breath as the frame, I hold a <strong>powerful, safe space</strong> for you in person, where you can meet yourself, your body and your themes deeply.</p>
         <p>In person I can also support your process through <strong>touch and physical guidance</strong>, of course only ever with your consent. With both somatic work and breathwork, we can move so much in person.</p>
@@ -1045,6 +1070,11 @@
     <div class="offline-teil reveal" id="retreat">
       <p class="marke">04c · Retreat</p>
       <div class="lese">
+        <div class="bild-reihe">
+          <figure class="reihe-bild"><img src="assets/img/retreat-kerzen-800.jpg" srcset="assets/img/retreat-kerzen-400.jpg 400w, assets/img/retreat-kerzen-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Füße im Kreis um eine Mitte aus Kerzen am Boden."></figure>
+          <figure class="reihe-bild"><img src="assets/img/retreat-kakao-800.jpg" srcset="assets/img/retreat-kakao-400.jpg 400w, assets/img/retreat-kakao-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Hände halten Tassen mit Kakao im Kreis, in lila Licht."></figure>
+          <figure class="reihe-bild"><img src="assets/img/retreat-altar-800.jpg" srcset="assets/img/retreat-altar-400.jpg 400w, assets/img/retreat-altar-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Ein Altar aus orangen und roten Blüten mit einer Kerze in der Mitte."></figure>
+        </div>
         <p class="plakette">In planning, in German for now</p>
         <p>Connecting in person and really feeling each other in presence is something else entirely. That is why I am planning to host a retreat.</p>
         <p>For me, a retreat is not just wellness. Of course there is time to relax, slow down, feel and simply be. And at the same time we do the work together, in connection. A space we hold together in person is incredibly powerful.</p>
@@ -1062,13 +1092,18 @@
 
 
 <!-- ══════════ KONTAKT ══════════ -->
-<section id="kontakt" class="boden-rosa">
-  <div class="buehne">
+<section id="kontakt" class="hat-fenster boden-rosa">
+  <div class="fenster fenster-unten" data-fenster>
+    <img class="fenster-bild" src="assets/img/fenster-koenigin-1100.jpg" srcset="assets/img/fenster-koenigin-700.jpg 700w, assets/img/fenster-koenigin-1100.jpg 1100w" sizes="100vw" style="object-position:50% 30%" loading="lazy" decoding="async" alt="Lilly sitzt mit viel Schmuck auf einem roten Tuch, hinter ihr sitzen weitere Frauen.">
+    <div class="fenster-inhalt">
     <div class="kapitel-kopf reveal">
       <p class="marke">05 · Kontakt &amp; Check-in-Call</p>
+      <p class="fenster-satz kontakt-begleitung">Du interessierst Dich für eine <strong>langfristige Begleitung</strong>? Dann buch Dir hier gern einen ersten <strong>Check-in-Call</strong>.</p>
     </div>
+    </div>
+  </div>
+  <div class="buehne">
     <!-- Großer Website-Check: zuerst Check-in-Call, dann Anfragen -->
-    <p class="lese reveal kontakt-einleitung kontakt-begleitung">Du interessierst Dich für eine <strong>langfristige Begleitung</strong>? Dann buch Dir hier gern einen ersten <strong>Check-in-Call</strong>.</p>
     <div class="kennenlernen-block karte reveal">
       <!--baustein:kennenlernen-->
       <h3>Lass uns kennenlernen</h3>
@@ -1191,6 +1226,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-12-02q" defer></script>
+<script src="assets/site.js?v=2026-12-03c" defer></script>
 </body>
 </html>
