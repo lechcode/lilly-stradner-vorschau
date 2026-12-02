@@ -1274,3 +1274,32 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
 /* Unterzeile ist jetzt länger: darf am Handy zweizeilig sein */
 .zeile{white-space:normal; font-size:min(.82rem, 3.3vw); line-height:1.45; text-wrap:balance}
 .rot-satz{font-weight:inherit}
+
+/* ── Runde 2 nach dem Website-Check ───────────────────────── */
+/* Startseite wieder ruhig, Fotos so groß wie vorher; Skala als eigenes Band darunter */
+@media (min-width:1024px){
+  .hero-gitter{grid-template-areas:"title ." "photos quote" "text ." "cta ."; grid-template-rows:auto auto auto auto}
+}
+.skala-band{background:var(--creme); padding:clamp(2.6rem,6vw,4.5rem) 0 clamp(3rem,6vw,5rem); border-top:1px solid #E9DCCB}
+.skala-band .skala{margin:0 auto; max-width:38rem; padding:0; text-align:center; display:block}
+.skala-band .skala-zitat{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+.skala-band .skala-frage{display:flex; justify-content:center; align-items:flex-start; gap:.5rem; font-size:clamp(1.3rem,2.2vw,1.65rem)}
+.skala-band .skala-aktion{justify-content:center}
+.skala-band .skala-antwort > div{text-align:left}
+.skala .hand{width:1.1em; height:1.1em; flex:none; color:#8B0F1E; margin-top:.15em}
+@media (prefers-reduced-motion:no-preference){ .skala:not(.beruehrt) .hand{animation:tippen 1.4s ease-in-out infinite} }
+
+/* 02: kleines Modell vor dem Einstieg, mit der Liste daneben */
+.arbeit-auftakt{display:block; max-width:var(--text-breite)}
+.arbeit-auftakt .methode-mini{display:grid; grid-template-columns:minmax(0,9rem) minmax(0,1fr); column-gap:1.4rem; align-items:center;
+  max-width:28rem; margin:0 auto 2.4rem; justify-self:auto}
+.arbeit-auftakt .methode-mini svg{grid-row:1 / span 2}
+.arbeit-auftakt .methode-mini figcaption{text-align:left; margin-top:0}
+.arbeit-auftakt .methode-mini .legende{justify-items:start; margin-top:.4rem}
+@media (max-width:859.98px){ .arbeit-auftakt .methode-mini{grid-template-columns:34% minmax(0,1fr); max-width:none} }
+
+/* Kontakt: Luft zwischen Kennenlern-Block und „Für Anfragen …" */
+#kontakt .kennenlernen-block + .kontakt-einleitung{margin-top:clamp(3rem,6vw,4.5rem)}
+/* solange der Schieber noch wandert: keine feste Zahl anzeigen */
+.skala:not(.beruehrt) .skala-anzeige{visibility:hidden}
+.skala:not(.beruehrt) .skala-zahl.an{background:none; color:var(--tinte-2)}

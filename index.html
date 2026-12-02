@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02p">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02p">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02p">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02q">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02q">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02q">
 </head>
 <body>
 
@@ -153,44 +153,6 @@
       </figure>
     </div>
 
-    <!-- Großer Website-Check: interaktive Skala. Die Zahl wird nirgends gespeichert oder gesendet. -->
-    <!--nur-de-->
-    <div class="skala" id="skala">
-      <p class="skala-zitat">„Ich weiß doch eigentlich, dass ich gut genug bin. Warum fühle ich es nicht?“</p>
-      <p class="skala-kennst">Kennst Du das?</p>
-      <p class="skala-frage" id="skala-frage">Sag mal ehrlich: Wie sehr magst Du Dich gerade selbst?</p>
-      <p class="skala-legende" id="skala-legende">0 = gar nicht · 10 = zu 100&nbsp;%</p>
-      <div class="skala-regler">
-        <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
-        <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
-      </div>
-      <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">Das ist meine Zahl</button></p>
-      <div class="skala-antwort" aria-live="polite">
-        <div data-bereich="hoch" hidden><p>Wow, ich feier Dich! Und falls es morgen mal eine 6 ist: Auch das darf sein. Wir fühlen uns nicht jeden Tag gleich.</p></div>
-        <div data-bereich="mitte" hidden><p>Danke, dass Du so ehrlich mit Dir bist. Mit Deiner Zahl ist nichts falsch, sie zeigt nur, wo Du gerade stehst. Und genau das ist meine Mission: Dich näher zu Dir zu begleiten. Nicht zu einer perfekten 10. Sondern zu Dir.</p><p><a class="knopf" href="#kontakt">Lass uns kennenlernen</a></p></div>
-        <div data-bereich="tief" hidden><p>Danke, dass Du so ehrlich mit Dir bist. Mit Deiner Zahl ist nichts falsch, sie zeigt nur, wo Du gerade stehst. Und genau das ist meine Mission: Dich näher zu Dir zu begleiten. Nicht zu einer perfekten 10. Sondern zu Dir.</p><p><a class="knopf" href="#kontakt">Lass uns kennenlernen</a></p><p class="skala-hilfe">Wenn es Dir gerade richtig schwer geht: Hier findest Du sofort <a href="#hilfe">Hilfe und Anlaufstellen</a>.</p></div>
-      </div>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="skala" id="skala">
-      <p class="skala-zitat">“I know I’m good enough. So why don’t I feel it?”</p>
-      <p class="skala-kennst">Sound familiar?</p>
-      <p class="skala-frage" id="skala-frage">Be honest: how much do you like yourself right now?</p>
-      <p class="skala-legende" id="skala-legende">0 = not at all · 10 = 100&nbsp;%</p>
-      <div class="skala-regler">
-        <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
-        <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
-      </div>
-      <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">That’s my number</button></p>
-      <div class="skala-antwort" aria-live="polite">
-        <div data-bereich="hoch" hidden><p>Wow, I celebrate you! And if it’s a 6 tomorrow: that’s okay too. We don’t feel the same every day.</p></div>
-        <div data-bereich="mitte" hidden><p>Thank you for being so honest with yourself. There’s nothing wrong with your number, it just shows where you are right now. And that’s exactly my mission: to guide you closer to yourself. Not to a perfect 10. To you.</p><p><a class="knopf" href="#kontakt">Let’s get to know each other</a></p></div>
-        <div data-bereich="tief" hidden><p>Thank you for being so honest with yourself. There’s nothing wrong with your number, it just shows where you are right now. And that’s exactly my mission: to guide you closer to yourself. Not to a perfect 10. To you.</p><p><a class="knopf" href="#kontakt">Let’s get to know each other</a></p><p class="skala-hilfe">If things feel really hard right now: here you can find <a href="#hilfe">help and support</a> straight away.</p></div>
-      </div>
-    </div>
-    nur-en-->
-
     <p class="kern">Jahrelang habe ich mich und meinen Körper gehasst. Heute weiß ich:<br> <em>Wir waren nie das wirkliche Problem.</em></p>
     <p class="hero-absatz">Online- und später Offline-Räume haben mich genau da rausgeholt. Deshalb ist es heute meine Mission, Dich ebenso <strong>zurück zu Dir</strong> zu begleiten: in eine tiefe, liebevolle Verbindung mit Dir und Deinem Körper, in der Du Dich <strong>sicher fühlst und Dir vertraust</strong>. Denn das ist das Fundament, von dem aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
 
@@ -202,6 +164,50 @@
     </div>
   </div>
 </section>
+
+<!-- ══════════ SKALA ══════════ direkt unter der Startseite (Großer Website-Check, Runde 2) -->
+<section class="skala-band" aria-labelledby="skala-frage">
+  <div class="buehne">
+      <!-- Großer Website-Check: interaktive Skala. Die Zahl wird nirgends gespeichert oder gesendet. -->
+      <!--nur-de-->
+      <div class="skala" id="skala">
+        <p class="skala-zitat">„Ich weiß doch eigentlich, dass ich gut genug bin. Warum fühle ich es nicht?“</p>
+        <p class="skala-kennst">Kennst Du das?</p>
+        <p class="skala-frage" id="skala-frage"><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5a1.5 1.5 0 0 1 3 0V10l.9-.2a1.5 1.5 0 0 1 1.6.7l.2.4.6-.2a1.5 1.5 0 0 1 1.8.9l.1.3.5-.1a1.5 1.5 0 0 1 1.8 1.2l.5 3.4a6 6 0 0 1-1.4 4.8L17 22H9.6l-4.3-5.4a1.5 1.5 0 0 1 2.2-2l1.5 1.4V2.5z"/></svg>Sag mal ehrlich: Wie sehr magst Du Dich gerade selbst?</p>
+        <p class="skala-legende" id="skala-legende">0 = gar nicht · 10 = zu 100&nbsp;%</p>
+        <div class="skala-regler">
+          <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
+          <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
+        </div>
+        <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">Das ist meine Zahl</button></p>
+        <div class="skala-antwort" aria-live="polite">
+          <div data-bereich="hoch" hidden><p>Wow, ich feier Dich! Und falls es morgen mal eine 6 ist: Auch das darf sein. Wir fühlen uns nicht jeden Tag gleich.</p></div>
+          <div data-bereich="mitte" hidden><p>Danke, dass Du so ehrlich mit Dir bist. Mit Deiner Zahl ist nichts falsch, sie zeigt nur, wo Du gerade stehst. Und genau das ist meine Mission: Dich näher zu Dir zu begleiten. Nicht zu einer perfekten 10. Sondern zu Dir.</p></div>
+          <div data-bereich="tief" hidden><p>Danke, dass Du so ehrlich mit Dir bist. Mit Deiner Zahl ist nichts falsch, sie zeigt nur, wo Du gerade stehst. Und genau das ist meine Mission: Dich näher zu Dir zu begleiten. Nicht zu einer perfekten 10. Sondern zu Dir.</p><p class="skala-hilfe">Wenn es Dir gerade richtig schwer geht: Hier findest Du sofort <a href="#hilfe">Hilfe und Anlaufstellen</a>.</p></div>
+        </div>
+      </div>
+      <!--/nur-de-->
+      <!--nur-en
+      <div class="skala" id="skala">
+        <p class="skala-zitat">“I know I’m good enough. So why don’t I feel it?”</p>
+        <p class="skala-kennst">Sound familiar?</p>
+        <p class="skala-frage" id="skala-frage"><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5a1.5 1.5 0 0 1 3 0V10l.9-.2a1.5 1.5 0 0 1 1.6.7l.2.4.6-.2a1.5 1.5 0 0 1 1.8.9l.1.3.5-.1a1.5 1.5 0 0 1 1.8 1.2l.5 3.4a6 6 0 0 1-1.4 4.8L17 22H9.6l-4.3-5.4a1.5 1.5 0 0 1 2.2-2l1.5 1.4V2.5z"/></svg>Be honest: how much do you like yourself right now?</p>
+        <p class="skala-legende" id="skala-legende">0 = not at all · 10 = 100&nbsp;%</p>
+        <div class="skala-regler">
+          <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
+          <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
+        </div>
+        <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">That’s my number</button></p>
+        <div class="skala-antwort" aria-live="polite">
+          <div data-bereich="hoch" hidden><p>Wow, I celebrate you! And if it’s a 6 tomorrow: that’s okay too. We don’t feel the same every day.</p></div>
+          <div data-bereich="mitte" hidden><p>Thank you for being so honest with yourself. There’s nothing wrong with your number, it just shows where you are right now. And that’s exactly my mission: to guide you closer to yourself. Not to a perfect 10. To you.</p></div>
+          <div data-bereich="tief" hidden><p>Thank you for being so honest with yourself. There’s nothing wrong with your number, it just shows where you are right now. And that’s exactly my mission: to guide you closer to yourself. Not to a perfect 10. To you.</p><p class="skala-hilfe">If things feel really hard right now: here you can find <a href="#hilfe">help and support</a> straight away.</p></div>
+        </div>
+      </div>
+      nur-en-->
+  </div>
+</section>
+
 
 
 <!-- ══════════ 01 · ÜBER MICH ══════════
@@ -335,24 +341,6 @@
     <div class="kapitel-kopf reveal"><p class="marke">02 · Meine Arbeit</p></div>
 
     <div class="arbeit-auftakt">
-      <div class="lese reveal">
-        <!-- Großer Website-Check: neuer Einstieg (Spiegel-Foto folgt später) -->
-        <!--nur-de-->
-        <p class="szene">Vielleicht schaust Du morgens beim Zähneputzen lieber schnell am Spiegel vorbei. Oder greifst vor dem Kleiderschrank am Ende doch wieder zum weiten&nbsp;Oberteil.</p>
-        <p class="szene">Und jetzt stell Dir vor: Du schaust Dir selbst im Spiegel tief in die Augen.&nbsp;Gänsehaut.<br>Du siehst <strong>Kraft und Vertrauen</strong>. Du siehst Dich&nbsp;selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im&nbsp;Brustraum.<br>Wie <strong>sicher</strong> Du Dich fühlst. Wie sehr Du <strong>Dich selbst magst</strong>.<br>Du nimmst Dich selbst in den Arm, bist <strong>dankbar für Deinen Körper</strong> und dafür, diese menschliche Erfahrung machen zu&nbsp;dürfen.</p>
-        <p class="szene">Und nein, das heißt nicht, dass nie wieder etwas hochkommt. Es passiert trotzdem etwas, das Dich früher komplett aus der Bahn geworfen hätte. Aber Du merkst: Halt, stopp. Das ist gerade eine Spirale, in die ich reinrutsche. Und sie ist nicht wahr. Es gibt Gründe dafür, und die darf ich mir anschauen. Aber <strong>ich bin nicht das Problem. Ich kann mich halten.</strong></p>
-        <p class="szene">Ohne dass Du dafür irgendetwas im Außen&nbsp;brauchst.</p>
-        <!--/nur-de-->
-        <!--nur-en
-        <p class="szene">Maybe in the morning, brushing your teeth, you’d rather walk past the mirror quickly. Or in front of your wardrobe you end up reaching for the baggy top&nbsp;again.</p>
-        <p class="szene">And now imagine: you look deep into your own eyes in the mirror.&nbsp;Goosebumps.<br>You see <strong>strength and trust</strong>. You see&nbsp;yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your&nbsp;chest.<br>How <strong>safe</strong> you feel. How much you <strong>like yourself</strong>.<br>You wrap your arms around yourself, <strong>grateful for your body</strong> and for being allowed to have this human&nbsp;experience.</p>
-        <p class="szene">And no, that doesn’t mean nothing ever comes up again. Something still happens that would have completely thrown you off before. But you notice: wait, stop. This is a spiral I’m slipping into. And it isn’t true. There are reasons for it, and I’m allowed to look at them. But <strong>I am not the problem. I can hold myself.</strong></p>
-        <p class="szene">Without needing anything outside of&nbsp;yourself.</p>
-        nur-en-->
-
-        <!-- 30.11. (Lilly): Platzhalter für die Sprachnachricht vorerst entfernt. -->
-      </div>
-
       <!-- Runde 2: das Modell einmal klein vorweg — nicht klickbar, nur das Bild.
            Das grosse, interaktive steht weiter unten bei #methode. -->
       <figure class="methode-mini reveal" aria-hidden="true">
@@ -390,6 +378,24 @@
           <li class="l3">Systembewusstsein</li>
         </ul>
       </figure>
+      <div class="lese reveal">
+        <!-- Großer Website-Check: neuer Einstieg (Spiegel-Foto folgt später) -->
+        <!--nur-de-->
+        <p class="szene">Vielleicht schaust Du morgens beim Zähneputzen lieber schnell am Spiegel vorbei. Oder greifst vor dem Kleiderschrank am Ende doch wieder zum weiten&nbsp;Oberteil.</p>
+        <p class="szene">Und jetzt stell Dir vor: Du schaust Dir selbst im Spiegel tief in die Augen.&nbsp;Gänsehaut.<br>Du siehst <strong>Kraft und Vertrauen</strong>. Du siehst Dich&nbsp;selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im&nbsp;Brustraum.<br>Wie <strong>sicher</strong> Du Dich fühlst. Wie sehr Du <strong>Dich selbst magst</strong>.<br>Du nimmst Dich selbst in den Arm, bist <strong>dankbar für Deinen Körper</strong> und dafür, diese menschliche Erfahrung machen zu&nbsp;dürfen.</p>
+        <p class="szene">Und nein, das heißt nicht, dass nie wieder etwas hochkommt. Es passiert trotzdem etwas, das Dich früher komplett aus der Bahn geworfen hätte. Aber Du merkst: Halt, stopp. Das ist gerade eine Spirale, in die ich reinrutsche. Und sie ist nicht wahr. Es gibt Gründe dafür, und die darf ich mir anschauen. Aber <strong>ich bin nicht das Problem. Ich kann mich halten.</strong></p>
+        <p class="szene">Ohne dass Du dafür irgendetwas im Außen&nbsp;brauchst.</p>
+        <!--/nur-de-->
+        <!--nur-en
+        <p class="szene">Maybe in the morning, brushing your teeth, you’d rather walk past the mirror quickly. Or in front of your wardrobe you end up reaching for the baggy top&nbsp;again.</p>
+        <p class="szene">And now imagine: you look deep into your own eyes in the mirror.&nbsp;Goosebumps.<br>You see <strong>strength and trust</strong>. You see&nbsp;yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your&nbsp;chest.<br>How <strong>safe</strong> you feel. How much you <strong>like yourself</strong>.<br>You wrap your arms around yourself, <strong>grateful for your body</strong> and for being allowed to have this human&nbsp;experience.</p>
+        <p class="szene">And no, that doesn’t mean nothing ever comes up again. Something still happens that would have completely thrown you off before. But you notice: wait, stop. This is a spiral I’m slipping into. And it isn’t true. There are reasons for it, and I’m allowed to look at them. But <strong>I am not the problem. I can hold myself.</strong></p>
+        <p class="szene">Without needing anything outside of&nbsp;yourself.</p>
+        nur-en-->
+
+        <!-- 30.11. (Lilly): Platzhalter für die Sprachnachricht vorerst entfernt. -->
+      </div>
+
     </div>
     <!--nur-de-->
     <div class="andock">
@@ -459,7 +465,7 @@
             <g class="feld haupt" data-feld="1" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="140" y="175"><tspan x="140" dy="0">Körper &amp;</tspan><tspan x="140" dy="1.2em">Nervensystem</tspan></text></g>
             <g class="feld haupt" data-feld="2" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="460" y="175"><tspan x="460" dy="0">Somatische</tspan><tspan x="460" dy="1.2em">Aufarbeitung</tspan></text></g>
             <g class="feld haupt" data-feld="3" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="432"><tspan x="300" dy="0">System-</tspan><tspan x="300" dy="1.2em">bewusstsein</tspan></text></g>
-            <g class="feld" data-feld="12" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="134"><tspan x="300" dy="0">Frieden mit</tspan><tspan x="300" dy="1.25em">Deiner Geschichte</tspan></text></g>
+            <g class="feld" data-feld="12" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="142"><tspan x="300" dy="0">Frieden mit</tspan><tspan x="300" dy="1.25em">Deiner Geschichte</tspan></text></g>
             <g class="feld" data-feld="13" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="200" y="322"><tspan x="200" dy="0">Du in unserer</tspan><tspan x="200" dy="1.25em">heutigen Welt</tspan></text></g>
             <g class="feld" data-feld="23" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="400" y="322"><tspan x="400" dy="0">Deine</tspan><tspan x="400" dy="1.25em">Aufgabe hier</tspan></text></g>
             <g class="feld mitte" data-feld="123" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="255"><tspan x="300" dy="0">Sicherheit &amp;</tspan><tspan x="300" dy="1.25em">Selbstwert</tspan></text></g>
@@ -1185,6 +1191,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-12-02p" defer></script>
+<script src="assets/site.js?v=2026-12-02q" defer></script>
 </body>
 </html>

@@ -385,7 +385,7 @@
         unten = Math.max(16, window.innerHeight * 0.035),
         frei = window.innerHeight - unten - (dr.top - hr.top) - rest,
         passt = (dr.width - 24) * 7 / 10,
-        hoehe = Math.max(200, Math.min(frei, window.innerHeight * 0.5, passt));
+        hoehe = Math.max(220, Math.min(frei, window.innerHeight * 0.5, passt));
     hero.style.setProperty('--foto-hoehe', Math.floor(hoehe) + 'px');
   }
 
@@ -524,9 +524,27 @@
     regler.style.setProperty('--wert', (w * 10) + '%');
     zahlen.forEach(function(z){ z.classList.toggle('an', +z.dataset.zahl === +w); });
   }
-  regler.addEventListener('input', function(){ setzen(regler.value); });
+  /* Bis zur ersten Berührung wandert der Schieber sanft hin und her,
+     damit klar ist: Hier kann man etwas machen. */
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var t0 = Date.now(), wandern = still ? 0 : setInterval(function(){
+    var w = 5 + 2.5 * Math.sin((Date.now() - t0) / 700);
+    regler.step = 'any'; regler.value = w;
+    regler.style.setProperty('--wert', (w * 10) + '%');
+  }, 30);
+  function anhalten(){
+    if (!wandern) return;
+    clearInterval(wandern); wandern = 0;
+    regler.step = 1; skala.classList.add('beruehrt');
+    setzen(Math.round(+regler.value));
+  }
+  ['pointerdown', 'keydown', 'focus', 'touchstart'].forEach(function(ev){ regler.addEventListener(ev, anhalten, { passive: true }); });
+  zahlen.forEach(function(z){ z.addEventListener('pointerdown', anhalten); });
+  knopf.addEventListener('pointerdown', anhalten);
+  regler.addEventListener('input', function(){ anhalten(); setzen(regler.value); });
   zahlen.forEach(function(z){ z.addEventListener('click', function(){ setzen(z.dataset.zahl); regler.focus(); }); });
   knopf.addEventListener('click', function(){
+    anhalten();
     var w = +regler.value, bereich = w >= 9 ? 'hoch' : (w >= 4 ? 'mitte' : 'tief');
     teile.forEach(function(t){ t.hidden = t.dataset.bereich !== bereich; });
     skala.classList.add('beantwortet');
