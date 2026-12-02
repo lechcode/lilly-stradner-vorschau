@@ -1232,13 +1232,6 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
 .skala-antwort .knopf{min-height:44px; padding:.65rem 1.3rem}
 .skala-hilfe{font-size:var(--klein); color:var(--tinte-2)}
 .skala-hilfe a{color:#8B0F1E}
-@media (min-width:1024px){
-  .hero-gitter{grid-template-areas:"title ." "photos quote" "skala ." "text ." "cta ."; grid-template-rows:auto auto auto auto auto}
-  .hero .skala{grid-area:skala; justify-self:center; width:100%; max-width:42rem; margin:1rem var(--vor-linie) .4rem 0; padding-top:.4rem}
-  .hero .skala .skala-frage{font-size:1.35rem}
-  .hero .skala-zitat,.hero .skala-kennst{display:inline; margin-right:.5rem !important}
-  .hero .skala-kennst{display:inline-block}
-}
 @media (min-width:900px) and (max-width:1023.98px){
   .hero-gitter{grid-template-areas:". bilder" "titel bilder" "skala bilder" "kern bilder" "absatz bilder" "zeile bilder" "wege bilder" ". bilder"}
   .hero .skala{grid-area:skala}
@@ -1259,13 +1252,6 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
 #essen .falte summary::after{transform:rotate(45deg); align-self:center}
 #essen .falte[open] summary::after{transform:rotate(-135deg)}
 .skala input[type=range]{height:8px; min-height:0; padding:0; border:0; box-shadow:none; font:inherit}
-@media (min-width:1024px){
-  .hero .skala{display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:1.4rem; align-items:end}
-  .hero .skala > p,.hero .skala .skala-antwort{grid-column:1 / -1}
-  .hero .skala .skala-regler{grid-column:1}
-  .hero .skala .skala-aktion{grid-column:2; margin:0 0 .35rem !important}
-  .hero .skala-anzeige{font-size:1.8rem}
-}
 /* Einstieg 02: eine durchgehende Linie statt einzelner Stücke */
 .szene{margin-bottom:0; padding-bottom:1.1em}
 .szene:last-of-type{padding-bottom:0}
@@ -1280,12 +1266,11 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
 @media (min-width:1024px){
   .hero-gitter{grid-template-areas:"title ." "photos quote" "text ." "cta ."; grid-template-rows:auto auto auto auto}
 }
-.skala-band{background:var(--creme); padding:clamp(2.6rem,6vw,4.5rem) 0 clamp(3rem,6vw,5rem); border-top:1px solid #E9DCCB}
-.skala-band .skala{margin:0 auto; max-width:38rem; padding:0; text-align:center; display:block}
-.skala-band .skala-zitat{font-size:clamp(1.05rem,1.6vw,1.2rem)}
-.skala-band .skala-frage{display:flex; justify-content:center; align-items:flex-start; gap:.5rem; font-size:clamp(1.3rem,2.2vw,1.65rem)}
-.skala-band .skala-aktion{justify-content:center}
-.skala-band .skala-antwort > div{text-align:left}
+.skala{margin:0 auto; max-width:38rem; padding:0; text-align:center; display:block}
+.skala .skala-zitat{font-size:clamp(1.05rem,1.6vw,1.2rem)}
+.skala .skala-frage{display:flex; justify-content:center; align-items:flex-start; gap:.5rem; font-size:clamp(1.3rem,2.2vw,1.65rem)}
+.skala .skala-aktion{justify-content:center}
+.skala .skala-antwort > div{text-align:left}
 .skala .hand{width:1.1em; height:1.1em; flex:none; color:#8B0F1E; margin-top:.15em}
 @media (prefers-reduced-motion:no-preference){ .skala:not(.beruehrt) .hand{animation:tippen 1.4s ease-in-out infinite} }
 
@@ -1440,17 +1425,56 @@ html,body{overflow-x:clip}
 
 /* ── 03.12. (Lilly): Handy-Feinschliff Start und Skala ───────── */
 /* Knopf immer genau mittig: Zahl links daneben, ohne den Knopf zu verschieben */
-.skala-band .skala-aktion{display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:1rem; align-items:center}
-.skala-band .skala-anzeige{justify-self:end}
+.skala .skala-aktion{display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:1rem; align-items:center}
+.skala .skala-anzeige{justify-self:end}
 @media (max-width:1023.98px){
   /* weniger Luft zwischen Pfeil und „Ich weiß doch eigentlich …" */
   .hero{padding-bottom:.6rem}
-  .skala-band{padding-top:1.6rem}
   /* Unterzeile mittig */
   .hero .zeile{text-align:center}
 }
 @media (max-width:600px){
   /* Hand näher an die Skala: unten links neben der Legende */
-  .skala-band .skala-frage{position:relative; display:block}
-  .skala-band .skala .hand{position:absolute; left:1.4rem; top:calc(100% + .7rem); width:1.5rem; height:1.5rem; margin:0}
+  .skala .skala-frage{position:relative; display:block}
+  .skala .hand{position:absolute; left:1.4rem; top:calc(100% + .7rem); width:1.5rem; height:1.5rem; margin:0}
+}
+
+/* ── 03.12. (Lilly): Skala auf der Startseite ─────────────────
+   Handy: Überschrift, Fotos, Skala, „Jahrelang …", Absatz, Zeile, Pfeil.
+   Desktop: Überschrift; Skala links, Fotos rechts daneben; darunter der Rest. */
+.hero .skala{margin:0 auto 2.2rem; width:100%}
+.hero .dipt{margin-left:auto; margin-right:auto}
+@media (max-width:1023.98px){
+  .hero .kern,.hero-absatz{text-align:left}
+}
+@media (min-width:1024px){
+  .hero-gitter{
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-rows:auto auto auto auto auto auto;
+    grid-template-areas:"title title" "skala photos" "quote quote" "text text" "zeile zeile" "cta cta";
+  }
+  .hero h1{margin-right:calc(var(--seitennav) + var(--vor-linie))}
+  .hero .dipt{grid-area:photos; justify-content:flex-end; margin:0 var(--rand-r) 0 0}
+  .hero .skala{grid-area:skala; align-self:center; justify-self:center; width:23rem; max-width:100%; margin:0 2rem 1.4rem 0}
+  .hero .skala .skala-frage{font-size:1.45rem}
+  .hero .kern{align-self:start; justify-self:center; width:min(100%, 48rem); margin:clamp(2rem,5vh,3.2rem) var(--rand-r) 0 0}
+  .hero-absatz{justify-self:center; width:min(100%, 48rem); margin:1.2rem var(--rand-r) 0 0; padding-left:calc(1rem + 2px)}
+  .hero .zeile{display:block; grid-area:zeile; justify-self:center; text-align:center; margin:1.6rem var(--rand-r) 0 0; font-size:.9rem; white-space:normal}
+  .hero-wege{margin:.6rem var(--rand-r) 1.6rem 0}
+}
+
+/* ── 03.12. (Lilly): Fotos am Computer ─────────────────────── */
+@media (min-width:1024px){
+  /* Hintergrundfotos höher, damit mehr vom Bild zu sehen ist */
+  section.hat-fenster > .fenster{min-height:clamp(32rem, 86vh, 54rem)}
+  /* 02: Bild hochziehen, damit Kopf und Gesicht zu sehen sind */
+  #arbeit > .fenster .fenster-bild{object-position:50% 52% !important}
+  /* 04: ganzer Körper und der Festivalraum */
+  #offline > .fenster .fenster-bild{object-position:50% 33% !important}
+  #offline > .fenster{align-items:flex-end}
+  /* Yoga-Foto: klein und mittig statt über die ganze Breite */
+  .weg-bild.randlos{width:min(100%, 30rem) !important; margin:3rem auto 0 !important}
+  .weg-bild.randlos img{border-radius:10px !important; aspect-ratio:4/3; box-shadow:0 12px 28px #2b1a1726 !important}
+  /* „Wie es sich anfühlen kann": nur so breit wie das helle Feld */
+  .box .foto-text.randlos{width:calc(100% + 5.2rem) !important; margin-left:-2.6rem !important; margin-right:-2.6rem !important; min-height:clamp(26rem, 70vh, 40rem)}
 }

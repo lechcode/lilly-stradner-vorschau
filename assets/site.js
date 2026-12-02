@@ -376,15 +376,13 @@
         dr = dipt.getBoundingClientRect(),
         bild = dipt.querySelector('img').getBoundingClientRect(),
         jahr = dr.bottom - bild.bottom,
-        as = getComputedStyle(absatz),
-        skala = hero.querySelector('.skala'),
-        sk = skala ? getComputedStyle(skala) : null,
-        rest = jahr + absatz.getBoundingClientRect().height + parseFloat(as.marginTop) + parseFloat(as.marginBottom)
-               + wege.getBoundingClientRect().height
-               + (skala ? skala.getBoundingClientRect().height + parseFloat(sk.marginTop) + parseFloat(sk.marginBottom) : 0),
+        /* 03.12.: Skala steht links neben den Fotos, der Text darunter darf
+           unter den Bildschirmrand rutschen */
+        gitter = hero.querySelector('.hero-gitter').getBoundingClientRect(),
+        rest = jahr + 70,
         unten = Math.max(16, window.innerHeight * 0.035),
         frei = window.innerHeight - unten - (dr.top - hr.top) - rest,
-        passt = (dr.width - 24) * 7 / 10,
+        passt = (gitter.width - 368 - 32 - 24 - 24) * 7 / 10,
         hoehe = Math.max(220, Math.min(frei, window.innerHeight * 0.5, passt));
     hero.style.setProperty('--foto-hoehe', Math.floor(hoehe) + 'px');
   }
