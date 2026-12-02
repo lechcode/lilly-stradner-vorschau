@@ -434,13 +434,16 @@
   var original = { text: knopf.textContent, href: knopf.getAttribute('href'), target: knopf.getAttribute('target') };
   var community = { text: en ? 'Put me on the list' : 'Hier beitreten', href: en ? 'english-offers.html?auswahl=i-community' : 'community.html' };
   var schmal = window.matchMedia('(max-width:1023.98px)');
-  var rot = Array.prototype.slice.call(document.querySelectorAll('.boden-glut'));
+  /* 03.12. (Lilly): in 03 bleibt der Knopf rot bis zur Community,
+     und über den hellen Feldern ist er immer rot */
+  var rot = Array.prototype.slice.call(document.querySelectorAll('.boden-glut:not(#begleitung)'));
+  var felder = Array.prototype.slice.call(document.querySelectorAll('.box, .offline-teil'));
   var comm = document.getElementById('community');
   var zustand = '';
   function pruefen(){
     var y = window.innerHeight - 40;               /* Höhe des Knopfs */
     var drin = function(el){ var r = el.getBoundingClientRect(); return r.top < y && r.bottom > y; };
-    var hell = schmal.matches && rot.some(drin);
+    var hell = schmal.matches && rot.some(drin) && !felder.some(drin);
     document.body.classList.toggle('cta-hell', hell);
     var neu = (schmal.matches && comm && drin(comm)) ? 'community' : 'normal';
     if (neu === zustand) return;

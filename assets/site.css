@@ -1449,13 +1449,13 @@ html,body{overflow-x:clip}
 }
 @media (min-width:1024px){
   .hero-gitter{
-    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-columns:auto minmax(0,1fr);
     grid-template-rows:auto auto auto auto auto auto;
-    grid-template-areas:"title title" "skala photos" "quote quote" "text text" "zeile zeile" "cta cta";
+    grid-template-areas:"title title" "photos skala" "quote quote" "text text" "zeile zeile" "cta cta";
   }
   .hero h1{margin-right:calc(var(--seitennav) + var(--vor-linie))}
-  .hero .dipt{grid-area:photos; justify-content:flex-end; margin:0 var(--rand-r) 0 0}
-  .hero .skala{grid-area:skala; align-self:center; justify-self:center; width:23rem; max-width:100%; margin:0 2rem 1.4rem 0}
+  .hero .dipt{grid-area:photos; justify-content:flex-start; margin:0}
+  .hero .skala{grid-area:skala; align-self:center; justify-self:center; width:23rem; max-width:100%; margin:0 var(--rand-r) 1.4rem 2rem}
   .hero .skala .skala-frage{font-size:1.45rem}
   .hero .kern{align-self:start; justify-self:center; width:min(100%, 48rem); margin:clamp(2rem,5vh,3.2rem) var(--rand-r) 0 0}
   .hero-absatz{justify-self:center; width:min(100%, 48rem); margin:1.2rem var(--rand-r) 0 0; padding-left:calc(1rem + 2px)}
@@ -1471,10 +1471,9 @@ html,body{overflow-x:clip}
   #arbeit > .fenster .fenster-bild{object-position:50% 52% !important}
   /* 04: ganzer Körper und der Festivalraum */
   #offline > .fenster .fenster-bild{object-position:50% 33% !important}
-  #offline > .fenster{align-items:flex-end}
   /* Yoga-Foto: klein und mittig statt über die ganze Breite */
-  .weg-bild.randlos{width:min(100%, 30rem) !important; margin:3rem auto 0 !important}
-  .weg-bild.randlos img{border-radius:10px !important; aspect-ratio:4/3; box-shadow:0 12px 28px #2b1a1726 !important}
+  .weg-bild.randlos{width:min(100%, 26rem) !important; margin:3rem auto 0 !important}
+  .weg-bild.randlos img{border-radius:10px !important; aspect-ratio:783/430; box-shadow:0 12px 28px #2b1a1726 !important}
   /* „Wie es sich anfühlen kann": nur so breit wie das helle Feld */
   .box .foto-text.randlos{width:calc(100% + 5.2rem) !important; margin-left:-2.6rem !important; margin-right:-2.6rem !important; min-height:clamp(26rem, 70vh, 40rem)}
 }
