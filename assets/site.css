@@ -1035,3 +1035,7 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .zweitweg.kontakt-mail a{color:var(--bordeaux); text-decoration:underline; text-underline-offset:3px; text-decoration-color:#C9A35B; word-break:break-word}
 .kontakt-begleitung{text-align:center; margin:3.4rem auto 0}
 .kontakt-begleitung + .kennenlernen-block.karte{margin-top:1.6rem}
+
+/* 02.12.: Wartelisten, Hinweis im aufklappbaren Zusatz */
+.aufklapp-hinweis{display:block; margin-top:.35rem; font:italic 400 var(--klein)/1.45 var(--leib); color:var(--tinte-2)}
+.aufklapp-block + .aufklapp-block{margin-top:1rem}

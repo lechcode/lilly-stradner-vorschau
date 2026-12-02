@@ -12,6 +12,7 @@
       required und data-kurz="Spaltenname". Der volle Wortlaut geht mit.
    5. Danke-Ansicht: <section data-danke-fuer="FORMULAR-ID" hidden>,
       optional ein Link mit data-danke-link (Adresse kommt vom Google-Skript).
+   6. Mehrere Listen in einem Formular: Bereich mit data-teil="NAME" (siehe einsammeln).
    ═══════════════════════════════════════════════════════════════ */
 (function(){
   'use strict';
@@ -81,37 +82,55 @@
     return fehler;
   }
 
-  /* Alles einsammeln, was ins Sheet und in die E-Mail soll */
+  /* Alles einsammeln, was ins Sheet und in die E-Mail soll.
+     02.12.: Ein Formular kann mehrere Listen füttern (z. B. Warteliste
+     Gruppenmentoring + Retreat). Felder in einem Bereich mit data-teil="NAME"
+     gehören nur zu dieser Liste, alle anderen Felder (Name, Nummer, E-Mail,
+     Bestätigungen) gehen in jede Liste. Ein Zusatz-Bereich wird nur
+     mitgeschickt, wenn darin mindestens eine Angabe gemacht wurde. */
+  function antwortVon(el){
+    if (el.matches('input[type=checkbox]')) return el.checked ? 'Ja' : '';
+    if (el.matches('input, textarea, select')) return el.value.trim();
+    var teile = [];
+    el.querySelectorAll('input:checked').forEach(function(c){
+      var t = c.value;
+      var sonst = c.dataset.sonst && document.getElementById(c.dataset.sonst);
+      if (sonst && sonst.value.trim()) t += ': ' + sonst.value.trim();
+      teile.push(t);
+    });
+    return teile.join(', ');
+  }
   function einsammeln(form){
-    var felder = [], bestaetigungen = [];
+    var haupt = form.dataset.formular;
+    var gemeinsam = [], bestaetigungen = [], eigene = {}, reihe = [];
     form.querySelectorAll('[data-frage]').forEach(function(el){
-      var frage = el.dataset.frage, antwort = '';
-      if (el.matches('input[type=checkbox]')){
-        antwort = el.checked ? 'Ja' : '';
-      } else if (el.matches('input, textarea, select')){
-        antwort = el.value.trim();
-      } else {
-        var teile = [];
-        el.querySelectorAll('input:checked').forEach(function(c){
-          var t = c.value;
-          var sonst = c.dataset.sonst && document.getElementById(c.dataset.sonst);
-          if (sonst && sonst.value.trim()) t += ': ' + sonst.value.trim();
-          teile.push(t);
-        });
-        antwort = teile.join(', ');
-      }
-      felder.push({ frage: frage, antwort: antwort });
+      var eintrag = { frage: el.dataset.frage, antwort: antwortVon(el) };
+      var bereich = el.closest('[data-teil]');
+      if (!bereich){ gemeinsam.push(eintrag); return; }
+      var n = bereich.dataset.teil;
+      if (!eigene[n]){ eigene[n] = { felder: [], angaben: false }; reihe.push(n); }
+      eigene[n].felder.push(eintrag);
+      if (eintrag.antwort) eigene[n].angaben = true;
     });
     form.querySelectorAll('[data-bestaetigungen] input[type=checkbox]').forEach(function(c){
       if (c.checked) bestaetigungen.push({ titel: c.dataset.kurz || c.name, text: text(c.closest('label')) });
     });
-    return {
-      formular: form.dataset.formular,
-      felder: felder,
+    var daten = {
+      formular: haupt,
+      felder: gemeinsam.concat(eigene[haupt] ? eigene[haupt].felder : []),
       bestaetigungen: bestaetigungen,
       seite: location.href.split('#')[0],
       botcheck: (form.querySelector('[name=botcheck]') || {}).value || ''
     };
+    if (reihe.length){
+      daten.teile = [{ formular: haupt, felder: daten.felder, bestaetigungen: bestaetigungen }];
+      reihe.forEach(function(n){
+        if (n !== haupt && eigene[n].angaben){
+          daten.teile.push({ formular: n, felder: gemeinsam.concat(eigene[n].felder), bestaetigungen: bestaetigungen });
+        }
+      });
+    }
+    return daten;
   }
 
   function dankeZeigen(form, link){

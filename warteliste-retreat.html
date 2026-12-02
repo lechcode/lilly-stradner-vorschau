@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Warteliste Retreat | Lilly Stradner</title>
+<meta name="description" content="Warteliste für das erste deutschsprachige Retreat von Lilly Stradner: somatische Arbeit und Breathwork, gemeinsam vor Ort.">
+<link rel="canonical" href="https://lillystradner.de/warteliste-retreat.html">
+<meta property="og:title" content="Warteliste Retreat · Lilly Stradner">
+<meta property="og:description" content="Warteliste für das erste deutschsprachige Retreat von Lilly Stradner: somatische Arbeit und Breathwork, gemeinsam vor Ort.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://lillystradner.de/warteliste-retreat.html">
+<meta property="og:image" content="https://lillystradner.de/assets/og.jpg">
+<meta name="theme-color" content="#F7F0E6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
+<!-- ?v=… zusammen mit index.html hochzaehlen -->
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02d">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02d">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02d">
+</head>
+<body class="seite-formular">
+
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- Warteliste (02.12.). Diese Seite wird von gen-wartelisten.py erzeugt.
+     Nicht von Hand bearbeiten. -->
+<header class="kopf">
+  <div class="kopf-mitte">
+  <a class="kopf-marke" href="index.html">
+    <img src="assets/img/siegel-120.webp" width="40" height="41" fetchpriority="high"
+         srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="(min-width:1024px) 44px, 34px"
+         alt="Spirit of Body and Breath Logo">
+    <span>
+      <b>Lilly Stradner</b>
+      <i>Spirit of Body and Breath</i>
+    </span>
+  </a>
+  </div>
+  <div class="kopf-rechts">
+    <a class="kopf-zurueck" href="index.html#retreat">Startseite</a>
+  </div>
+</header>
+
+<main id="inhalt" class="formular-seite">
+  <div class="formular-buehne">
+
+    <!-- data-formular = Hauptliste. Der Zusatz-Bereich (data-teil) geht in die andere Liste. -->
+    <form class="anmeldung" id="anmeldung" data-formular="warteliste_retreat" data-ziel="https://script.google.com/macros/s/AKfycbxu4wqUYeg35pvNa4mQlfB65obCKqUgfc02YzerqcwwBrvkfvERK_j0oRrUYC6PMZGFAQ/exec" novalidate>
+      <h1>Warteliste Retreat</h1>
+      <p class="anmeldung-gruss">Schön, dass Du Interesse an meinem ersten deutschsprachigen Retreat hast! Wann, wo und wie genau, steht noch nicht fest. Ich melde mich bei Dir, und Du kannst bei Zeit, Ort und Rahmen mitentscheiden.</p>
+      <p class="pflicht-hinweis">Felder mit <span aria-hidden="true">*</span><span class="sr">Stern</span> sind Pflicht.</p>
+
+      <fieldset class="block">
+        <legend>Über Dich</legend>
+        <div class="feld">
+          <label for="name">Vor- und Nachname <span class="stern" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required data-frage="Vor- und Nachname">
+        </div>
+        <div class="feld">
+          <label for="whatsapp">WhatsApp-Nummer mit Ländervorwahl (z. B. +49) <span class="stern" aria-hidden="true">*</span></label>
+          <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+49 …" data-frage="WhatsApp-Nummer" data-pruefung="telefon">
+        </div>
+        <div class="feld">
+          <label for="email">E-Mail-Adresse <span class="stern" aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required data-frage="E-Mail-Adresse" data-pruefung="email">
+        </div>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>Einverständnis</legend>
+        <div class="haken-liste" data-bestaetigungen>
+          <label class="haken"><input type="checkbox" name="einwilligung" value="Ja" required data-kurz="Einverstanden mit Infos"><span>Ich bin einverstanden, per E-Mail oder WhatsApp über Neuigkeiten zum Retreat informiert zu werden. Wenn ich unten auch Angaben zum Gruppenmentoring mache, gilt das auch fürs Gruppenmentoring „Verkörpert Unperfekt“. (Jederzeit widerrufbar.) <span class="stern" aria-hidden="true">*</span></span></label>
+        </div>
+        <div class="haken-liste">
+          <label class="haken"><input type="checkbox" name="andere-angebote" value="Ja" data-frage="Infos zu anderen Angeboten"><span>Ich möchte zusätzlich über Deine anderen Angebote informiert werden. (Optional, jederzeit widerrufbar.)</span></label>
+        </div>
+        <p class="feld-hinweis">Mehr dazu, was mit Deinen Angaben passiert, liest Du in der <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.</p>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>Wo stehst Du gerade? <span class="freiwillig">optional</span></legend>
+        <div class="feld">
+          <label for="stand">Erzähl mir gerne ganz grob, wo Du stehst</label>
+          <p class="feld-hinweis" id="stand-hinweis">Hast Du schon mal mit mir gearbeitet oder Erfahrung mit somatischer Arbeit und Breathwork? Ein paar Sätze reichen, musst Du aber nicht.</p>
+          <textarea id="stand" name="stand" aria-describedby="stand-hinweis" data-frage="Wo stehst Du"></textarea>
+        </div>
+      </fieldset>
+
+      <details class="aufklapp-block" data-teil="warteliste_retreat">
+        <summary><span><span class="freiwillig">Optional</span>Gib mir gerne ein paar weitere Infos. Dann kann ich das Retreat besser für Dich planen.</span><span class="format-pfeil" aria-hidden="true"></span></summary>
+      <fieldset class="block">
+        <legend class="sr">Gib mir gerne ein paar weitere Infos. Dann kann ich das Retreat besser für Dich planen.</legend>
+        <p class="feld-hinweis">Ich plane gerade mein erstes deutschsprachiges Retreat in Deutschland.</p>
+        <div class="frage" role="group" aria-labelledby="r-zeit" data-frage="Bevorzugte Jahreszeit">
+          <p class="gruppen-titel" id="r-zeit">Wann würdest Du am liebsten fahren? <span class="anzahl">mehrere möglich</span></p>
+          <label class="haken"><input type="checkbox" name="r-zeit" value="Frühling"><span>Frühling</span></label>
+          <label class="haken"><input type="checkbox" name="r-zeit" value="Sommer"><span>Sommer</span></label>
+          <label class="haken"><input type="checkbox" name="r-zeit" value="Herbst"><span>Herbst</span></label>
+        </div>
+        <div class="frage" role="group" aria-labelledby="r-laenge" data-frage="Bevorzugte Länge">
+          <p class="gruppen-titel" id="r-laenge">Welche Länge wäre ideal für Dich? <span class="anzahl">mehrere möglich</span></p>
+          <label class="haken"><input type="checkbox" name="r-laenge" value="2 Nächte, 3 Tage"><span>2 Nächte, 3 Tage</span></label>
+          <label class="haken"><input type="checkbox" name="r-laenge" value="3 Nächte, 4 Tage"><span>3 Nächte, 4 Tage</span></label>
+          <label class="haken"><input type="checkbox" name="r-laenge" value="4 Nächte, 5 Tage"><span>4 Nächte, 5 Tage</span></label>
+        </div>
+        <div class="frage" role="group" aria-labelledby="r-zimmer" data-frage="Zimmer">
+          <p class="gruppen-titel" id="r-zimmer">Wie möchtest Du am liebsten wohnen? <span class="anzahl">mehrere möglich, wirkt sich auf den Preis aus</span></p>
+          <label class="haken"><input type="checkbox" name="r-zimmer" value="Einzelzimmer"><span>Einzelzimmer</span></label>
+          <label class="haken"><input type="checkbox" name="r-zimmer" value="Doppelzimmer"><span>Doppelzimmer</span></label>
+          <label class="haken"><input type="checkbox" name="r-zimmer" value="Mehrbettzimmer (Dorm)"><span>Mehrbettzimmer (Dorm)</span></label>
+        </div>
+        <div class="frage" role="radiogroup" aria-labelledby="r-region" data-frage="Region">
+          <p class="gruppen-titel" id="r-region">Aus welcher Ecke kommst Du? <span class="anzahl">eine Antwort</span></p>
+          <label class="haken"><input type="radio" name="r-region" value="Norddeutschland"><span>Norddeutschland</span></label>
+          <label class="haken"><input type="radio" name="r-region" value="Mitteldeutschland"><span>Mitteldeutschland</span></label>
+          <label class="haken"><input type="radio" name="r-region" value="Westdeutschland"><span>Westdeutschland</span></label>
+          <label class="haken"><input type="radio" name="r-region" value="Ostdeutschland"><span>Ostdeutschland</span></label>
+          <label class="haken"><input type="radio" name="r-region" value="Süddeutschland"><span>Süddeutschland</span></label>
+          <label class="haken"><input type="radio" name="r-region" value="Österreich / Schweiz"><span>Österreich / Schweiz</span></label>
+        </div>
+        <div class="frage" role="radiogroup" aria-labelledby="r-budget" data-frage="Budget">
+          <p class="gruppen-titel" id="r-budget">Wie viel bist Du bereit, für diese Erfahrung zu geben? <span class="anzahl">eine Antwort</span></p>
+          <label class="haken"><input type="radio" name="r-budget" value="500 bis 750 €"><span>500 bis 750 €</span></label>
+          <label class="haken"><input type="radio" name="r-budget" value="750 bis 1.000 €"><span>750 bis 1.000 €</span></label>
+          <label class="haken"><input type="radio" name="r-budget" value="1.000 bis 1.250 €"><span>1.000 bis 1.250 €</span></label>
+          <label class="haken"><input type="radio" name="r-budget" value="über 1.250 €"><span>über 1.250 €</span></label>
+        </div>
+        <div class="feld">
+          <label for="r-mitteilen">Möchtest Du mir sonst noch etwas zum Retreat mitteilen?</label>
+          <textarea id="r-mitteilen" name="r-mitteilen" data-frage="Sonst noch etwas zum Retreat"></textarea>
+        </div>
+        <div class="haken-liste"><label class="haken"><input type="checkbox" name="r-indien" value="Ja" data-frage="Interesse Retreat Indien"><span>Ich interessiere mich perspektivisch für ein Retreat in Indien. <span class="anzahl">(wird noch ein bisschen dauern)</span></span></label></div>
+      </fieldset>
+      </details>
+
+      <details class="aufklapp-block" data-teil="warteliste_gruppe">
+        <summary><span><span class="freiwillig">Zusätzlich</span>Ich interessiere mich außerdem für das Gruppenmentoring „Verkörpert Unperfekt“<span class="aufklapp-hinweis">Sobald Du hier etwas angibst, stehst Du auch auf der Warteliste fürs Gruppenmentoring.</span></span><span class="format-pfeil" aria-hidden="true"></span></summary>
+      <fieldset class="block">
+        <legend class="sr">Ich interessiere mich außerdem für das Gruppenmentoring „Verkörpert Unperfekt“</legend>
+        <div class="frage" role="group" aria-labelledby="g-start" data-frage="Bevorzugter Start">
+          <p class="gruppen-titel" id="g-start">Wann würdest Du am liebsten starten? <span class="anzahl">mehrere möglich</span></p>
+          <label class="haken"><input type="checkbox" name="g-start" value="Anfang des Jahres / Frühjahr"><span>Anfang des Jahres / Frühjahr</span></label>
+          <label class="haken"><input type="checkbox" name="g-start" value="Herbst / Ende des Jahres"><span>Herbst / Ende des Jahres</span></label>
+        </div>
+        <div class="frage" role="group" aria-labelledby="g-zeit" data-frage="Passende Zeiten">
+          <p class="gruppen-titel" id="g-zeit">Welche Zeiten passen Dir für die Live-Sessions? <span class="anzahl">mehrere möglich, deutsche Zeit</span></p>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Unter der Woche vormittags"><span>Unter der Woche vormittags</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Unter der Woche nachmittags"><span>Unter der Woche nachmittags</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Unter der Woche abends"><span>Unter der Woche abends</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Am Wochenende vormittags"><span>Am Wochenende vormittags</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Am Wochenende nachmittags"><span>Am Wochenende nachmittags</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Am Wochenende abends"><span>Am Wochenende abends</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Ich bin flexibel"><span>Ich bin flexibel</span></label>
+          <label class="haken"><input type="checkbox" name="g-zeit" value="Weiß ich noch nicht, kommt drauf an"><span>Weiß ich noch nicht, kommt drauf an</span></label>
+        </div>
+        <div class="haken-liste"><label class="haken"><input type="checkbox" name="g-upgrade" value="Ja" data-frage="Interesse 1:1-Upgrade"><span>Ich hätte grundsätzlich Interesse an einem 1:1-Upgrade.</span></label></div>
+      </fieldset>
+      </details>
+
+      <label class="honig" aria-hidden="true">
+        Bitte leer lassen <input type="text" name="botcheck" tabindex="-1" autocomplete="off">
+      </label>
+
+      <p class="meldung formular-meldung" role="alert" aria-live="assertive"></p>
+      <button class="knopf" type="submit" data-text="Absenden">
+        Auf die Warteliste
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+
+    <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
+      <h1 id="danke-titel">Danke Dir!</h1>
+      <p class="danke-gross">Du stehst jetzt auf der Warteliste. <span aria-hidden="true">🤍</span></p>
+      <p>Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir.</p>
+      <p class="danke-gruss">Ich freu mich auf Dich! xx love, Lilly</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="buehne">
+    <div class="fuss-marke">
+      <img src="assets/img/siegel-120.webp" width="46" height="47" alt=""
+           srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="46px">
+      <span>
+        <b>Lilly Stradner</b>
+        <i>Spirit of Body and Breath</i>
+      </span>
+    </div>
+
+    <div class="fuss-reihen">
+      <nav class="fuss-links" aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="agb.html">AGB</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="en.html">English version</a>
+      </nav>
+
+      <!-- 01.12. (Lilly): beide Instagram-Konten verlinkt. Podcast vorerst raus,
+           kommt wieder, wenn er aktuell ist. Links ohne Tracking-Anhang. -->
+      <div class="sozial">
+        <a class="sozial-link" href="https://www.instagram.com/echt.lilly/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.2a1.6 1.6 0 1 1-1.6-1.6 1.6 1.6 0 0 1 1.6 1.6z"/></svg>
+          Instagram DE <span>@echt.lilly</span>
+        </a>
+        <a class="sozial-link" href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.2a1.6 1.6 0 1 1-1.6-1.6 1.6 1.6 0 0 1 1.6 1.6z"/></svg>
+          Instagram EN <span>@thewitchylilly</span>
+        </a>
+      </div>
+    </div>
+
+    <p class="handschrift">Handgebaut in Landsberg am Lech. Keine Cookies, keine Tracker,
+      Schriften liegen auf diesem Server.</p>
+  </div>
+</footer>
+
+<script src="assets/formular.js?v=2026-12-02d" defer></script>
+</body>
+</html>
