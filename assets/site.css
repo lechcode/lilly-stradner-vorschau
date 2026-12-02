@@ -1435,8 +1435,6 @@ html,body{overflow-x:clip}
 }
 @media (max-width:600px){
   /* Hand näher an die Skala: unten links neben der Legende */
-  .skala .skala-frage{position:relative; display:block}
-  .skala .hand{position:absolute; left:1.4rem; top:calc(100% + .7rem); width:1.5rem; height:1.5rem; margin:0}
 }
 
 /* ── 03.12. (Lilly): Skala auf der Startseite ─────────────────
@@ -1477,3 +1475,7 @@ html,body{overflow-x:clip}
   /* „Wie es sich anfühlen kann": nur so breit wie das helle Feld */
   .box .foto-text.randlos{width:calc(100% + 5.2rem) !important; margin-left:-2.6rem !important; margin-right:-2.6rem !important; min-height:clamp(26rem, 70vh, 40rem)}
 }
+
+/* 03.12. (Lilly): Hand rechts neben „Das ist meine Zahl", wie eine Maus, die klickt */
+.skala .skala-aktion .hand{justify-self:start; width:1.9rem; height:1.9rem; margin:0 0 0 -.4rem; rotate:-30deg; transform-origin:50% 100%}
+.skala .skala-frage{display:block}
