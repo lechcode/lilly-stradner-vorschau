@@ -1127,3 +1127,20 @@ section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem
   .hero-wege{margin-top:.4rem}
   #ueber-mich{padding-top:clamp(1.6rem,6vw,2.6rem)}
 }
+
+/* Abschnitts-Pfeile (zum Ausprobieren, 02.12.) */
+.abschnitt-nav{position:fixed; right:clamp(.8rem,2vw,1.6rem); bottom:clamp(1rem,3vw,1.8rem); z-index:85;
+  display:flex; flex-direction:column; gap:.5rem; opacity:0; pointer-events:none; transform:translateY(10px);
+  transition:opacity .35s var(--ease), transform .35s var(--ease)}
+.abschnitt-nav.zeigen{opacity:1; pointer-events:auto; transform:none}
+.abschnitt-nav button{width:44px; height:44px; border-radius:50%; border:0; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  background:#FBF3EA; color:var(--bordeaux); box-shadow:0 6px 18px #2b1a1740}
+.abschnitt-nav button:hover{background:#fff}
+.abschnitt-nav button:disabled{opacity:.35; cursor:default}
+.abschnitt-nav svg{width:22px; height:22px}
+.nav-offen .abschnitt-nav{opacity:0; pointer-events:none}
+@media (max-width:1023.98px){
+  .abschnitt-nav{bottom:max(1rem, env(safe-area-inset-bottom)); right:.7rem}
+  .abschnitt-nav button{width:40px; height:40px}
+}

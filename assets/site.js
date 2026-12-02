@@ -450,3 +450,50 @@
   window.addEventListener('resize', pruefen);
   pruefen();
 })();
+
+/* ── Abschnitts-Pfeile zum Ausprobieren (02.12.) ─────────────────────────
+   Zwei runde Knöpfe unten rechts: zum vorherigen / nächsten Abschnitt. */
+(function(){
+  var ids = ['ueber-mich', 'arbeit', 'begleitung', 'gruppen', 'community', 'offline', 'kontakt', 'hilfe'];
+  var teile = ids.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var hero = document.querySelector('.hero');
+  if (!teile.length) return;
+  var en = (document.documentElement.lang || '').slice(0, 2) === 'en';
+  var pfeil = function(d){ return '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="' + d + '" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'; };
+  var nav = document.createElement('nav');
+  nav.className = 'abschnitt-nav';
+  nav.setAttribute('aria-label', en ? 'Sections' : 'Abschnitte');
+  nav.innerHTML =
+    '<button type="button" class="an-zurueck" aria-label="' + (en ? 'Previous section' : 'Vorheriger Abschnitt') + '">' + pfeil('M6 15l6-6 6 6') + '</button>' +
+    '<button type="button" class="an-weiter" aria-label="' + (en ? 'Next section' : 'Nächster Abschnitt') + '">' + pfeil('M6 9l6 6 6-6') + '</button>';
+  document.body.appendChild(nav);
+  var zurueck = nav.querySelector('.an-zurueck'), weiter = nav.querySelector('.an-weiter');
+
+  function aktuell(){
+    var i = -1;
+    teile.forEach(function(t, n){ if (t.getBoundingClientRect().top <= 130) i = n; });
+    return i;   /* -1 = noch im Startbereich */
+  }
+  /* Während des Scrollens zählt das Ziel des letzten Klicks, damit schnelles
+     Mehrfach-Tippen sauber Abschnitt für Abschnitt weitergeht. */
+  var ziel = null, zielZeit = 0;
+  function stand(){ return (ziel !== null && Date.now() - zielZeit < 700) ? ziel : aktuell(); }
+  function hin(n){
+    ziel = n; zielZeit = Date.now();
+    if (n < 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+    else teile[n].scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  weiter.addEventListener('click', function(){ hin(Math.min(stand() + 1, teile.length - 1)); });
+  zurueck.addEventListener('click', function(){ hin(Math.max(stand() - 1, -1)); });
+  window.addEventListener('scroll', function(){ if (ziel !== null) zielZeit = Date.now(); }, { passive: true });
+
+  function pruefen(){
+    var i = aktuell();
+    var sichtbar = hero ? hero.getBoundingClientRect().bottom < window.innerHeight * 0.4 : true;
+    nav.classList.toggle('zeigen', sichtbar);
+    weiter.disabled = i >= teile.length - 1;
+  }
+  window.addEventListener('scroll', pruefen, { passive: true });
+  window.addEventListener('resize', pruefen);
+  pruefen();
+})();

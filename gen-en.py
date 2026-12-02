@@ -317,8 +317,8 @@ PAARE = [
      '        Please leave empty <input type="text" name="botcheck" tabindex="-1" autocomplete="off">'),
     ('        Abschicken', '        Send'),
     ('Lieber direkt per E-Mail? <a href="mailto:kontakt.lillystradner@gmail.com">', 'Prefer email? <a href="mailto:kontakt.lillystradner@gmail.com">'),
-    ('Du interessierst Dich für eine langfristige Begleitung? Dann buch Dir hier gern einen ersten Check-in-Call.',
-     'Interested in a longer journey together? Then feel free to book a first check-in call here.'),
+    ('Du interessierst Dich für eine <strong>langfristige Begleitung</strong>? Dann buch Dir hier gern einen ersten <strong>Check-in-Call</strong>.',
+     'Interested in a <strong>longer journey</strong> together? Then feel free to book a first <strong>check-in call</strong> here.'),
 
     # ── Fuss ─────────────────────────────────────────────────────────────
     ('<nav class="fuss-links" aria-label="Rechtliches">', '<nav class="fuss-links" aria-label="Legal">'),
