@@ -1073,3 +1073,57 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .boden-glut .gruppe-teaser .marke{color:var(--bordeaux)}
 .boden-glut .gruppe-teaser .liste-titel,.boden-glut .gruppe-teaser h3{color:var(--tinte)}
 .gruppe-teaser .liste-titel{margin:1.2rem 0 .4rem}
+
+/* ── 02.12. (Lilly): letzte Anpassungsrunde ─────────────────── */
+/* Keine hellen Markierungsrahmen, wenn man über das Menü zu einem Abschnitt springt */
+[tabindex="-1"]:focus{outline:none}
+/* Zeilen sinnvoll umbrechen, keine einzelnen Wörter am Zeilenende */
+p,li{text-wrap:pretty}
+h1,h2,h3,.marke{text-wrap:balance}
+
+/* Abschnitts-Überschriften (01, 02 …) deutlich sichtbarer */
+.kapitel-kopf .marke{font-size:clamp(1rem,1.5vw,1.25rem); letter-spacing:.18em; gap:1rem; margin-bottom:1.2rem}
+.kapitel-kopf .marke::before,.kapitel-kopf .marke::after{width:clamp(2rem,4vw,3.5rem)}
+.paar .marke,.offline-teil .marke,.gruppe-teaser .marke{font-size:clamp(.9rem,1.2vw,1.05rem)}
+section > .buehne > .kapitel-kopf:first-child{padding-top:clamp(.5rem,2vw,1.5rem)}
+
+/* Kleiner Pfeil statt „Erfahre mehr …" / „Lies hier weiter …" */
+.weiter-runter{display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px;
+  border-radius:50%; color:var(--bordeaux); background:transparent}
+.weiter-runter svg{width:28px; height:28px}
+@media (prefers-reduced-motion:no-preference){ .weiter-runter svg{animation:sinken 2.6s var(--ease) infinite} }
+.hero-wege{justify-content:center; align-items:center}
+.abschnitt-pfeil{text-align:center; margin:2rem 0 0}
+.weiter-ohne-pfeil{display:block}
+
+/* Mini-Modell: „Meine Methode:" */
+.methode-mini figcaption{font-size:clamp(1rem,1.6vw,1.2rem); color:var(--bordeaux)}
+.mini-vor{display:block; font:italic 400 .85em/1.3 var(--leib); letter-spacing:0; text-transform:none; color:var(--tinte-2); margin-bottom:.15rem}
+
+/* Methode: Hinweis mittig über dem Modell, mit Hand */
+.venn-spalte{display:flex; flex-direction:column; align-items:center}
+.methode-hinweis{display:flex; align-items:center; justify-content:center; gap:.5rem; margin:0 0 1rem; font-size:.95rem; color:var(--bordeaux)}
+.methode-hinweis .hand{width:26px; height:26px; flex:none; color:var(--bordeaux)}
+@media (prefers-reduced-motion:no-preference){
+  .methode:not(.angetippt) .methode-hinweis .hand{animation:tippen 1.4s ease-in-out infinite}
+}
+@keyframes tippen{0%,100%{transform:translate(0,0) scale(1)} 45%{transform:translate(3px,4px) scale(.9)} 60%{transform:translate(3px,4px) scale(.9)}}
+
+/* Kontakt-Einleitung größer */
+.kontakt-einleitung{text-align:center; font-size:clamp(1.08rem,1.5vw,1.25rem); margin-bottom:2rem}
+
+/* Akuthilfe im Menü etwas ruhiger */
+.nav li.nav-hilfe a{font-size:.9em}
+
+/* Schwebender Knopf am Handy: hell auf rotem Grund */
+@media (max-width:1023.98px){
+  .cta-hell .kennenlernen{background:#FBF3EA; color:var(--bordeaux); box-shadow:0 12px 30px #00000059}
+}
+/* Hinweis am Modell: Hand direkt vor dem Text */
+.methode-hinweis{display:block; text-align:center}
+.methode-hinweis .hand{display:inline-block; vertical-align:-.35em; margin-right:.35rem}
+/* Handy: keine große Lücke zwischen Startbereich und „Über mich" */
+@media (max-width:1023.98px){
+  .hero-wege{margin-top:.4rem}
+  #ueber-mich{padding-top:clamp(1.6rem,6vw,2.6rem)}
+}

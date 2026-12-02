@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02i">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02i">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02i">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02k">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02k">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02k">
 </head>
 <body>
 
@@ -101,18 +101,19 @@
 <!-- ══ Ausklapp-Navigation ══ Punkte exakt nach Lillys PDF (Runde 2) -->
 <div class="nav" id="nav" data-offen="false">
   <ol>
-    <li><a href="#ueber-mich"><span>01</span> Über mich</a></li>
+    <li><a href="#ueber-mich"><span>01</span> Über mich und meine Geschichte</a></li>
     <li><a href="#arbeit"><span>02</span> Meine Arbeit</a></li>
-    <li class="unter"><a href="#essen" data-aufklappen><span>2a</span> Thema Essen</a></li>
-    <li><a href="#begleitung"><span>03</span> Online</a></li>
+    <li class="unter"><a href="#essen" data-aufklappen><span>2a</span> Thema Essen und Körper</a></li>
+    <li><a href="#begleitung"><span>03</span> Online-Angebote</a></li>
     <li class="unter"><a href="#einszueins"><span>3a</span> 1:1-Begleitung</a></li>
     <li class="unter"><a href="#gruppen"><span>3b</span> Gruppenmentoring</a></li>
     <li class="unter"><a href="#community"><span>3c</span> Community</a></li>
-    <li><a href="#offline"><span>04</span> Offline</a></li>
+    <li><a href="#offline"><span>04</span> Offline-Angebote</a></li>
     <li class="unter"><a href="#gruppenangebote"><span>4a</span> Gruppenangebote &amp; Kooperationen</a></li>
     <li class="unter"><a href="#offline-1zu1"><span>4b</span> 1:1-Sessions</a></li>
     <li class="unter"><a href="#retreat"><span>4c</span> Retreat</a></li>
     <li class="nav-kontakt"><a href="#kontakt"><span>→</span> Kontakt &amp; Kennenlerncall</a></li>
+    <li class="unter nav-hilfe"><a href="#hilfe"><span>↳</span> Akuthilfe</a></li>
   </ol>
 </div>
 
@@ -130,7 +131,7 @@
   <div class="buehne hero-gitter">
     <h1>Transformation ist möglich.</h1>
 
-    <p class="grundlage">Und die Grundlage dafür:<br> eine gesunde Beziehung zu Dir selbst. <span class="herz" aria-hidden="true">❤</span></p>
+    <p class="grundlage">Und die Grundlage dafür:<br> eine gesunde und liebevolle Beziehung zu Dir selbst. <span class="herz" aria-hidden="true">❤</span></p>
 
     <div class="dipt">
       <figure>
@@ -156,16 +157,13 @@
     </div>
 
     <p class="kern">Jahrelang habe ich mich und meinen Körper gehasst. Heute weiß ich:<br> <em>Wir waren nie das wirkliche Problem!</em></p>
-    <p class="hero-absatz">Genau deshalb begleite ich Menschen hin zu einer liebevollen Beziehung zu sich selbst und ihrem Körper ~ damit von hier aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
+    <p class="hero-absatz">Genau deshalb ist es meine Mission, Dich <strong>zurück zu Dir</strong> zu begleiten: in eine tiefe, liebevolle Verbindung mit Dir und Deinem Körper, in der Du Dich <strong>sicher fühlst und Dir vertraust</strong>. Damit von hier aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
 
     <!-- Runde 2: ohne Strich davor, „&" statt Punkt, am Handy in EINER Zeile. -->
     <p class="zeile">Somatische Prozessbegleitung &amp; Atemarbeit</p>
 
     <div class="hero-wege">
-      <a class="knopf runter" href="#ueber-mich">
-        Erfahre mehr über mich und meine Arbeit
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v12M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
+      <a class="weiter-runter" href="#ueber-mich" aria-label="Weiter zu Über mich"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 </section>
@@ -175,7 +173,7 @@
      Text 1:1 aus Lillys PDF (Runde 2). -->
 <section id="ueber-mich">
   <div class="buehne">
-    <div class="kapitel-kopf reveal"><p class="marke">01 — Über mich</p></div>
+    <div class="kapitel-kopf reveal"><p class="marke">01 — Über mich und meine Geschichte</p></div>
 
     <!-- W12: Trigger-Hinweis vor der Geschichte. -->
     <div class="hinweis reveal">
@@ -191,11 +189,11 @@
     <div class="kapitel-kopf reveal"><h2>Stell Dir vor, Du wächst in einer augenscheinlich „ganz normalen Familie“ auf.</h2></div>
 
     <div class="lese reveal">
-      <p>Haus, Garten, Schule, Urlaub.<br>Doch trotzdem hasst Du Dich selbst abgrundtief, seitdem Du denken kannst.<br>Du kannst nicht anders, als ständig zu essen, schämst Dich für Deinen Körper und verstehst einfach nicht, warum Du so viel schlimmer bist als alle anderen.</p>
+      <p>Haus, Garten, Schule, Urlaub.<br>Doch trotzdem <strong>hasst Du Dich selbst abgrundtief</strong>, seitdem Du denken kannst.<br>Du kannst nicht anders, als ständig zu essen, <strong>schämst Dich für Deinen Körper</strong> und verstehst einfach nicht, warum Du so viel schlimmer bist als alle anderen.</p>
 
       <p class="satz-gross">That’s the story of my life.</p>
 
-      <p>Trotz einer eigentlich schönen Kindheit hat schon immer „irgendetwas mit mir nicht gestimmt“. Fressanfälle. Mein Gewicht. Die Angst, aufzufallen. Depressive Phasen und Zeiten, in denen ich mir selbst weh tue und nicht mehr leben will. Drogen, emotionale Abhängigkeiten und der Zwang, mich selbst immer weiter zu optimieren.<br>Das alles unter dem Deckmantel einer Essstörung, für die ich mich selbst verurteile.</p>
+      <p>Trotz einer eigentlich schönen Kindheit hat schon immer „irgendetwas mit mir nicht gestimmt“. Fressanfälle. Mein Gewicht. Die Angst, aufzufallen. Depressive Phasen und Zeiten, in denen ich mir selbst weh tue und nicht mehr leben will. Drogen, emotionale Abhängigkeiten und der Zwang, mich selbst immer weiter zu optimieren.<br>Das alles <strong>unter dem Deckmantel einer Essstörung</strong>, für die ich mich selbst verurteile.</p>
     </div>
 
     <figure class="pergament schmal reveal">
@@ -203,8 +201,8 @@
     </figure>
 
     <div class="lese reveal">
-      <p>Eine der größten Lügen, die uns unsere Gesellschaft erzählt und auch ich mir lange erzählt habe.<br><span class="beiseite">(Ich habe über 50 kg abgenommen und war trotzdem nicht glücklich. ;) )</span></p>
-      <p class="markiert">Heute weiß ich: Ob Betäubung, Kontrolle, Rückzug oder Ablenkung: Egal zu welcher Überlebensstrategie wir greifen, es sind intelligente Mechanismen von unserem System, die uns helfen, mit Dingen klarzukommen.</p>
+      <p><strong>Eine der größten Lügen</strong>, die uns unsere Gesellschaft erzählt und auch ich mir lange erzählt habe.<br><span class="beiseite">(Ich habe über 50 kg abgenommen und war trotzdem nicht glücklich. ;) )</span></p>
+      <p class="markiert">Heute weiß ich: Ob Betäubung, Kontrolle, Rückzug oder Ablenkung: Egal zu welcher Überlebensstrategie wir greifen, es sind <strong>intelligente Mechanismen von unserem System</strong>, die uns helfen, mit Dingen klarzukommen.</p>
     </div>
 
     <!-- Runde 2: Bilderreihe. Vier Phasen, gleiches Format, auch am Handy in
@@ -244,15 +242,15 @@
     </figure>
 
     <div class="lese reveal">
-      <p>All das bedeutet nicht, dass mit uns etwas nicht stimmt, sondern dass wir hinschauen dürfen, was dahinter eigentlich unsere Aufmerksamkeit braucht.</p>
+      <p>All das bedeutet nicht, dass mit uns etwas nicht stimmt, sondern dass wir <strong>hinschauen dürfen</strong>, was dahinter eigentlich unsere Aufmerksamkeit braucht.</p>
 
-      <p>Das musste ich allerdings erst schmerzhaft lernen.<br>Mein Kartenhaus bricht in sich zusammen, als mein Papa, die einzig wirklich sichere Person in meinem Leben, viel zu früh aus dem Nichts stirbt. †</p>
+      <p>Das musste ich allerdings erst schmerzhaft lernen.<br><strong>Mein Kartenhaus bricht in sich zusammen</strong>, als mein Papa, die einzig wirklich sichere Person in meinem Leben, viel zu früh aus dem Nichts stirbt. †</p>
 
-      <p>Doch gleichzeitig bricht in diesem schlimmsten Schmerz auch etwas auf.<br>Tief unter dieser Trauer beginnt ein Anteil zu rufen: „Hier steckt noch mehr dahinter.“<br>Zunächst ganz leise, doch ich folge ihm.</p>
+      <p>Doch gleichzeitig bricht in diesem schlimmsten Schmerz auch etwas auf.<br>Tief unter dieser Trauer beginnt ein Anteil zu rufen: <strong>„Hier steckt noch mehr dahinter.“</strong><br>Zunächst ganz leise, doch ich folge ihm.</p>
 
-      <p>Ich beginne, mich selbst kennenzulernen, zu spüren. Reise. Coachings, Energiearbeit, eine Yogaausbildung. Mein erstes Praktikum im Coaching-Bereich.</p>
+      <p><strong>Ich beginne, mich selbst kennenzulernen</strong>, zu spüren. Reise. Coachings, Energiearbeit, eine Yogaausbildung. Mein erstes Praktikum im Coaching-Bereich.</p>
 
-      <p>Vieles ändert sich zum Positiven. Schnell sogar.<br>Doch gleichzeitig spüre ich: Irgendetwas sitzt da noch. Ich nehme mich immer noch nicht ganz an.</p>
+      <p>Vieles ändert sich zum Positiven. Schnell sogar.<br>Doch gleichzeitig spüre ich: Irgendetwas sitzt da noch. <strong>Ich nehme mich immer noch nicht ganz an.</strong></p>
     </div>
 
     <figure class="pergament schmal reveal">
@@ -260,41 +258,38 @@
     </figure>
 
     <div class="lese reveal">
-      <p>Deshalb entscheide ich mich für eine Ausbildung zur traumainformierten Embodiment-Coachin. Ich lerne alles über somatische Arbeit, das Nervensystem und darüber, Raum für andere und mich selbst zu halten.<br>Und tatsächlich: Nach fünf Wochen täglicher somatischer Arbeit mit mir selbst offenbart sich mir das letzte große Puzzleteil.</p>
+      <p>Deshalb entscheide ich mich für eine Ausbildung zur traumainformierten Embodiment-Coachin. Ich lerne alles über somatische Arbeit, das Nervensystem und darüber, Raum für andere und mich selbst zu halten.<br>Und tatsächlich: Nach fünf Wochen täglicher somatischer Arbeit mit mir selbst offenbart sich mir <strong>das letzte große Puzzleteil</strong>.</p>
 
       <!-- HIER: Dieser Absatz laesst sich in einem Stueck entfernen oder vertiefen.
            Wie tief Lillys Geschichte oeffentlich steht, entscheidet sie selbst. -->
       <p>Nach über 20 Jahren erinnere ich mich daran, dass ein Mann mich im Alter von fünf Jahren vergewaltigt hat.</p>
 
-      <p>Zunächst Schock, Zweifel, Unsicherheit.<br>Und dennoch die tiefe Gewissheit: Jetzt macht auf einmal alles Sinn.</p>
+      <p>Zunächst Schock, Zweifel, Unsicherheit.<br>Und dennoch die tiefe Gewissheit: <strong>Jetzt macht auf einmal alles Sinn.</strong></p>
 
       <p>Ich nehme mich der vermutlich lebenslangen Aufgabe an, dies aufzuarbeiten. Suche mir erneut Unterstützung. Lerne, darüber zu sprechen. Mich zu zeigen. Zu fühlen, was da ist, ohne wegzulaufen.</p>
 
       <p>Mit Erfolg. Heute habe ich selbst in schwierigen Zeiten tief verinnerlicht, <strong class="glut-text">dass ich liebevoll zu mir selbst bleiben darf.</strong></p>
       <p>Mein Leben aus dieser gesunden Beziehung zu mir und meinem Körper heraus zu gestalten, fühlt sich komplett anders an.</p>
 
-      <p>Und mit dieser liebevollen Beziehung zu mir selbst verstehe ich, dass mir die Vergewaltigung vor allem eins genommen hat: echte Verbindung zu anderen Menschen.<br>Wahrhaftig gesehen und gefühlt zu werden, war für mein System lebensgefährlich geworden. Ich hatte eine Mauer gebaut, um Menschen immer auf sicherem Abstand zu halten.</p>
+      <p>Und mit dieser liebevollen Beziehung zu mir selbst verstehe ich, dass mir die Vergewaltigung vor allem eins genommen hat: <strong>echte Verbindung zu anderen Menschen</strong>.<br>Wahrhaftig gesehen und gefühlt zu werden, war für mein System lebensgefährlich geworden. Ich hatte eine Mauer gebaut, um Menschen immer auf sicherem Abstand zu halten.</p>
 
       <p>Dieser Kernangst stelle ich mich in meinem Breathwork Teacher Training vor Ort und lerne:</p>
       <p class="satz-gross">Gesehen werden kann heute sicher sein.</p>
 
-      <p>Das verändert mein Leben komplett. Mit der Kraft des Atems gehe ich noch tiefer, durch generationales Trauma und Schichten, die älter sind als meine eigene Geschichte.</p>
-      <p>Heute glaube ich fest daran, dass genau das der Sinn des Lebens ist: uns selbst zu erforschen, die Schichten unserer Prägungen abzulegen und die Essenz unserer Seele auf diesen Planeten zu bringen.</p>
+      <p><strong>Das verändert mein Leben komplett.</strong> Mit der Kraft des Atems gehe ich noch tiefer, durch generationales Trauma und Schichten, die älter sind als meine eigene Geschichte.</p>
+      <p>Heute glaube ich fest daran, dass genau das <strong>der Sinn des Lebens</strong> ist: uns selbst zu erforschen, die Schichten unserer Prägungen abzulegen und die Essenz unserer Seele auf diesen Planeten zu bringen.</p>
 
-      <p>Du siehst, neben verschiedenen Ausbildungen prägt mich vor allem meine eigene Erfahrung.<br>Und genau darum geht es auch in meiner Arbeit: Vor allem begleite ich Dich und halte Raum für Deine eigene Selbsterfahrung und Dein Erforschen.</p>
+      <p>Du siehst, neben verschiedenen Ausbildungen prägt mich vor allem meine eigene Erfahrung.<br>Und genau darum geht es auch in meiner Arbeit: Vor allem begleite ich Dich und halte <strong>Raum für Deine eigene Selbsterfahrung</strong> und Dein Erforschen.</p>
     </div>
 
     <!-- Runde 2: „Pfeil nach unten nebenher neben dem folgenden Textabschnitt" -->
-    <div class="weiter reveal">
-      <a class="weiter-pfeil" href="#arbeit">
-        <span>Lies hier weiter, um mehr über meine Arbeit zu erfahren.</span>
-        <svg viewBox="0 0 24 64" fill="none" aria-hidden="true"><path d="M12 2v58M4 52l8 9 8-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
+    <div class="weiter weiter-ohne-pfeil reveal">
       <div class="weiter-text">
-        <p><strong>Und damit vorab eins klar ist:</strong> Du musst nichts Schlimmes erlebt haben, um hier richtig zu sein. Es reicht, wenn Du mit etwas unzufrieden bist und es verändern willst.</p>
+        <p><strong>Und damit vorab eins klar ist:</strong> <strong>Du musst nichts Schlimmes erlebt haben, um hier richtig zu sein.</strong> Es reicht, wenn Du mit etwas unzufrieden bist und es verändern willst.</p>
         <p>„Nicht schlimm genug“ gibt es bei mir nicht, bzw. das schauen wir uns dann liebevoll in der gemeinsamen Arbeit an. Du hast es immer verdient, Dein Leben erfüllt zu leben. ;)</p>
       </div>
     </div>
+    <p class="abschnitt-pfeil"><a class="weiter-runter" href="#arbeit" aria-label="Weiter zu Meine Arbeit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
   </div>
 </section>
 
@@ -308,10 +303,10 @@
       <div class="lese reveal">
         <!-- 02.12. (Lilly): Spiegel-Szene, Bild mit Spiegel folgt -->
         <!--nur-de-->
-        <p class="szene">Du schaust Dir selbst im Spiegel tief in die Augen. Gänsehaut. Du siehst Kraft und Vertrauen. Du siehst Dich selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im Brustraum. Wie sicher Du Dich fühlst. Wie sehr Du Dich selbst magst.<br>Wow, Du kannst kaum glauben, wie sehr Du im Frieden mit Dir selbst bist und Dein Leben genießt.<br>Du nimmst Dich selbst in den Arm, bist dankbar für Deinen Körper und dafür, diese menschliche Erfahrung machen zu dürfen.</p>
+        <p class="szene">Du schaust Dir selbst im Spiegel tief in die Augen.&nbsp;Gänsehaut.<br>Du siehst <strong>Kraft und Vertrauen</strong>. Du siehst Dich&nbsp;selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im&nbsp;Brustraum.<br>Wie <strong>sicher</strong> Du Dich fühlst. Wie sehr Du <strong>Dich selbst magst</strong>.<br>Wow, Du kannst kaum glauben, wie sehr Du <strong>im Frieden mit Dir selbst</strong> bist und Dein Leben&nbsp;genießt.<br>Du nimmst Dich selbst in den Arm, bist <strong>dankbar für Deinen Körper</strong> und dafür, diese menschliche Erfahrung machen zu&nbsp;dürfen.</p>
         <!--/nur-de-->
         <!--nur-en
-        <p class="szene">You look deep into your own eyes in the mirror. Goosebumps. You see strength and trust. You see yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your chest. How safe you feel. How much you like yourself.<br>Wow, you can hardly believe how much at peace you are with yourself and how much you enjoy your life.<br>You wrap your arms around yourself, grateful for your body and for being allowed to have this human experience.</p>
+        <p class="szene">You look deep into your own eyes in the mirror.&nbsp;Goosebumps.<br>You see <strong>strength and trust</strong>. You see&nbsp;yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your&nbsp;chest.<br>How <strong>safe</strong> you feel. How much you <strong>like yourself</strong>.<br>Wow, you can hardly believe how much <strong>at peace with yourself</strong> you are and how much you enjoy your&nbsp;life.<br>You wrap your arms around yourself, <strong>grateful for your body</strong> and for being allowed to have this human&nbsp;experience.</p>
         nur-en-->
 
         <!-- 30.11. (Lilly): Platzhalter für die Sprachnachricht vorerst entfernt. -->
@@ -347,7 +342,7 @@
           <circle class="rand r2" cx="385" cy="210" r="165"/>
           <circle class="rand r3" cx="300" cy="357" r="165"/>
         </svg>
-        <figcaption>Spirit of Body and Breath</figcaption>
+        <figcaption><span class="mini-vor">Meine Methode:</span> Spirit of Body and Breath</figcaption>
         <ul class="legende">
           <li class="l1">Körper &amp; Nervensystem</li>
           <li class="l2">Somatische Aufarbeitung</li>
@@ -357,13 +352,13 @@
     </div>
 
     <div class="lese reveal">
-      <p class="gross">Genau das ist das Ziel meiner Arbeit: Dass Du Dich selbst, Deinen Körper, Dein Nervensystem, Deine Emotionen und Energien kennst und liebst. Dass Du spürst, was Du wirklich brauchst, und danach handelst. Dass Du Dich sicher in Dir fühlst, Dir selbst vertraust und weißt, dass Du Dein Leben von innen heraus kreierst.</p>
+      <p class="gross">Genau das ist das Ziel meiner Arbeit: Dass Du Dich selbst, Deinen Körper, Dein Nervensystem, Deine Emotionen und Energien <strong>kennst und liebst</strong>. Dass Du spürst, was Du wirklich brauchst, und danach handelst. Dass Du <strong>Dich sicher in Dir fühlst, Dir selbst vertraust</strong> und weißt, dass Du Dein Leben von innen heraus kreierst.</p>
 
       <h3>Wie machen wir das?</h3>
-      <p>Meine Arbeit ist kein klassisches Coaching, sondern eine Prozessbegleitung. Das bedeutet, in unseren gemeinsamen Räumen geht es darum, Referenzerfahrungen für Dein System zu kreieren, durch die Du lernst, dass heute neue Wege möglich sind.<br>Diese neuen Wege gilt es dann in realistischen Schritten auch im Alltag zu üben und umzusetzen, sodass Du Dir Stück für Stück eine neue Realität schaffen kannst.</p>
+      <p>Meine Arbeit ist <strong>kein klassisches Coaching, sondern eine Prozessbegleitung</strong>. Das bedeutet, in unseren gemeinsamen Räumen geht es darum, <strong>Referenzerfahrungen für Dein System</strong> zu kreieren, durch die Du lernst, dass heute neue Wege möglich sind.<br>Diese neuen Wege gilt es dann in realistischen Schritten auch im Alltag zu üben und umzusetzen, sodass Du Dir Stück für Stück eine neue Realität schaffen kannst.</p>
       <p class="markiert">Alles darf da sein und gefühlt werden, sodass es sich integrieren kann und seine unterbewusste Macht verliert.</p>
-      <p>Du bist genau richtig, wie Du bist, und von dort aus erforschen wir gemeinsam, was es braucht, um das auch zu fühlen und zu verkörpern. Ich halte Dir den Raum, teile mein Wissen und meine Erfahrung, wir begegnen uns auf Augenhöhe.</p>
-      <p>Ich arbeite trauma-informiert und gerade im 1:1 sehr individuell. Wir schauen, was Du in Deiner Lebensrealität brauchst.<br>Und damit wir eine Richtung haben, habe ich meine eigene Methode entwickelt, „Spirit of Body and Breath“:</p>
+      <p><strong>Du bist genau richtig, wie Du bist</strong>, und von dort aus erforschen wir gemeinsam, was es braucht, um das auch zu fühlen und zu verkörpern. Ich halte Dir den Raum, teile mein Wissen und meine Erfahrung, wir begegnen uns <strong>auf Augenhöhe</strong>.</p>
+      <p>Ich arbeite <strong>trauma-informiert</strong> und gerade im 1:1 sehr individuell. Wir schauen, was Du in Deiner Lebensrealität brauchst.<br>Und damit wir eine Richtung haben, habe ich <strong>meine eigene Methode entwickelt</strong>, „Spirit of Body and Breath“:</p>
     </div>
 
     <!-- ── Die Methode: interaktives Modell (Runde 2) ──────────────────
@@ -374,9 +369,9 @@
          aus — Masken zaehlen beim Klicken nicht mit. -->
     <div class="methode reveal" id="methode">
       <h3 class="methode-titel">Spirit of Body and Breath</h3>
-      <p class="methode-hinweis">Tippe auf ein Feld, um zu erfahren, worum es darin geht.</p>
-
       <div class="methode-gitter">
+        <div class="venn-spalte">
+        <p class="methode-hinweis"><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5a1.5 1.5 0 0 1 3 0V10l.9-.2a1.5 1.5 0 0 1 1.6.7l.2.4.6-.2a1.5 1.5 0 0 1 1.8.9l.1.3.5-.1a1.5 1.5 0 0 1 1.8 1.2l.5 3.4a6 6 0 0 1-1.4 4.8L17 22H9.6l-4.3-5.4a1.5 1.5 0 0 1 2.2-2l1.5 1.4V2.5z"/></svg><span>Tippe auf ein Feld, um zu erfahren, worum es darin geht.</span></p>
         <svg class="venn" viewBox="30 30 540 510" role="group" aria-label="Modell Spirit of Body and Breath: drei sich überlappende Kreise">
           <defs>
             <clipPath id="vk1"><circle cx="215" cy="210" r="165"/></clipPath>
@@ -410,50 +405,51 @@
           <g class="felder">
             <g class="feld haupt" data-feld="1" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="140" y="175"><tspan x="140" dy="0">Körper &amp;</tspan><tspan x="140" dy="1.2em">Nervensystem</tspan></text></g>
             <g class="feld haupt" data-feld="2" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="460" y="175"><tspan x="460" dy="0">Somatische</tspan><tspan x="460" dy="1.2em">Aufarbeitung</tspan></text></g>
-            <g class="feld haupt" data-feld="3" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="450"><tspan x="300" dy="0">System-</tspan><tspan x="300" dy="1.2em">bewusstsein</tspan></text></g>
-            <g class="feld" data-feld="12" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="156"><tspan x="300" dy="0">Frieden mit</tspan><tspan x="300" dy="1.25em">Deiner Geschichte</tspan></text></g>
-            <g class="feld" data-feld="13" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="206" y="337"><tspan x="206" dy="0">Du in unserer</tspan><tspan x="206" dy="1.25em">heutigen Welt</tspan></text></g>
-            <g class="feld" data-feld="23" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="394" y="337"><tspan x="394" dy="0">Deine</tspan><tspan x="394" dy="1.25em">Aufgabe hier</tspan></text></g>
+            <g class="feld haupt" data-feld="3" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="432"><tspan x="300" dy="0">System-</tspan><tspan x="300" dy="1.2em">bewusstsein</tspan></text></g>
+            <g class="feld" data-feld="12" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="126"><tspan x="300" dy="0">Frieden mit</tspan><tspan x="300" dy="1.25em">Deiner Geschichte</tspan></text></g>
+            <g class="feld" data-feld="13" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="208" y="316"><tspan x="208" dy="0">Du in unserer</tspan><tspan x="208" dy="1.25em">heutigen Welt</tspan></text></g>
+            <g class="feld" data-feld="23" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="392" y="316"><tspan x="392" dy="0">Deine</tspan><tspan x="392" dy="1.25em">Aufgabe hier</tspan></text></g>
             <g class="feld mitte" data-feld="123" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="255"><tspan x="300" dy="0">Sicherheit &amp;</tspan><tspan x="300" dy="1.25em">Selbstwert</tspan></text></g>
           </g>
         </svg>
+        </div>
 
         <div class="methode-text" id="methode-text" aria-live="polite">
           <p class="methode-leer">Wähle ein Feld im Modell.</p>
           <div class="feld-text" data-feld="1">
             <p class="feld-nr">1</p>
             <h4>Körper &amp; Nervensystem</h4>
-            <p>Das Fundament besteht darin, überhaupt erstmal wieder eine Verbindung zu Deinem Körper aufzubauen. Du lernst ihn wieder zu spüren und zuzuhören. Außerdem geht es darum, Dein Nervensystem zu verstehen. Du lernst zu erkennen, wo Du mit Deinem Nervensystem gerade stehst, und Dich darin zu navigieren. Dabei geht es nicht darum, immer ruhig zu sein. Regulation heißt, flexibel zu sein und Dir zu geben, was Du gerade wirklich brauchst. Dadurch brauchen wir es mit der Zeit immer weniger, zu ungesunden Mechanismen zu greifen. Wir lernen, unseren Körper anzunehmen, mit all seinen Wegen, uns zu schützen.</p>
+            <p>Das Fundament besteht darin, überhaupt erstmal <strong>wieder eine Verbindung zu Deinem Körper aufzubauen</strong>. Du lernst ihn wieder zu spüren und zuzuhören. Außerdem geht es darum, <strong>Dein Nervensystem zu verstehen</strong>. Du lernst zu erkennen, wo Du mit Deinem Nervensystem gerade stehst, und Dich darin zu navigieren. Dabei geht es nicht darum, immer ruhig zu sein. Regulation heißt, flexibel zu sein und Dir zu geben, was Du gerade wirklich brauchst. Dadurch brauchen wir es mit der Zeit immer weniger, zu ungesunden Mechanismen zu greifen. Wir lernen, unseren Körper anzunehmen, mit all seinen Wegen, uns zu schützen.</p>
           </div>
           <div class="feld-text" data-feld="12">
             <p class="feld-nr">1 + 2</p>
             <h4>Frieden mit Deiner Geschichte</h4>
-            <p>Ein tiefes Vertrauen, dass Du Dich halten und navigieren kannst. Nichts von dem, was Dir passiert ist, ist Deine Schuld. Und gleichzeitig übernimmst Du heute die Verantwortung dafür und lernst daraus. Du würdigst, was Du erlebt hast und welchen Schmerz es Dir bereitet hat, und lässt Dich nicht mehr davon definieren.</p>
+            <p>Ein tiefes Vertrauen, dass Du Dich halten und navigieren kannst. <strong>Nichts von dem, was Dir passiert ist, ist Deine Schuld.</strong> Und gleichzeitig übernimmst Du heute die Verantwortung dafür und lernst daraus. Du würdigst, was Du erlebt hast und welchen Schmerz es Dir bereitet hat, und lässt Dich nicht mehr davon definieren.</p>
           </div>
           <div class="feld-text" data-feld="2">
             <p class="feld-nr">2</p>
             <h4>Somatische Aufarbeitung</h4>
-            <p>Hier schauen wir uns Deine Geschichte und Themen an. Deine Verletzungen und Prägungen aus der Kindheit, Deine heutigen Trigger, Bindungsmuster &amp; Co. Wir lernen, alles zu spüren, zu halten und zu integrieren, sodass es seine unterbewusste Macht verliert. Besonders gern arbeite ich mit somatischer Anteilearbeit, Arbeit mit dem inneren Kind und Schattenarbeit, genauso wie mit dem verbundenen Atem. Dazu gehört die Arbeit mit unterdrückten Emotionen, Energien, Deiner Stimme, Chakren und vielem mehr. Immer entsprechend Deiner Wünsche und Bedürfnisse.</p>
+            <p>Hier schauen wir uns <strong>Deine Geschichte und Themen</strong> an. Deine Verletzungen und Prägungen aus der Kindheit, Deine heutigen Trigger, Bindungsmuster &amp; Co. Wir lernen, alles zu spüren, zu halten und zu integrieren, sodass es seine unterbewusste Macht verliert. Besonders gern arbeite ich mit somatischer Anteilearbeit, Arbeit mit dem inneren Kind und Schattenarbeit, genauso wie mit dem verbundenen Atem. Dazu gehört die Arbeit mit unterdrückten Emotionen, Energien, Deiner Stimme, Chakren und vielem mehr. Immer entsprechend Deiner Wünsche und Bedürfnisse.</p>
           </div>
           <div class="feld-text" data-feld="23">
             <p class="feld-nr">2 + 3</p>
             <h4>Deine Aufgabe hier</h4>
-            <p>In unseren Erfahrungen und Schmerzen liegen oft auch Leidenschaft und Potenzial. Wenn wir anschauen, was uns geprägt und was es uns geschenkt hat, können wir eine tiefe Verbindung dazu finden, wer wir wirklich sind und warum wir hier sind.</p>
+            <p>In unseren Erfahrungen und Schmerzen liegen oft auch <strong>Leidenschaft und Potenzial</strong>. Wenn wir anschauen, was uns geprägt und was es uns geschenkt hat, können wir eine tiefe Verbindung dazu finden, wer wir wirklich sind und warum wir hier sind.</p>
           </div>
           <div class="feld-text" data-feld="3">
             <p class="feld-nr">3</p>
             <h4>Systembewusstsein</h4>
-            <p>Wir sind eben nicht einfach nur wir, sondern Wesen, die ihr Leben lang in Systemen geprägt werden. Familiensysteme, Schulsysteme, Arbeitskontexte, gesellschaftliche Systeme wie Kapitalismus, Patriarchat, Neokolonialismus, Klassismus, soziale Normen, Medien, Politik und viele mehr. All diese wirken tagtäglich auf uns und werden das auch weiterhin tun. Nur wenn wir lernen, dies zu erkennen, sind wir dem nicht mehr machtlos ausgeliefert.</p>
+            <p>Wir sind eben nicht einfach nur wir, sondern Wesen, die ihr Leben lang in Systemen geprägt werden. Familiensysteme, Schulsysteme, Arbeitskontexte, gesellschaftliche Systeme wie Kapitalismus, Patriarchat, Neokolonialismus, Klassismus, soziale Normen, Medien, Politik und viele mehr. All diese wirken tagtäglich auf uns und werden das auch weiterhin tun. Nur wenn wir lernen, dies zu erkennen, sind wir dem <strong>nicht mehr machtlos ausgeliefert</strong>.</p>
           </div>
           <div class="feld-text" data-feld="13">
             <p class="feld-nr">1 + 3</p>
             <h4>Du in unserer heutigen Welt</h4>
-            <p>Anstatt im Funktionieren und im Überlebensmodus festzustecken, lernst Du, Dich in den Systemen, die Dich prägen, zu halten und zu navigieren. Wir leben nicht im luftleeren Raum, sondern dürfen lernen, mit der Welt um uns herum umzugehen.</p>
+            <p>Anstatt im Funktionieren und im Überlebensmodus festzustecken, lernst Du, <strong>Dich in den Systemen, die Dich prägen, zu halten und zu navigieren</strong>. Wir leben nicht im luftleeren Raum, sondern dürfen lernen, mit der Welt um uns herum umzugehen.</p>
           </div>
           <div class="feld-text" data-feld="123">
             <p class="feld-nr">1 + 2 + 3</p>
             <h4>Sicherheit &amp; Selbstwert</h4>
-            <p>Du in Deiner unantastbaren Verbindung zu Dir. Auch wenn nicht immer alles Friede, Freude, Eierkuchen sein wird: Du weißt, Du kannst Dich liebevoll halten und begleiten. Du liebst Dich, fühlst Dich sicher in Dir und baust Dir von hier aus Dein ganz eigenes Leben.</p>
+            <p>Du in Deiner <strong>unantastbaren Verbindung zu Dir</strong>. Auch wenn nicht immer alles Friede, Freude, Eierkuchen sein wird: Du weißt, Du kannst Dich liebevoll halten und begleiten. Du liebst Dich, fühlst Dich sicher in Dir und baust Dir von hier aus Dein ganz eigenes Leben.</p>
           </div>
         </div>
       </div>
@@ -461,7 +457,7 @@
 
     <div class="lese reveal">
       <p class="gross">Meine Mission ist es, vom Verstand in den Körper zu kommen, in die Verkörperung.</p>
-      <p>Oft wissen wir schon so viel. Doch Transformation geschieht, wenn wir lernen, es wirklich im Hier und Jetzt zu leben.<br>Unseren wundervollen Kopf nehmen wir natürlich trotzdem mit, genauso wie alles, was sich jenseits von Worten zeigt, wenn Du dafür offen bist.</p>
+      <p>Oft wissen wir schon so viel. Doch <strong>Transformation geschieht, wenn wir lernen, es wirklich im Hier und Jetzt zu leben.</strong><br>Unseren wundervollen Kopf nehmen wir natürlich trotzdem mit, genauso wie alles, was sich jenseits von Worten zeigt, wenn Du dafür offen bist.</p>
     </div>
 
     <!-- Lillys Text vom 19.11. Bleibt zugeklappt, wer mag, klickt drauf. -->
@@ -472,21 +468,21 @@
           <p class="einladung">Mehr als alles andere lade ich dazu ein, diese Arbeit einfach mal auszuprobieren, denn sie will <em>erfahren</em> werden, nicht verstanden. Aber für die, die mehr wissen wollen, hier die Essenz:</p>
 
           <h4>Somatische Arbeit</h4>
-          <p><b>Soma</b> kommt aus dem Griechischen und bedeutet Körper. Somatische Arbeit ist Arbeit mit und über den Körper.</p>
+          <p><b>Soma</b> kommt aus dem Griechischen und bedeutet Körper. Somatische Arbeit ist <strong>Arbeit mit und über den Körper</strong>.</p>
           <p>Dein Nervensystem prüft ständig, ob Du sicher bist. Man nennt das <b>Neurozeption</b>. Sie läuft schneller, als Du denken kannst, und ist geprägt von allem, was Du erlebt hast, und bewertet nicht objektiv.<br>Daraus entstehen Muster, die wie von einer unbewussten Festplatte abgespielt werden. Darum kannst Du etwas wissen und trotzdem anders handeln oder fühlen. Deine unbewusste Festplatte hat die Führung.</p>
-          <p class="betont">Das ist kein Fehler, sondern Körperintelligenz: Jedes Muster hatte einmal einen guten Grund, Dein Überleben.</p>
-          <p>Heute lernen Dein Körper und Dein Nervensystem nicht über mehr Argumente, sondern über neue Erfahrungen. Genau hier setzen wir an. Über Empfindungen, Fühlen, Bewegung, Atem und Stimme schaffen wir neue Erfahrungen von Sicherheit, die Dein System nach und nach abspeichert.</p>
+          <p class="betont">Das ist kein Fehler, sondern <strong>Körperintelligenz</strong>: Jedes Muster hatte einmal einen guten Grund, Dein Überleben.</p>
+          <p>Heute lernen Dein Körper und Dein Nervensystem nicht über mehr Argumente, sondern <strong>über neue Erfahrungen</strong>. Genau hier setzen wir an. Über Empfindungen, Fühlen, Bewegung, Atem und Stimme schaffen wir <strong>neue Erfahrungen von Sicherheit</strong>, die Dein System nach und nach abspeichert.</p>
           <p>Möglich macht das die <b>Neuroplastizität</b>, die Fähigkeit des Nervensystems, sich durch Erfahrung zu verändern. Du kannst es Dir vorstellen, als würden wir Deine Festplatte updaten. Durch Wiederholung, in Deinem Tempo, und mit Strategien für Deinen Alltag. Wir trainieren die Kapazität Deines Nervensystems wie einen Muskel, damit Du halten und integrieren kannst, was Du früher unterdrücken oder verdrängen musstest.</p>
 
           <h4>Conscious Connected Breathwork</h4>
-          <p>Hier atmest Du verbunden, ohne Pause zwischen Ein- und Ausatmen: durch die Nase ein, tief in den Bauch, hoch in die Brust und durch den Mund wieder aus.<br>Klingt simpel, ist es auch, zugleich aber äußerst kraftvoll.</p>
+          <p>Hier atmest Du verbunden, <strong>ohne Pause zwischen Ein- und Ausatmen</strong>: durch die Nase ein, tief in den Bauch, hoch in die Brust und durch den Mund wieder aus.<br>Klingt simpel, ist es auch, zugleich aber äußerst kraftvoll.</p>
           <p>Unsere Atemmuster spiegeln die Prägungen unseres Nervensystems. <b>Wir begrenzen uns, indem wir unseren Atem begrenzen.</b> Darf der Atem wieder frei fließen, kommt auch in Bewegung, was lange festgehalten wurde.</p>
           <p>In der Atemarbeit beschreibt man, dass sich dabei der Zustand verändert: vom alltäglichen Denken (Beta-Wellen) hin zu tieferen Zuständen (Alpha und Theta), in denen der Zugang zu Gefühlen, Bildern und Erinnerungen leichter wird.</p>
-          <p>Der Atem ist eine der wenigen Körperfunktionen, die von allein laufen und die wir gleichzeitig bewusst lenken können. Eine Brücke zwischen Bewusstem und Unbewusstem, zwischen Körper, Geist und Seele. In vielen Traditionen gilt er als der älteste Lehrer, den es gibt: <em>the Spirit of the Breath</em>.</p>
+          <p>Der Atem ist eine der wenigen Körperfunktionen, die von allein laufen und die wir gleichzeitig bewusst lenken können. <strong>Eine Brücke zwischen Bewusstem und Unbewusstem</strong>, zwischen Körper, Geist und Seele. In vielen Traditionen gilt er als der älteste Lehrer, den es gibt: <em>the Spirit of the Breath</em>.</p>
           <p class="hinweis">Diese Form der Atemarbeit passt nicht in jede Lebensphase, zum Beispiel nicht in der Schwangerschaft oder bei bestimmten Herz-Kreislauf-Themen. Das klären wir vorher gemeinsam ab.</p>
 
           <h4>Warum beides zusammen?</h4>
-          <p>Die somatische Arbeit baut das Fundament, die Sicherheit im Körper. Der Atem öffnet die Tür zu dem, was darunter liegt.</p>
+          <p><strong>Die somatische Arbeit baut das Fundament</strong>, die Sicherheit im Körper. <strong>Der Atem öffnet die Tür</strong> zu dem, was darunter liegt.</p>
           <p class="schluss">Die Intelligenz des Körpers und die Kraft des Atems: <b>Spirit of Body and Breath.</b></p>
         </div>
       </details>
@@ -523,14 +519,14 @@
       <details class="falte">
         <summary>Wenn Du ein Thema mit dem Essen hast</summary>
         <div class="inhalt essen-text">
-          <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das niemals Deine Schuld. Du bist nicht schwach. Und mit Dir ist nichts falsch!</p>
-          <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: Das Essen und Dein Körper sind nie das eigentliche Problem. Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
+          <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach. Und mit Dir ist nichts falsch!</p>
+          <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: <strong>Das Essen und Dein Körper sind nie das eigentliche Problem.</strong> Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
           <p>Und genau das machen wir auch in meiner 1:1-Begleitung, mit meiner Methode Spirit of Body and Breath.</p>
-          <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen ist nicht das Ziel meiner Arbeit.</p>
-          <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. Das ist Dein Nervensystem, das Dich schützt.</p>
-          <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren. Es darf dauern.</p>
+          <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen <strong>ist nicht das Ziel meiner Arbeit</strong>.</p>
+          <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
+          <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren. <strong>Es darf dauern.</strong></p>
           <p><b>Meine Devise: Annahme vor Abnahme.</b></p>
-          <p>Ziel meiner Arbeit ist es immer, einen liebevollen Umgang mit Dir selbst zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
+          <p>Ziel meiner Arbeit ist es immer, <strong>einen liebevollen Umgang mit Dir selbst</strong> zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
           <p class="klein">Wenn Du gerade mitten in einer akuten Essstörung steckst, ist ärztliche oder therapeutische Begleitung der erste wichtige Schritt. Meine Arbeit ersetzt keine Therapie und keinen Arztbesuch, kann aber gut zusätzlich oder im Anschluss funktionieren. Sprich mich im Check-in-Call gern darauf an, dann schauen wir gemeinsam darauf. Wenn es Dir gerade akut schlecht geht, findest Du <a href="#hilfe">hier Hilfe und Anlaufstellen</a>.</p>
           <p>Wenn dieser Ansatz für Dich stimmig klingt, schau Dir meine <a href="#einszueins">1:1-Begleitung</a> an und lass uns kennenlernen!</p>
         </div>
@@ -546,14 +542,14 @@
       <details class="falte">
         <summary>If you struggle with food</summary>
         <div class="inhalt essen-text">
-          <p>First things first: if you’re struggling with your body and your eating, it is never your fault. You are not weak. And there is nothing wrong with you!</p>
-          <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: food and your body are never the real problem. They are an expression of something underneath. And that’s exactly what we can look at and transform.</p>
+          <p>First things first: if you’re struggling with your body and your eating, it is <strong>never your fault</strong>. You are not weak. And there is nothing wrong with you!</p>
+          <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: <strong>food and your body are never the real problem.</strong> They are an expression of something underneath. And that’s exactly what we can look at and transform.</p>
           <p>That’s what we do in my 1:1 journey, with my method Spirit of Body and Breath.</p>
-          <p>At the same time, let me be really clear: getting rid of food or losing weight as fast as possible is not the goal of my work.</p>
-          <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. This is your nervous system protecting you.</p>
-          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first. It’s allowed to take time.</p>
+          <p>At the same time, let me be really clear: getting rid of food or losing weight as fast as possible <strong>is not the goal of my work</strong>.</p>
+          <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. <strong>This is your nervous system protecting you.</strong></p>
+          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first. <strong>It’s allowed to take time.</strong></p>
           <p><b>My motto: acceptance before weight loss.</b></p>
-          <p>The goal of my work is always to develop a loving relationship with yourself, and to learn to navigate towards your goals step by step, from a healthy intention.</p>
+          <p>The goal of my work is always to develop <strong>a loving relationship with yourself</strong>, and to learn to navigate towards your goals step by step, from a healthy intention.</p>
           <p class="klein">If you’re in the middle of an acute eating disorder right now, medical or therapeutic support is the first important step. My work doesn’t replace therapy or a doctor, but it can work well alongside or afterwards. Feel free to bring it up in our check-in call and we’ll look at it together. If you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.</p>
           <p>If this approach feels right to you, have a look at my <a href="#einszueins">1:1 journey</a> and let’s get to know each other!</p>
         </div>
@@ -571,25 +567,18 @@
     <div class="kapitel-kopf reveal">
       <p class="marke">03 — Online-Begleitungen</p>
       <!--nur-de-->
-      <p class="einleitung-klein">Meine Online-Begleitungen gehen über einen längeren Zeitraum und sind für Menschen, die wirklich etwas verändern wollen.</p>
+      <h2 class="lang">Meine Online-Begleitungen gehen über einen längeren Zeitraum und sind für Menschen, die <strong>wirklich etwas verändern</strong> wollen.</h2>
       <!--/nur-de-->
       <!--nur-en
-      <p class="einleitung-klein">My online journeys run over a longer period and are for people who truly want to change something.</p>
+      <h2 class="lang">My online journeys run over a longer period and are for people who <strong>truly want to change something</strong>.</h2>
       nur-en-->
     </div>
-    <div class="lese reveal">
-      <p>Es geht darum umzusetzen, auszuprobieren, zu fühlen, Dich selbst zu erfahren.<br>Meine Arbeit ist nicht für Dich, wenn Du Dich berieseln lassen möchtest, auf der Suche nach einem „Quick Fix“ bist oder gerettet werden möchtest.</p>
-    </div>
-
-    <figure class="pergament reveal">
-      <blockquote>„Ich will mich meinem Shit stellen. Und ich wünsche mir einen Raum, der mich dabei hält.“</blockquote>
-    </figure>
 
     <div class="paar gedreht" id="einszueins">
       <div class="reveal">
         <p class="marke">03a — 1:1-Prozessbegleitung</p>
         <!--nur-de-->
-        <p>In meiner 1:1-Begleitung bin ich am nächsten an Dir dran. Gemeinsam schauen wir intensiv auf Deine Themen und gehen Schritt für Schritt in Deine Transformation. Meine Methode Spirit of Body and Breath gibt den Rahmen, alles andere passt sich ganz individuell an Dich und Deine Bedürfnisse an.</p>
+        <p>In meiner 1:1-Begleitung bin ich <strong>am nächsten an Dir dran</strong>. Gemeinsam schauen wir intensiv auf Deine Themen und gehen Schritt für Schritt in Deine Transformation. Meine Methode Spirit of Body and Breath gibt den Rahmen, alles andere passt sich <strong>ganz individuell an Dich</strong> und Deine Bedürfnisse an.</p>
         <p class="liste-titel"><strong>Im Überblick</strong></p>
         <ul class="punkte">
           <li>3 oder 5 Monate</li>
@@ -601,7 +590,7 @@
         </ul>
         <!--/nur-de-->
         <!--nur-en
-        <p>In my 1:1 journey I’m closest to you. Together we take a deep look at your themes and move step by step into your transformation. My method Spirit of Body and Breath provides the frame, everything else is tailored to you and your needs.</p>
+        <p>In my 1:1 journey I’m <strong>closest to you</strong>. Together we take a deep look at your themes and move step by step into your transformation. My method Spirit of Body and Breath provides the frame, everything else is <strong>tailored to you</strong> and your needs.</p>
         <p class="liste-titel"><strong>At a glance</strong></p>
         <ul class="punkte">
           <li>3 or 5 months</li>
@@ -630,17 +619,17 @@
     <div class="einszueins-mehr lese reveal">
       <p class="liste-titel"><strong>Vielleicht erkennst Du Dich hier wieder:</strong></p>
       <ul class="punkte">
-        <li>Du hast eine sehr laute innere Kritikerin, die Dir sagt, dass Du nie genug bist und nie etwas richtig machst.</li>
-        <li>Du bist ständig gestresst und hast das Gefühl, nur zu funktionieren und zu überleben.</li>
-        <li>Du lehnst Deinen Körper ab und fühlst Dich unwohl mit Deinem Essverhalten.</li>
-        <li>Du machst es allen recht und bist Dir selbst am wenigsten wichtig.</li>
-        <li>Du bist schnell überfordert oder getriggert, oder Du hast das Gefühl, Dich gar nicht zu spüren.</li>
-        <li>Du bist müde und antriebslos und hast das Gefühl, Dein Leben gar nicht so richtig zu leben.</li>
-        <li>Du hast das Gefühl, gar nicht so richtig Du selbst zu sein.</li>
-        <li>Du hast schon einiges verstanden, aber die Umsetzung klappt nicht. Du weißt es, aber Du fühlst es nicht.</li>
-        <li>Du hast schon viel ausprobiert, Bücher, Podcasts, vielleicht Therapie. Und trotzdem sitzt da noch etwas.</li>
+        <li>Du hast eine <strong>sehr laute innere Kritikerin</strong>, die Dir sagt, dass Du nie genug bist und nie etwas richtig machst.</li>
+        <li>Du bist <strong>ständig gestresst</strong> und hast das Gefühl, nur zu funktionieren und zu überleben.</li>
+        <li><strong>Du lehnst Deinen Körper ab</strong> und fühlst Dich <strong>unwohl mit Deinem Essverhalten</strong>.</li>
+        <li><strong>Du machst es allen recht</strong> und bist Dir selbst am wenigsten wichtig.</li>
+        <li>Du bist <strong>schnell überfordert oder getriggert</strong>, oder Du hast das Gefühl, <strong>Dich gar nicht zu spüren</strong>.</li>
+        <li>Du bist <strong>müde und antriebslos</strong> und hast das Gefühl, Dein Leben gar nicht so richtig zu leben.</li>
+        <li>Du hast das Gefühl, <strong>gar nicht so richtig Du selbst</strong> zu sein.</li>
+        <li>Du hast <strong>schon einiges verstanden</strong>, aber <strong>die Umsetzung klappt nicht</strong>. Du weißt es, aber Du fühlst es nicht.</li>
+        <li>Du hast <strong>schon viel ausprobiert</strong>, Bücher, Podcasts, vielleicht Therapie. Und trotzdem sitzt da noch etwas.</li>
       </ul>
-      <p>Wenn Du Dich in einem, mehreren oder ganz anderen Punkten wiedererkennst und ehrlich hinschauen und wirklich etwas verändern willst, dann ist meine Begleitung für Dich.</p>
+      <p>Wenn Du Dich in einem, mehreren oder ganz anderen Punkten wiedererkennst und ehrlich hinschauen und wirklich etwas verändern willst, <strong>dann ist meine Begleitung für Dich</strong>.</p>
       <p>Ich arbeite mit Menschen, die endlich ehrlich zu sich sein wollen, die bereit sind zu spüren, auch wenn es unangenehm wird, und die das Ganze wirklich umsetzen und verkörpern wollen. (Natürlich immer im eigenen Tempo.)</p>
       <p class="liste-titel"><strong>Diese Begleitung ist nicht für Dich, wenn Du</strong></p>
       <ul class="punkte">
@@ -649,7 +638,7 @@
         <li>im Kopf bleiben willst, ohne umzusetzen</li>
         <li>gerettet werden willst</li>
       </ul>
-      <p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen Raum zu schaffen, in dem Du Dich wirklich gesehen fühlst und in dem ausnahmslos alles da sein darf. Genau hier beginnt oft schon ein großer Teil der Transformation.</p>
+      <p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen <strong>Raum zu schaffen, in dem Du Dich wirklich gesehen fühlst</strong> und in dem ausnahmslos alles da sein darf. Genau hier beginnt oft schon ein großer Teil der Transformation.</p>
       <p>Wenn sich das für Dich stimmig anfühlt, lass uns ganz entspannt und unverbindlich kennenlernen.</p>
     </div>
     <!--/nur-de-->
@@ -657,17 +646,17 @@
     <div class="einszueins-mehr lese reveal">
       <p class="liste-titel"><strong>Maybe you recognise yourself here:</strong></p>
       <ul class="punkte">
-        <li>You have a very loud inner critic telling you you’re never enough and never get anything right.</li>
-        <li>You’re constantly stressed and feel like you’re just functioning and surviving.</li>
-        <li>You reject your body and feel uncomfortable with your eating.</li>
-        <li>You please everyone and put yourself last.</li>
-        <li>You get overwhelmed or triggered quickly, or you feel like you can’t feel yourself at all.</li>
-        <li>You’re tired and unmotivated and feel like you’re not really living your life.</li>
-        <li>You feel like you’re not really yourself.</li>
-        <li>You’ve already understood a lot, but putting it into practice doesn’t work. You know it, but you don’t feel it.</li>
-        <li>You’ve already tried a lot: books, podcasts, maybe therapy. And still something is stuck.</li>
+        <li>You have a <strong>very loud inner critic</strong> telling you you’re never enough and never get anything right.</li>
+        <li>You’re <strong>constantly stressed</strong> and feel like you’re just functioning and surviving.</li>
+        <li><strong>You reject your body</strong> and feel <strong>uncomfortable with your eating</strong>.</li>
+        <li><strong>You please everyone</strong> and put yourself last.</li>
+        <li>You get <strong>overwhelmed or triggered quickly</strong>, or you feel like you <strong>can’t feel yourself at all</strong>.</li>
+        <li>You’re <strong>tired and unmotivated</strong> and feel like you’re not really living your life.</li>
+        <li>You feel like you’re <strong>not really yourself</strong>.</li>
+        <li>You’ve <strong>already understood a lot</strong>, but <strong>putting it into practice doesn’t work</strong>. You know it, but you don’t feel it.</li>
+        <li>You’ve <strong>already tried a lot</strong>: books, podcasts, maybe therapy. And still something is stuck.</li>
       </ul>
-      <p>If you recognise yourself in one, several or completely different points and want to look honestly and truly change something, this journey is for you.</p>
+      <p>If you recognise yourself in one, several or completely different points and want to look honestly and truly change something, <strong>this journey is for you</strong>.</p>
       <p>I work with people who finally want to be honest with themselves, who are ready to feel even when it gets uncomfortable, and who really want to put it into practice and embody it. (Always at your own pace, of course.)</p>
       <p class="liste-titel"><strong>This journey is not for you if you</strong></p>
       <ul class="punkte">
@@ -676,7 +665,7 @@
         <li>want to stay in your head without putting things into practice</li>
         <li>want to be rescued</li>
       </ul>
-      <p class="gross">What I ask of myself is to create a space with you where you feel truly seen and where absolutely everything is allowed to be there. This is often where a big part of the transformation begins.</p>
+      <p class="gross">What I ask of myself is to <strong>create a space with you where you feel truly seen</strong> and where absolutely everything is allowed to be there. This is often where a big part of the transformation begins.</p>
       <p>If this feels right to you, let’s get to know each other, relaxed and with no strings attached.</p>
     </div>
     nur-en-->
@@ -703,8 +692,8 @@
     <div class="gruppe-teaser reveal" id="gruppen">
       <p class="marke">03b — Gruppenmentoring</p>
       <h3>Gruppenmentoring „Verkörpert Unperfekt“ 2.0</h3>
-      <p>Eine tiefe Reise für Frauen, die endlich mehr sie selbst sein wollen. Nicht allein, sondern in Verbindung.</p>
-      <p>Von der Wurzel bis nach oben, hin zu innerer Sicherheit, Selbstwert und Verkörperung. Unperfekt, dafür echt. Mit somatischer Arbeit, Breathwork, Schwesternschaft und vielem mehr.</p>
+      <p><strong>Eine tiefe Reise für Frauen</strong>, die endlich mehr sie selbst sein wollen. Nicht allein, sondern in Verbindung.</p>
+      <p>Von der Wurzel bis nach oben, hin zu <strong>innerer Sicherheit, Selbstwert und Verkörperung</strong>. Unperfekt, dafür echt. Mit somatischer Arbeit, Breathwork, Schwesternschaft und vielem mehr.</p>
       <p class="liste-titel"><strong>Im Überblick</strong></p>
       <ul class="community-liste">
         <li>13 Wochen</li>
@@ -750,10 +739,10 @@
         <p class="plakette">Kostenlos und unverbindlich</p>
         <h2>Transformation geschieht nicht allein.</h2>
         <!-- 01.12. (Lilly): neuer Community-Text, gleicher Text oben auf community.html -->
-        <p>Früher hatte ich immer das Gefühl, nirgends dazuzugehören. Nirgends reinzupassen. Jahrelang war ich super einsam. Gleichzeitig habe ich mir eingeredet: So bin ich halt, alleine geht’s mir besser.</p>
-        <p>Online-Räume mit anderen Frauen, die auf einem ähnlichen Weg waren wie ich, haben mich da rausgeholt. Am Anfang hatte ich panische Angst. Doch Stück für Stück habe ich gelernt, mich einzulassen und zu öffnen.</p>
+        <p>Früher hatte ich immer das Gefühl, <strong>nirgends dazuzugehören</strong>. Nirgends reinzupassen. Jahrelang war ich <strong>super einsam</strong>. Gleichzeitig habe ich mir eingeredet: So bin ich halt, alleine geht’s mir besser.</p>
+        <p><strong>Online-Räume mit anderen Frauen</strong>, die auf einem ähnlichen Weg waren wie ich, haben mich da rausgeholt. Am Anfang hatte ich panische Angst. Doch Stück für Stück habe ich gelernt, mich einzulassen und zu öffnen.</p>
         <p><strong>Heute weiß ich: Gemeinschaft und Verbindung sind so kraftvoll und so wundervoll. Wir sind nicht hier, um es alleine zu machen.</strong></p>
-        <p>Deshalb lade ich Dich von Herzen ein, Teil unserer Online-Community unter Schwestern zu werden. Egal, wo Du gerade stehst, ob ganz am Anfang Deines Weges oder schon erfahren mit Somatics und Breathwork: Du bist willkommen, genau so, wie Du bist.</p>
+        <p>Deshalb lade ich Dich von Herzen ein, Teil unserer Online-Community unter Schwestern zu werden. Egal, wo Du gerade stehst, ob ganz am Anfang Deines Weges oder schon erfahren mit Somatics und Breathwork: <strong>Du bist willkommen, genau so, wie Du bist.</strong></p>
         <p>Aus der Gemütlichkeit und Sicherheit unseres Zuhauses begegnen wir uns und gehen gemeinsam in die Arbeit mit Körper und Atem. (Und wer weiß, was daraus offline entsteht. 😉)</p>
       </div>
 
@@ -871,9 +860,9 @@
       <p class="marke">04b — 1:1-Sessions</p>
       <div class="lese">
         <p>Als Einzelsession, im Paket mit mehreren Sessions oder als Teil einer längeren Online-Begleitung.</p>
-        <p>Mit meiner Methode Spirit of Body and Breath als Rahmen halte ich Dir in Präsenz einen kraftvollen, sicheren Raum. Hier kannst Du Dir, Deinem Körper und Deinen Themen tief begegnen.</p>
-        <p>Vor Ort kann ich Dich auch über Berührung und körperliche Unterstützung in Deinem Prozess begleiten, natürlich immer nur mit Deinem Einverständnis. Sowohl mit der somatischen als auch mit der Atemarbeit können wir offline richtig viel bewegen.</p>
-        <p>Dabei bleibst Du immer in Kontrolle und entscheidest über Grenzen und Tempo.</p>
+        <p>Mit meiner Methode Spirit of Body and Breath als Rahmen halte ich Dir in Präsenz einen <strong>kraftvollen, sicheren Raum</strong>. Hier kannst Du Dir, Deinem Körper und Deinen Themen tief begegnen.</p>
+        <p>Vor Ort kann ich Dich auch über <strong>Berührung und körperliche Unterstützung</strong> in Deinem Prozess begleiten, natürlich immer nur mit Deinem Einverständnis. Sowohl mit der somatischen als auch mit der Atemarbeit können wir offline richtig viel bewegen.</p>
+        <p>Dabei bleibst Du <strong>immer in Kontrolle</strong> und entscheidest über Grenzen und Tempo.</p>
         <p>Wenn Du Interesse hast, schick mir einfach eine Anfrage. Dann schauen wir gemeinsam, wann, wie und wo wir das möglich machen.</p>
         <p><a class="knopf" href="#kontakt" data-thema="1:1-Session">Anfrage
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -885,7 +874,7 @@
       <p class="marke">04c — Retreat</p>
       <div class="lese">
         <p class="plakette">In Planung</p>
-        <p>Yeiiii, ich plane mein erstes Retreat! Das wird magisch. Eine Reise zurück zu Dir. Ein Raum für tiefe Selbsterfahrung, echte Verbindung und Schwesternschaft.</p>
+        <p>Yeiiii, <strong>ich plane mein erstes Retreat!</strong> Das wird magisch. Eine Reise zurück zu Dir. Ein Raum für <strong>tiefe Selbsterfahrung, echte Verbindung und Schwesternschaft</strong>.</p>
         <p>Ort und Zeitraum stehen noch nicht fest. Trag Dich auf die Warteliste ein, dann erfährst Du es als Erste. Und wenn Du magst, gestaltest Du mit.</p>
         <p>Ich freu mich riesig auf Dich!</p>
         <p><a class="knopf" href="warteliste-retreat.html">Warteliste
@@ -933,10 +922,10 @@
           <li><details class="format"><summary><span class="format-name">Somatic Yin Yoga</span><span class="format-dauer">~1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">The perfect counterpart to the more activating somatic and breath sessions. Yin Yoga is a practice of surrender, letting go and stillness: seated and lying asanas are held for several minutes, and every bit of tension is allowed to go. Sounds relaxing, but sometimes it’s not that easy at all.</p><p class="format-text">I combine it with body awareness exercises and, depending on the theme, a guided meditation to dive even deeper into the body.</p></details></li>
           <li><details class="format"><summary><span class="format-name">Women’s circles</span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Spaces just for women* can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure magic.</p><p class="format-text">I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no competition.</p></details></li>
         </ul>
-        <p>All my sessions and workshops have a ceremonial character, can be tailored to you and are held in German or English.</p>
+        <p>All my sessions and workshops have a ceremonial character, can be <strong>tailored to you</strong> and are held in German or English.</p>
         <details class="format ethik"><summary><span class="format-name">My ethics</span><span class="format-pfeil" aria-hidden="true"></span></summary>
           <ul class="ethik-liste">
-            <li>All my sessions are held in a trauma-informed way.</li>
+            <li>All my sessions are held in a <strong>trauma-informed</strong> way.</li>
             <li>We always begin by arriving together and connecting with our resources.</li>
             <li>You can step out at any time and listen to your body.</li>
             <li>Before breath journeys and intense somatic sessions, I check for possible contraindications.</li>
@@ -958,9 +947,9 @@
       <p class="marke">04b — 1:1 sessions</p>
       <div class="lese">
         <p>As a single session, a package of several sessions, or as part of a longer online journey.</p>
-        <p>With my method Spirit of Body and Breath as the frame, I hold a powerful, safe space for you in person, where you can meet yourself, your body and your themes deeply.</p>
-        <p>In person I can also support your process through touch and physical guidance, of course only ever with your consent. With both somatic work and breathwork, we can move so much in person.</p>
-        <p>You always stay in control and decide on boundaries and pace.</p>
+        <p>With my method Spirit of Body and Breath as the frame, I hold a <strong>powerful, safe space</strong> for you in person, where you can meet yourself, your body and your themes deeply.</p>
+        <p>In person I can also support your process through <strong>touch and physical guidance</strong>, of course only ever with your consent. With both somatic work and breathwork, we can move so much in person.</p>
+        <p>You <strong>always stay in control</strong> and decide on boundaries and pace.</p>
         <p>If you’re interested, just send me a request and we’ll figure out together when, how and where we can make it happen.</p>
         <p><a class="knopf" href="#kontakt" data-thema="1:1 session">Request
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -985,39 +974,15 @@
 </section>
 
 
-<!-- ══════════ HILFE ══════════
-     Ruhig und eigenstaendig, aber sichtbar — nicht im Kleingedruckten. -->
-<section class="hilfe-kapitel" id="hilfe">
-  <div class="buehne">
-    <div class="hilfe reveal">
-      <h3>Wenn es gerade akut ist</h3>
-      <p>Meine Arbeit ersetzt keine Psychotherapie und keine ärztliche Behandlung. Wenn es Dir gerade sehr schlecht geht, wende Dich bitte an Menschen, die rund um die Uhr für Dich da sind:</p>
-      <ul>
-        <li><b>Telefonseelsorge</b> — <a href="tel:08001110111">0800 111 0 111</a> und <a href="tel:08001110222">0800 111 0 222</a>, kostenlos, Tag und Nacht</li>
-        <li><b>Bundesweites Info-Telefon Depression</b> — <a href="tel:08003344533">0800 33 44 533</a></li>
-        <li><b>Essstörungen</b> — Beratung der BZgA: <a href="tel:022189920411">0221 89 20 411</a></li>
-        <!--nur-de-->
-        <li>Im Notfall: <b>112</b> oder die nächste psychiatrische Klinik</li>
-        <li>Du bist nicht in Deutschland? Auf <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> findest Du kostenlose, vertrauliche Hilfsangebote in Deinem Land.</li>
-        <!--/nur-de-->
-        <!--nur-en
-        <li>Outside Germany: On <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> you’ll find free, confidential helplines in your country, also for eating and body image.</li>
-        <li>In an emergency: call your local emergency number (for example 112 in the EU and India, 911 in the US) or go to the nearest hospital.</li>
-        nur-en-->
-      </ul>
-    </div>
-  </div>
-</section>
 
 
 <!-- ══════════ KONTAKT ══════════ -->
 <section id="kontakt" class="boden-zart">
   <div class="buehne">
     <div class="kapitel-kopf reveal">
-      <p class="marke">Kontakt &amp; Kennenlerncall</p>
-      <h2>Lern mich unverbindlich kennen.</h2>
+      <p class="marke">05 — Kontakt &amp; Kennenlerncall</p>
     </div>
-    <p class="lese reveal" style="text-align:center">Für Anfragen zu Offline-Sessions, Kooperationen und alle anderen Fragen kannst Du mir hier direkt eine Nachricht schicken.</p>
+    <p class="lese reveal kontakt-einleitung">Für Anfragen zu <strong>Offline-Sessions</strong>, <strong>Kooperationen</strong> und alle anderen <strong>Fragen</strong> kannst Du mir hier direkt eine Nachricht schicken.</p>
 
     <form id="form" class="reveal" novalidate>
       <div class="feld">
@@ -1061,6 +1026,35 @@
       </ol>
       <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
       <!--/baustein:kennenlernen-->
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ HILFE ══════════
+     Ruhig und eigenstaendig, aber sichtbar — nicht im Kleingedruckten. -->
+<section class="hilfe-kapitel" id="hilfe">
+  <div class="buehne">
+    <div class="hilfe reveal">
+      <!--nur-de-->
+      <h3>Wenn es gerade akut ist</h3>
+      <p>Meine Arbeit ersetzt keine Psychotherapie und keine ärztliche Behandlung. Wenn es Dir gerade sehr schlecht geht, wende Dich bitte an Menschen, die rund um die Uhr für Dich da sind:</p>
+      <ul>
+        <li><b>Telefonseelsorge</b> — <a href="tel:08001110111">0800 111 0 111</a> und <a href="tel:08001110222">0800 111 0 222</a>, kostenlos, Tag und Nacht</li>
+        <li><b>Bundesweites Info-Telefon Depression</b> — <a href="tel:08003344533">0800 33 44 533</a></li>
+        <li><b>Essstörungen</b> — Beratung der BZgA: <a href="tel:022189920411">0221 89 20 411</a></li>
+        <li>Im Notfall: <b>112</b> oder die nächste psychiatrische Klinik</li>
+        <li>Du bist nicht in Deutschland? Auf <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> findest Du kostenlose, vertrauliche Hilfsangebote in Deinem Land.</li>
+      </ul>
+      <!--/nur-de-->
+      <!--nur-en
+      <h3>If you need immediate help</h3>
+      <p>My work replaces neither psychotherapy nor medical treatment. If you’re in a really bad place right now, please turn to people who are there for you around the clock:</p>
+      <ul>
+        <li>For contacts in Germany: <a href="index.html#hilfe">click here</a></li>
+        <li>Outside Germany: On <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> you’ll find free, confidential helplines in your country, also for eating and body image.</li>
+        <li>In an emergency: call your local emergency number (for example 112 in the EU and India, 911 in the US) or go to the nearest hospital.</li>
+      </ul>
+      nur-en-->
     </div>
   </div>
 </section>
@@ -1111,6 +1105,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-12-02i" defer></script>
+<script src="assets/site.js?v=2026-12-02k" defer></script>
 </body>
 </html>

@@ -409,3 +409,44 @@
   window.addEventListener('hashchange', function(){ aufklappen(location.hash); });
   aufklappen(location.hash);
 })();
+
+/* ── 02.12. (Lilly): Klick-Hinweis am Modell, schwebender Knopf ────────── */
+(function(){
+  /* Hand-Symbol wackelt, bis zum ersten Mal ein Feld angetippt wurde */
+  var methode = document.querySelector('.methode');
+  var venn = document.querySelector('.venn');
+  if (methode && venn){
+    venn.addEventListener('click', function(){ methode.classList.add('angetippt'); });
+    venn.addEventListener('keydown', function(){ methode.classList.add('angetippt'); });
+  }
+
+  /* Am Handy: Knopf wird hell auf rotem Hintergrund und heißt im
+     Community-Abschnitt „Hier beitreten" */
+  var knopf = document.querySelector('.kopf .kennenlernen');
+  if (!knopf) return;
+  var en = (document.documentElement.lang || '').slice(0, 2) === 'en';
+  var original = { text: knopf.textContent, href: knopf.getAttribute('href'), target: knopf.getAttribute('target') };
+  var community = { text: en ? 'Put me on the list' : 'Hier beitreten', href: en ? 'english-offers.html?auswahl=i-community' : 'community.html' };
+  var schmal = window.matchMedia('(max-width:1023.98px)');
+  var rot = Array.prototype.slice.call(document.querySelectorAll('.boden-glut'));
+  var comm = document.getElementById('community');
+  var zustand = '';
+  function pruefen(){
+    var y = window.innerHeight - 40;               /* Höhe des Knopfs */
+    var drin = function(el){ var r = el.getBoundingClientRect(); return r.top < y && r.bottom > y; };
+    var hell = schmal.matches && rot.some(drin);
+    document.body.classList.toggle('cta-hell', hell);
+    var neu = (schmal.matches && comm && drin(comm)) ? 'community' : 'normal';
+    if (neu === zustand) return;
+    zustand = neu;
+    if (neu === 'community'){
+      knopf.textContent = community.text; knopf.setAttribute('href', community.href); knopf.removeAttribute('target');
+    } else {
+      knopf.textContent = original.text; knopf.setAttribute('href', original.href);
+      if (original.target) knopf.setAttribute('target', original.target);
+    }
+  }
+  window.addEventListener('scroll', pruefen, {passive:true});
+  window.addEventListener('resize', pruefen);
+  pruefen();
+})();

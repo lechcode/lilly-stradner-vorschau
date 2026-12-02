@@ -170,7 +170,7 @@ def seite(datei, titel, beschreibung, h1, gruss, haupt, einwilligung, zusatz_tei
     <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
       <h1 id="danke-titel">Juhuuu, ich freu mich! {HERZ}</h1>
       <p class="danke-gross">Voll cool, dass Du dabei bist. Ich melde mich bei Dir, sobald es so weit ist.</p>
-      <p>Bis dahin schau Dir doch super gerne meine Online-Community an:</p>
+      <p>Bis dahin schau Dir doch, falls Du noch nicht dabei bist, super gerne mal meine Online-Community an:</p>
       <!-- 02.12. (Lilly): kein Text hier, sondern ein Link zum normalen Abschnitt auf der Startseite -->
       <p><a class="knopf" href="index.html#community">Zur Online-Community
         {PFEIL}
@@ -191,7 +191,7 @@ seite(
     titel="Warteliste Gruppenmentoring",
     beschreibung="Warteliste für „Verkörpert Unperfekt“, das Gruppenmentoring von Lilly Stradner: 13 Wochen somatische Arbeit und Breathwork in einer kleinen Gruppe.",
     h1="Warteliste Gruppenmentoring",
-    gruss="<strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an meinem Gruppenmentoring <strong>„Verkörpert Unperfekt“</strong> hast. Wann die nächste Runde startet, steht noch nicht fest. Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir, und Du kannst mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden. Die Warteliste ist natürlich ganz unverbindlich.",
+    gruss="<strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an meinem Gruppenmentoring <strong>„Verkörpert Unperfekt“</strong> hast. Wann die nächste Runde startet, steht noch nicht fest. Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir, und Du kannst, wenn Du möchtest, mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden. Die Warteliste ist natürlich ganz unverbindlich.",
     haupt="warteliste_gruppe",
     einwilligung="Ich bin einverstanden, per E-Mail oder WhatsApp über Neuigkeiten zum Gruppenmentoring „Verkörpert Unperfekt“ informiert zu werden. Wenn ich unten auch Angaben zum Retreat mache, gilt das auch fürs Retreat. (Jederzeit widerrufbar.)",
     haupt_aufklapp="Gib mir gerne ein paar weitere Infos. Dann kann ich die nächste Runde besser für Dich planen.",
@@ -208,7 +208,7 @@ seite(
     titel="Warteliste Retreat",
     beschreibung="Warteliste für das erste deutschsprachige Retreat von Lilly Stradner: somatische Arbeit und Breathwork, gemeinsam vor Ort.",
     h1="Warteliste Retreat",
-    gruss="<strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an einem Retreat hast. Ich plane gerade mein erstes deutschsprachiges Retreat in Deutschland. Wann, wo und wie genau, steht noch nicht fest. Sobald es konkreter wird, melde ich mich zuerst bei Dir, und Du kannst bei Zeit, Ort und Rahmen mitentscheiden. Die Warteliste ist natürlich ganz unverbindlich.",
+    gruss="<strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an einem Retreat hast. Ich plane gerade mein erstes deutschsprachiges Retreat in Deutschland. Wann, wo und wie genau, steht noch nicht fest. Sobald es konkreter wird, melde ich mich zuerst bei Dir, und Du kannst, wenn Du möchtest, bei Zeit, Ort und Rahmen mitentscheiden. Die Warteliste ist natürlich ganz unverbindlich.",
     haupt="warteliste_retreat",
     einwilligung="Ich bin einverstanden, per E-Mail oder WhatsApp über Neuigkeiten zum Retreat informiert zu werden. Wenn ich unten auch Angaben zum Gruppenmentoring mache, gilt das auch fürs Gruppenmentoring „Verkörpert Unperfekt“. (Jederzeit widerrufbar.)",
     haupt_aufklapp="Gib mir gerne ein paar weitere Infos. Dann kann ich das Retreat besser für Dich planen.",
@@ -327,7 +327,7 @@ def seite_en():
 
     <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
       <h1 id="danke-titel">Yaaay, thank you! {HERZ}</h1>
-      <p class="danke-gross">I’m so happy you’re here. As soon as I open up English offers, I’ll get back to you.</p>
+      <p class="danke-gross">I’m so happy you’re here. As soon as I open up more English offers, I’ll get back to you.</p>
       <p>Until then, feel free to check out my online 1:1 journey:</p>
       <p><a class="knopf" href="en.html#begleitung">My 1:1 journey
         {PFEIL}
