@@ -31,6 +31,23 @@
     nochNicht: 'Vorschau: Das Formular ist noch nicht mit Google verbunden. In der fertigen Fassung kommt jetzt die Danke-Ansicht.'
   };
 
+  /* 02.12.: englische Seiten (<html lang="en">) bekommen englische Meldungen */
+  if ((document.documentElement.lang || '').slice(0, 2) === 'en'){
+    TEXT = {
+      pflicht:   'Please fill in this field.',
+      haken:     'Please confirm this point.',
+      telefon:   'Please enter your number with country code, for example +44 7700 900123.',
+      email:     'This email address doesn’t look quite right yet.',
+      braucht:   'So I can write to you, please add your email address.',
+      sonst:     'Could you briefly say what you mean by “other”?',
+      zusammen:  'Almost there: please have another look at the marked fields.',
+      senden:    'Sending …',
+      fehler:    'Sorry, that didn’t work just now. Your answers are still here, please try again in a moment. If it keeps failing, send me a message on Instagram.',
+      offline:   'There seems to be no internet connection right now. Your answers are still here, please try again in a moment.',
+      nochNicht: 'Preview: this form is not connected to Google yet.'
+    };
+  }
+
   function text(el){ return (el.textContent || '').replace(/\s+/g, ' ').trim(); }
 
   /* Fehlermeldung direkt am Feld (bzw. am Häkchen) anzeigen */
@@ -147,7 +164,14 @@
     danke.scrollIntoView({ block: 'start' });
   }
 
+  /* 02.12.: Vorauswahl über die Adresse, z. B. english-offers.html?auswahl=retreat */
+  var vorauswahl = new URLSearchParams(location.search).getAll('auswahl');
+
   document.querySelectorAll('form[data-formular]').forEach(function(form){
+    vorauswahl.forEach(function(n){
+      var feld = form.querySelector('input[type=checkbox][name="' + n.replace(/[^\w-]/g, '') + '"]');
+      if (feld) feld.checked = true;
+    });
     var knopf = form.querySelector('[type=submit]');
     var meldung = form.querySelector('.formular-meldung');
     var knopfInhalt = knopf ? knopf.innerHTML : '';

@@ -226,3 +226,126 @@ seite(
     zusatz_fragen=GRUPPE_FRAGEN,
     zurueck="retreat",
 )
+
+
+# ── Englisch: Future English Offers (02.12.) ─────────────────────────────
+# Eine Seite für alle englischen Interessentinnen. Alles landet im Reiter
+# „English Leads". Jedes Interesse ist eine eigene Spalte (filterbar).
+# Vorauswahl über die Adresse: english-offers.html?auswahl=i-retreat
+def seite_en():
+    datei = "english-offers.html"
+    en = (W / "en.html").read_text(encoding="utf-8")
+    fuss = en[en.index("<footer>"):en.index("</footer>") + len("</footer>")]
+    fuss += f'\n\n<script src="assets/formular.js?v={VERSION}" defer></script>\n</body>\n</html>\n'
+    kopf = vorlage[:KOPF_ENDE]
+    kopf = kopf.replace('<html lang="de">', '<html lang="en">')
+    kopf = re.sub(r"<title>.*?</title>", "<title>Future English Offers | Lilly Stradner</title>", kopf)
+    beschr = "Interested in working with Lilly Stradner in English? Online community, group mentoring and retreats: let me know what speaks to you."
+    kopf = re.sub(r'(<meta name="description" content=")[^"]*', r"\g<1>" + beschr, kopf)
+    kopf = re.sub(r'(<meta property="og:description" content=")[^"]*', r"\g<1>" + beschr, kopf)
+    kopf = re.sub(r'(<meta property="og:title" content=")[^"]*', r"\g<1>Future English Offers · Lilly Stradner", kopf)
+    kopf = kopf.replace('content="de_DE"', 'content="en_GB"')
+    kopf = kopf.replace("https://lillystradner.de/community.html", f"https://lillystradner.de/{datei}")
+    kopf = re.sub(r"<!-- Community-Anmeldung \(01\.12\.\).*?-->",
+                  "<!-- English leads (02.12.). Diese Seite wird von gen-wartelisten.py erzeugt.\n"
+                  "     Nicht von Hand bearbeiten. -->", kopf, flags=re.S)
+    kopf = kopf.replace("Zum Inhalt springen", "Skip to content")
+    kopf = kopf.replace('href="index.html">', 'href="en.html">', 1)
+    kopf = kopf.replace('href="index.html#community">Startseite', 'href="en.html">Home')
+    assert "Future English Offers |" in kopf and 'lang="en"' in kopf and ">Home<" in kopf
+
+    def hk(name, frage, text, extra=""):
+        return (f'          <label class="haken"><input type="checkbox" name="{name}" value="Yes" '
+                f'data-frage="{frage}"><span>{text}</span></label>{extra}\n')
+
+    interessen = (hk("i-community", "Online community & sessions", 'Online community with regular online sessions <span class="anzahl">(somatics, breathwork and more)</span>')
+                  + hk("i-gruppe", "Group mentoring", 'Online group mentoring <span class="anzahl">(13 weeks)</span>')
+                  + hk("i-retreat", "Retreat in English", "Offline retreat hosted in English"))
+    html = kopf + f'''<main id="inhalt" class="formular-seite">
+  <div class="formular-buehne">
+
+    <form class="anmeldung" id="anmeldung" data-formular="english_leads" data-ziel="{ZIEL}" novalidate>
+      <h1>Future English Offers {HERZ}</h1>
+      <p class="anmeldung-gruss"><strong>Yaaay!</strong> I’m so happy you’re interested in my work. Let me know what speaks to you, and as soon as I open up English offers, I’ll get back to you first. No strings attached.</p>
+      <p class="pflicht-hinweis">Fields marked with <span aria-hidden="true">*</span><span class="sr">a star</span> are required.</p>
+
+      <fieldset class="block">
+        <legend>About you</legend>
+        <div class="feld">
+          <label for="name">Name <span class="stern" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required data-frage="Name">
+        </div>
+        <div class="feld">
+          <label for="whatsapp">WhatsApp number with country code (e.g. +44) <span class="stern" aria-hidden="true">*</span></label>
+          <p class="feld-hinweis" id="whatsapp-hinweis">Please don’t forget the country code, otherwise I can’t reach you.</p>
+          <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+44 …" aria-describedby="whatsapp-hinweis" data-frage="WhatsApp number" data-pruefung="telefon">
+        </div>
+        <div class="feld">
+          <label for="email">Email address <span class="stern" aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required data-frage="Email" data-pruefung="email">
+        </div>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>What are you interested in?</legend>
+        <p class="feld-hinweis">Tick as many as you like.</p>
+        <div class="haken-liste">
+{interessen}        </div>
+        <div class="frage unter-frage" role="group" aria-labelledby="f-region" data-frage="Retreat region">
+          <p class="gruppen-titel" id="f-region">If you’re interested in a retreat: where would you love it to be? <span class="anzahl">optional, both possible</span></p>
+          <label class="haken"><input type="checkbox" name="region" value="Europe"><span>Europe</span></label>
+          <label class="haken"><input type="checkbox" name="region" value="India"><span>India</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>A little more about you <span class="freiwillig">optional</span></legend>
+        <div class="frage" role="radiogroup" aria-labelledby="f-gender" data-frage="Gender">
+          <p class="gruppen-titel" id="f-gender">How do you identify? <span class="anzahl">one answer</span></p>
+          <label class="haken"><input type="radio" name="gender" value="Woman"><span>Woman</span></label>
+          <label class="haken"><input type="radio" name="gender" value="Man"><span>Man</span></label>
+          <label class="haken"><input type="radio" name="gender" value="Non-binary / beyond gender roles"><span>Non-binary / beyond gender roles</span></label>
+          <label class="haken"><input type="radio" name="gender" value="Prefer not to say"><span>Prefer not to say</span></label>
+        </div>
+        <div class="feld">
+          <label for="stand">Feel free to tell me roughly where you’re at</label>
+          <p class="feld-hinweis" id="stand-hinweis">Have you worked with me before, or do you have experience with somatic work and breathwork? A few sentences are plenty, but no pressure.</p>
+          <textarea id="stand" name="stand" aria-describedby="stand-hinweis" data-frage="Where are you at"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="block">
+        <legend>Your consent</legend>
+        <div class="haken-liste" data-bestaetigungen>
+          <label class="haken"><input type="checkbox" name="einwilligung" value="Yes" required data-kurz="Agreed to hear about English offers"><span>I agree to hear from you by email or WhatsApp about the English offers I’m interested in. (You can withdraw this at any time.) <span class="stern" aria-hidden="true">*</span></span></label>
+        </div>
+        <p class="feld-hinweis">You can read more about what happens with your details in the <a href="datenschutz-en.html" target="_blank" rel="noopener">privacy policy</a>.</p>
+      </fieldset>
+
+      <label class="honig" aria-hidden="true">
+        Please leave empty <input type="text" name="botcheck" tabindex="-1" autocomplete="off">
+      </label>
+
+      <p class="meldung formular-meldung" role="alert" aria-live="assertive"></p>
+      <button class="knopf" type="submit">
+        Keep me posted
+        {HERZ}
+      </button>
+    </form>
+
+    <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
+      <h1 id="danke-titel">Yaaay, thank you! {HERZ}</h1>
+      <p class="danke-gross">I’m so happy you’re here. As soon as I open up English offers, I’ll get back to you.</p>
+      <p>Until then, come and say hi on Instagram: <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a></p>
+      <p class="danke-gruss">xx love, Lilly</p>
+    </section>
+
+  </div>
+</main>
+
+''' + fuss
+    (W / datei).write_text(html, encoding="utf-8")
+    print("geschrieben:", datei)
+
+
+seite_en()

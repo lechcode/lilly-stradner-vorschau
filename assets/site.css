@@ -1045,3 +1045,5 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .knopf .herz-zeichen{width:1em; height:1em; vertical-align:-.12em; color:currentColor}
 .danke-community{margin-top:1.8rem; padding-top:1.8rem; border-top:1px solid #E0D0BC}
 .danke-community h2{font-size:var(--h3); margin:0 0 1rem}
+.unter-frage{margin:.9rem 0 0 1.6rem}
+.danke a:not(.knopf){color:var(--bordeaux)}

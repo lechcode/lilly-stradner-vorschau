@@ -247,12 +247,13 @@ SEITEN.append(dict(
         darum bittest, lösche ich sie, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Eine
         Nachricht an <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> genügt.</p>
 
-      <h2>Wartelisten (Gruppenmentoring und Retreat)</h2>
-      <p>Wenn Du Dich über <a href="warteliste-gruppenmentoring.html">lillystradner.de/warteliste-gruppenmentoring.html</a>
-        oder <a href="warteliste-retreat.html">lillystradner.de/warteliste-retreat.html</a> auf eine Warteliste
-        setzt, verarbeite ich Deinen Namen, Deine WhatsApp-Nummer, Deine E-Mail-Adresse, Deine Einwilligungen
-        und Deine freiwilligen Angaben (zum Beispiel Wunschzeiten, Zimmer, Region, Budget und was Du mir über
-        Dich erzählst).</p>
+      <h2>Wartelisten (Gruppenmentoring, Retreat und englische Angebote)</h2>
+      <p>Wenn Du Dich über <a href="warteliste-gruppenmentoring.html">lillystradner.de/warteliste-gruppenmentoring.html</a>,
+        <a href="warteliste-retreat.html">lillystradner.de/warteliste-retreat.html</a> oder
+        <a href="english-offers.html">lillystradner.de/english-offers.html</a> auf eine Warteliste
+        setzt, verarbeite ich Deinen Namen, Deine WhatsApp-Nummer, Deine E-Mail-Adresse, Deine Einwilligungen,
+        Deine Interessen und Deine freiwilligen Angaben (zum Beispiel Wunschzeiten, Zimmer, Region, Budget,
+        auf der englischen Seite freiwillig Dein Geschlecht, und was Du mir über Dich erzählst).</p>
       <p>Ich nutze diese Angaben, um Dich per E-Mail oder WhatsApp über Neuigkeiten zum jeweiligen Angebot zu
         informieren und es nach Euren Wünschen zu planen. Über meine anderen Angebote informiere ich Dich nur,
         wenn Du dem extra zugestimmt hast. Rechtsgrundlage ist Deine Einwilligung nach Art. 6 Abs. 1 lit. a
@@ -343,12 +344,14 @@ SEITEN.append(dict(
         to, I delete it unless legal retention obligations require otherwise. An email to
         <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> is enough.</p>
 
-      <h2>Waiting lists (group journey and retreat)</h2>
+      <h2>Waiting lists (group journey, retreat and English offers)</h2>
       <p>If you put yourself on a waiting list at
-        <a href="warteliste-gruppenmentoring.html">lillystradner.de/warteliste-gruppenmentoring.html</a> or
-        <a href="warteliste-retreat.html">lillystradner.de/warteliste-retreat.html</a>, I process your name,
-        your WhatsApp number, your email address, your consents and the optional information you give (for
-        example preferred times, room, region, budget and what you tell me about yourself).</p>
+        <a href="warteliste-gruppenmentoring.html">lillystradner.de/warteliste-gruppenmentoring.html</a>,
+        <a href="warteliste-retreat.html">lillystradner.de/warteliste-retreat.html</a> or
+        <a href="english-offers.html">lillystradner.de/english-offers.html</a>, I process your name,
+        your WhatsApp number, your email address, your consents, your interests and the optional information
+        you give (for example preferred times, room, region, budget, on the English page optionally your
+        gender, and what you tell me about yourself).</p>
       <p>I use this information to let you know about news on the respective offer by email or WhatsApp and to
         plan it around your wishes. I only tell you about my other offers if you have separately agreed to
         this. The legal basis is your consent under Art. 6(1)(a) GDPR, which you can withdraw at any time
