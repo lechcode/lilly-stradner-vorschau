@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02b">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02b">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02b">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02c">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02c">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02c">
 </head>
 <body>
 
@@ -498,17 +498,20 @@
       </div>
     </div>
 
-    <div class="kennenlernen-block reveal" id="kennenlernen-schritte">
+    <!-- 02.12. (Lilly): Kennenlern-Ablauf als Baustein, überall gleich. Inhalt steht in gen-en.py (BAUSTEIN_DE) -->
+    <div class="kennenlernen-block karte reveal" id="kennenlernen-schritte">
+      <!--baustein:kennenlernen-->
       <h3>Let’s get to know each other</h3>
       <p>If you’re curious, we’ll start in a relaxed way:</p>
       <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short introductory call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short check-in call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>
         <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>
         <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>
       </ol>
-      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book an introductory call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-      <p class="mehr-angebot"><a href="#begleitung">Find out more about my offers here</a></p>
+      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book a check-in call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <!--/baustein:kennenlernen-->
     </div>
+    <p class="mehr-angebot reveal"><a href="#begleitung">Find out more about my offers here</a></p>
   </div>
 </section>
 
@@ -550,17 +553,18 @@
       </figure>
     </div>
 
-    <!-- 20.11. (Lilly): derselbe Block wie am Ende von „Meine Arbeit",
-         hier als helle Karte auf dem Bordeaux. -->
+    <!-- Kennenlern-Ablauf (Baustein, siehe gen-en.py) -->
     <div class="kennenlernen-block karte reveal">
+      <!--baustein:kennenlernen-->
       <h3>Let’s get to know each other</h3>
       <p>If you’re curious, we’ll start in a relaxed way:</p>
       <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short introductory call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short check-in call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>
         <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>
         <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>
       </ol>
-      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book an introductory call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book a check-in call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <!--/baustein:kennenlernen-->
     </div>
 
     <div class="hinweis reveal">
@@ -718,7 +722,7 @@
       <p class="marke">Contact &amp; introductory call</p>
       <h2>Get to know me, no strings attached.</h2>
     </div>
-    <p class="lese reveal" style="text-align:center">Whether it is an introductory call, the community or an in-person session — just tell me what it is about. I read every message myself and will get back to you within two working days.</p>
+    <p class="lese reveal" style="text-align:center">For in-person sessions, collaborations or any other questions, you can send me a message right here.</p>
 
     <form id="form" class="reveal" novalidate>
       <div class="feld">
@@ -731,11 +735,11 @@
       </div>
       <div class="feld">
         <label for="thema">What is it about?</label>
-        <input id="thema" name="thema" type="text" placeholder="Introductory call, community …">
+        <input id="thema" name="thema" type="text" placeholder="In-person session, collaboration, other question …">
       </div>
       <div class="feld">
         <label for="nachricht">Would you like to say briefly what brings you here? <span class="freiwillig">optional</span></label>
-        <textarea id="nachricht" name="message" placeholder="One sentence is enough. Or leave it — we will talk anyway."></textarea>
+        <textarea id="nachricht" name="message" placeholder="One sentence is enough. Or leave it empty, we’ll talk anyway."></textarea>
       </div>
       <label class="honig" aria-hidden="true">
         Please leave empty <input type="text" name="botcheck" tabindex="-1" autocomplete="off">
@@ -745,8 +749,24 @@
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <p class="meldung" id="meldung" role="status" aria-live="polite"></p>
-      <p class="zweitweg">Prefer email? <b>Address to follow</b> — until then this form is the only way.</p>
     </form>
+
+    <p class="zweitweg kontakt-mail reveal">Prefer email? <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a></p>
+
+    <!-- 02.12. (Lilly): Abschluss mit dem Kennenlern-Ablauf -->
+    <p class="lese reveal kontakt-begleitung">Interested in a longer journey together? Then feel free to book a first check-in call here.</p>
+    <div class="kennenlernen-block karte reveal">
+      <!--baustein:kennenlernen-->
+      <h3>Let’s get to know each other</h3>
+      <p>If you’re curious, we’ll start in a relaxed way:</p>
+      <ol class="schritte">
+        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short check-in call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>
+      </ol>
+      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book a check-in call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <!--/baustein:kennenlernen-->
+    </div>
   </div>
 </section>
 
@@ -796,6 +816,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-12-02b" defer></script>
+<script src="assets/site.js?v=2026-12-02c" defer></script>
 </body>
 </html>

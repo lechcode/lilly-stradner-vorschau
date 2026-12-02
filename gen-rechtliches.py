@@ -122,7 +122,7 @@ SEITEN.append(dict(
 
       <h2>Kontakt</h2>
       <p>
-        E-Mail: <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a>
+        E-Mail: <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>
       </p>
 
       <h2>Umsatzsteuer</h2>
@@ -165,7 +165,7 @@ SEITEN.append(dict(
 
       <h2>Contact</h2>
       <p>
-        Email: <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a>
+        Email: <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>
       </p>
 
       <h2>VAT</h2>
@@ -204,7 +204,7 @@ SEITEN.append(dict(
         Formulare schickst. Für die Anmeldung zur Community nutze ich Dienste von Google (mehr dazu unten).</p>
 
       <h2>Verantwortliche</h2>
-      <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, E-Mail <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a>.</p>
+      <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
 
       <h2>Hosting</h2>
       <p>Diese Seite wird bei <strong>GitHub Pages</strong> gehostet (GitHub Inc., 88 Colin P Kelly Jr
@@ -245,7 +245,7 @@ SEITEN.append(dict(
         die Datenschutzbestimmungen von WhatsApp.</p>
       <p>Ich speichere Deine Angaben, solange Du Mitglied der Community bist. Wenn Du austrittst oder mich
         darum bittest, lösche ich sie, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Eine
-        Nachricht an <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a> genügt.</p>
+        Nachricht an <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> genügt.</p>
 
       <h2>Besondere Kategorien personenbezogener Daten</h2>
       <p>Bitte schreib uns im Kontaktformular <strong>keine Gesundheitsdaten</strong> — also nichts über
@@ -265,7 +265,7 @@ SEITEN.append(dict(
         <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
         <li>Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO)</li>
       </ul>
-      <p>Eine Nachricht an <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a> genügt. Außerdem kannst du dich bei einer
+      <p>Eine Nachricht an <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> genügt. Außerdem kannst du dich bei einer
         Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO).</p>
 
       <h2>Keine automatisierte Entscheidungsfindung</h2>
@@ -286,7 +286,7 @@ SEITEN.append(dict(
         signing up to the community, I use services provided by Google (see below).</p>
 
       <h2>Controller</h2>
-      <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, Germany, email <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a>.</p>
+      <p>Lilly Stradner, Im Strohsiek 11a, 33613 Bielefeld, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
 
       <h2>Hosting</h2>
       <p>This site is hosted on <strong>GitHub Pages</strong> (GitHub Inc., 88 Colin P Kelly Jr Street,
@@ -325,7 +325,7 @@ SEITEN.append(dict(
         also applies.</p>
       <p>I keep your information for as long as you are a member of the community. If you leave or ask me
         to, I delete it unless legal retention obligations require otherwise. An email to
-        <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a> is enough.</p>
+        <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> is enough.</p>
 
       <h2>Special categories of personal data</h2>
       <p>Please do <strong>not</strong> send health data through the contact form — no diagnoses,
@@ -344,7 +344,7 @@ SEITEN.append(dict(
         <li>Data portability (Art. 20 GDPR)</li>
         <li>Objection to processing based on legitimate interests (Art. 21 GDPR)</li>
       </ul>
-      <p>An email to <a href="mailto:stradner.work@gmail.com">stradner.work@gmail.com</a> is enough. You may also lodge a complaint with a data
+      <p>An email to <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> is enough. You may also lodge a complaint with a data
         protection supervisory authority (Art. 77 GDPR).</p>
 
       <h2>No automated decision-making</h2>

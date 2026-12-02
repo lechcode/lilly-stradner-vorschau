@@ -20,6 +20,36 @@ from pathlib import Path
 W = Path(__file__).parent
 quelle = (W / "index.html").read_text(encoding="utf-8")
 
+# ── Baustein „Lass uns kennenlernen" (02.12.) ────────────────────────────
+# Der Kennenlern-Ablauf soll überall exakt gleich aussehen. In index.html
+# steht er nur als Platzhalter:
+#     <!--baustein:kennenlernen-->  …  <!--/baustein:kennenlernen-->
+# Dieses Skript schreibt den Text unten in JEDEN Platzhalter (index.html)
+# und übersetzt ihn für en.html. Text ändern? Nur hier, dann gen-en.py laufen lassen.
+BAUSTEIN_DE = """      <h3>Lass uns kennenlernen</h3>
+      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
+      <ol class="schritte">
+        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Check-in-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
+      </ol>
+      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren SVG</a></p>""".replace("SVG", '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+BAUSTEIN_EN = """      <h3>Let’s get to know each other</h3>
+      <p>If you’re curious, we’ll start in a relaxed way:</p>
+      <ol class="schritte">
+        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short check-in call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>
+      </ol>
+      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book a check-in call SVG</a></p>""".replace("SVG", '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+_neu, _n = re.subn(r"(<!--baustein:kennenlernen-->\n).*?([ \t]*<!--/baustein:kennenlernen-->)",
+                   lambda m: m.group(1) + BAUSTEIN_DE + "\n" + m.group(2), quelle, flags=re.S)
+if _n < 3:
+    sys.exit(f"ABBRUCH: erwartet mind. 3 Kennenlern-Bausteine in index.html, gefunden {_n}")
+if _neu != quelle:
+    (W / "index.html").write_text(_neu, encoding="utf-8")
+    quelle = _neu
+
 # ── Feste Links (01.12.) ─────────────────────────────────────────────────
 # Alle Knoepfe zum kostenlosen Kennenlern-Call tragen data-calendly und genau
 # diesen Link. Neuer Knopf zum Kennenlern-Call? data-calendly + diesen Link
@@ -42,8 +72,7 @@ s, n_en = re.subn(r"[ \t]*<!--nur-en\n(.*?)\n[ \t]*nur-en-->\n?", lambda m: m.gr
 # Kommen mehrfach vor — ueberall ersetzen (mind. einmal muss es sie geben).
 ALLE = [
     # „Lass uns kennenlernen“ (20.11.): unter „Meine Arbeit“ und nach der 1:1-Begleitung
-    ('      <h3>Lass uns kennenlernen</h3>\n      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>\n      <ol class="schritte">\n        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Kennenlern-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>\n      </ol>\n      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Kennenlern-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>\n',
-     '      <h3>Let’s get to know each other</h3>\n      <p>If you’re curious, we’ll start in a relaxed way:</p>\n      <ol class="schritte">\n        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Short introductory call (10 to 20 minutes)</b><span>No strings attached. Where are you in life, where do you want to go, and are we a good fit for that journey? A little vibe check.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Free introductory session</b><span>If it feels right for both of us and you’re open to a longer journey, we take a closer look at everything in a second call, and you experience my work directly in your body.</span></li>\n        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Deciding together</b><span>Afterwards we decide together whether we walk this path together. No pressure at all.</span></li>\n      </ol>\n      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Book an introductory call <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>\n'),
+    (BAUSTEIN_DE, BAUSTEIN_EN),
     # Kopfleiste/schwebender Knopf: kurz, sonst passt DE/EN rechts nicht mehr (20.11.)
     ('<a class="kennenlernen" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>',
      '<a class="kennenlernen" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Get to know me</a>'),
@@ -297,21 +326,22 @@ PAARE = [
     # ── Kontakt ──────────────────────────────────────────────────────────
     ('<p class="marke">Kontakt &amp; Kennenlerncall</p>', '<p class="marke">Contact &amp; introductory call</p>'),
     ('<h2>Lern mich unverbindlich kennen.</h2>', '<h2>Get to know me, no strings attached.</h2>'),
-    ('<p class="lese reveal" style="text-align:center">Ob Kennenlerncall, Warteliste, Community oder eine Offline-Session — sag mir einfach, worum es geht. Ich lese jede Nachricht selbst und melde mich innerhalb von zwei Werktagen bei Dir.</p>',
-     '<p class="lese reveal" style="text-align:center">Whether it is an introductory call, the community or an in-person session — just tell me what it is about. I read every message myself and will get back to you within two working days.</p>'),
+    ('<p class="lese reveal" style="text-align:center">Für Anfragen zu Offline-Sessions, Kooperationen und alle anderen Fragen kannst Du mir hier direkt eine Nachricht schicken.</p>',
+     '<p class="lese reveal" style="text-align:center">For in-person sessions, collaborations or any other questions, you can send me a message right here.</p>'),
     ('<label for="name">Wie heißt Du?</label>', '<label for="name">What is your name?</label>'),
     ('<label for="email">Deine E-Mail-Adresse</label>', '<label for="email">Your email address</label>'),
     ('<label for="thema">Worum geht es?</label>', '<label for="thema">What is it about?</label>'),
-    ('placeholder="Kennenlerncall, Warteliste, Community …"', 'placeholder="Introductory call, community …"'),
+    ('placeholder="Offline-Session, Kooperation, sonstige Frage …"', 'placeholder="In-person session, collaboration, other question …"'),
     ('<label for="nachricht">Magst Du kurz sagen, was Dich herführt? <span class="freiwillig">freiwillig</span></label>',
      '<label for="nachricht">Would you like to say briefly what brings you here? <span class="freiwillig">optional</span></label>'),
-    ('placeholder="Ein Satz reicht. Oder lass es leer — wir sprechen ja."',
-     'placeholder="One sentence is enough. Or leave it — we will talk anyway."'),
+    ('placeholder="Ein Satz reicht. Oder lass es leer, wir sprechen ja."',
+     'placeholder="One sentence is enough. Or leave it empty, we’ll talk anyway."'),
     ('        Bitte leer lassen <input type="text" name="botcheck" tabindex="-1" autocomplete="off">',
      '        Please leave empty <input type="text" name="botcheck" tabindex="-1" autocomplete="off">'),
     ('        Abschicken', '        Send'),
-    ('<p class="zweitweg">Lieber direkt per E-Mail? <b>Adresse folgt</b> — bis dahin geht es nur über dieses Formular.</p>',
-     '<p class="zweitweg">Prefer email? <b>Address to follow</b> — until then this form is the only way.</p>'),
+    ('Lieber direkt per E-Mail? <a href="mailto:kontakt.lillystradner@gmail.com">', 'Prefer email? <a href="mailto:kontakt.lillystradner@gmail.com">'),
+    ('Du interessierst Dich für eine langfristige Begleitung? Dann buch Dir hier gern einen ersten Check-in-Call.',
+     'Interested in a longer journey together? Then feel free to book a first check-in call here.'),
 
     # ── Fuss ─────────────────────────────────────────────────────────────
     ('<nav class="fuss-links" aria-label="Rechtliches">', '<nav class="fuss-links" aria-label="Legal">'),

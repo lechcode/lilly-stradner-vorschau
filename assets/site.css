@@ -1027,3 +1027,11 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .sanft-hinweis a{color:var(--bordeaux)}
 .feld-hinweis{margin:.1rem 0 .45rem; font-size:var(--klein); color:var(--tinte-2)}
 .feld + .haken-liste{margin-top:.9rem}
+
+/* 02.12. (Lilly): Kennenlern-Ablauf überall als gleiche Karte; Kontakt neu */
+.kennenlernen-block.karte{box-shadow:0 14px 34px #00000026, inset 0 0 0 1px #E0D0BC}
+.kennenlernen-block.karte + .mehr-angebot{max-width:56rem; margin:1.2rem auto 0; text-align:center}
+.zweitweg.kontakt-mail{max-width:var(--lese, 40rem); margin:1.6rem auto 0; text-align:center; font-size:1rem}
+.zweitweg.kontakt-mail a{color:var(--bordeaux); text-decoration:underline; text-underline-offset:3px; text-decoration-color:#C9A35B; word-break:break-word}
+.kontakt-begleitung{text-align:center; margin:3.4rem auto 0}
+.kontakt-begleitung + .kennenlernen-block.karte{margin-top:1.6rem}
