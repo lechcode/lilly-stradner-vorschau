@@ -27,6 +27,19 @@ KOPF_ENDE = vorlage.index('<main id="inhalt"')
 FUSS_START = vorlage.index('<footer>')
 FUSS = vorlage[FUSS_START:]
 
+HERZ = '<svg class="herz-zeichen" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
+
+# Community-Abschnitt aus index.html übernehmen (für die Danke-Ansicht), damit er immer gleich ist
+_index = (W / "index.html").read_text(encoding="utf-8")
+_c = _index[_index.index('<section id="community">'):]
+_heute = re.search(r'\n(\s*<p><strong>Heute weiß ich:.*?)\n\s*</div>', _c, re.S).group(1)
+_weiter = re.search(r'<div class="community-weiter reveal">\n(.*?)\n    </div>', _c, re.S).group(1)
+_heute = _heute.split('\n      </div>')[0]
+COMMUNITY = ('      <div class="danke-community">\n'
+             '        <p class="plakette">Kostenlos und unverbindlich</p>\n'
+             '        <h2>Transformation geschieht nicht allein.</h2>\n'
+             + _heute.strip('\n') + '\n' + _weiter + '\n      </div>\n')
+
 PFEIL = '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 
@@ -64,23 +77,25 @@ GRUPPE_FRAGEN = (
                "Am Wochenende vormittags", "Am Wochenende nachmittags", "Am Wochenende abends",
                "Ich bin flexibel", "Weiß ich noch nicht, kommt drauf an"],
               frage="Passende Zeiten", zusatz="mehrere möglich, deutsche Zeit")
-    + haken("g-upgrade", "Interesse 1:1-Upgrade", "Ich hätte grundsätzlich Interesse an einem 1:1-Upgrade.")
+    + '        <div class="frage" role="group" aria-labelledby="g-upgrade-titel">\n'
+      '          <p class="gruppen-titel" id="g-upgrade-titel">Und noch eine Frage: Wie wäre es mit einem 1:1-Upgrade? <span class="anzahl">zum Anklicken</span></p>\n'
+      '          <label class="haken"><input type="checkbox" name="g-upgrade" value="Ja" data-frage="Interesse 1:1-Upgrade">'
+      '<span>Ich hätte grundsätzlich Interesse an einem 1:1-Upgrade.</span></label>\n        </div>\n'
 )
 
 # ── Fragen Retreat ───────────────────────────────────────────────────────
 RETREAT_FRAGEN = (
-    '        <p class="feld-hinweis">Ich plane gerade mein erstes deutschsprachiges Retreat in Deutschland.</p>\n'
-    + auswahl("r-zeit", "Wann würdest Du am liebsten fahren?", "r-zeit",
-              ["Frühling", "Sommer", "Herbst"], frage="Bevorzugte Jahreszeit")
+    auswahl("r-zeit", "Wann würde es Dir am besten passen?", "r-zeit",
+              ["Frühling", "Sommer", "Herbst", "Weiß ich noch nicht, mir ist alles recht"], frage="Bevorzugte Jahreszeit")
     + auswahl("r-laenge", "Welche Länge wäre ideal für Dich?", "r-laenge",
-              ["2 Nächte, 3 Tage", "3 Nächte, 4 Tage", "4 Nächte, 5 Tage"], frage="Bevorzugte Länge")
+              ["2 Nächte, 3 Tage", "3 Nächte, 4 Tage", "4 Nächte, 5 Tage", "Weiß ich noch nicht"], frage="Bevorzugte Länge")
     + auswahl("r-zimmer", "Wie möchtest Du am liebsten wohnen?", "r-zimmer",
               ["Einzelzimmer", "Doppelzimmer", "Mehrbettzimmer (Dorm)"], frage="Zimmer",
               zusatz="mehrere möglich, wirkt sich auf den Preis aus")
     + auswahl("r-region", "Aus welcher Ecke kommst Du?", "r-region",
               ["Norddeutschland", "Mitteldeutschland", "Westdeutschland", "Ostdeutschland",
                "Süddeutschland", "Österreich / Schweiz"], mehrere=False, frage="Region")
-    + auswahl("r-budget", "Wie viel bist Du bereit, für diese Erfahrung zu geben?", "r-budget",
+    + auswahl("r-budget", "Wie viel bist Du bereit, in diese Erfahrung zu investieren?", "r-budget",
               ["500 bis 750 €", "750 bis 1.000 €", "1.000 bis 1.250 €", "über 1.250 €"],
               mehrere=False, frage="Budget")
     + textfeld("r-mitteilen", "Sonst noch etwas zum Retreat", "Möchtest Du mir sonst noch etwas zum Retreat mitteilen?")
@@ -117,7 +132,7 @@ def seite(datei, titel, beschreibung, h1, gruss, haupt, einwilligung, zusatz_tei
 
     <!-- data-formular = Hauptliste. Der Zusatz-Bereich (data-teil) geht in die andere Liste. -->
     <form class="anmeldung" id="anmeldung" data-formular="{haupt}" data-ziel="{ZIEL}" novalidate>
-      <h1>{h1}</h1>
+      <h1>{h1} {HERZ}</h1>
       <p class="anmeldung-gruss">{gruss}</p>
       <p class="pflicht-hinweis">Felder mit <span aria-hidden="true">*</span><span class="sr">Stern</span> sind Pflicht.</p>
 
@@ -159,15 +174,15 @@ def seite(datei, titel, beschreibung, h1, gruss, haupt, einwilligung, zusatz_tei
       <p class="meldung formular-meldung" role="alert" aria-live="assertive"></p>
       <button class="knopf" type="submit" data-text="Absenden">
         Auf die Warteliste
-        {PFEIL}
+        {HERZ}
       </button>
     </form>
 
     <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
-      <h1 id="danke-titel">Danke Dir!</h1>
-      <p class="danke-gross">Du stehst jetzt auf der Warteliste. <span aria-hidden="true">🤍</span></p>
-      <p>Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir.</p>
-      <p class="danke-gruss">Ich freu mich auf Dich! xx love, Lilly</p>
+      <h1 id="danke-titel">Juhuuu, ich freu mich! {HERZ}</h1>
+      <p class="danke-gross">Voll cool, dass Du dabei bist. Ich melde mich bei Dir, sobald es so weit ist.</p>
+      <p>Bis dahin schau Dir doch super gerne meine Online-Community an:</p>
+{COMMUNITY}      <p class="danke-gruss">xx love, Lilly</p>
     </section>
 
   </div>
@@ -183,7 +198,7 @@ seite(
     titel="Warteliste Gruppenmentoring",
     beschreibung="Warteliste für „Verkörpert Unperfekt“, das Gruppenmentoring von Lilly Stradner: 13 Wochen somatische Arbeit und Breathwork in einer kleinen Gruppe.",
     h1="Warteliste Gruppenmentoring",
-    gruss="Schön, dass Du bei der nächsten Runde von <strong>„Verkörpert Unperfekt“</strong> dabei sein möchtest! Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir. Und Du kannst mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden.",
+    gruss="<strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an meinem Gruppenmentoring <strong>„Verkörpert Unperfekt“</strong> hast. Wann die nächste Runde startet, steht noch nicht fest. Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir, und Du kannst mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden. Die Warteliste ist natürlich ganz unverbindlich.",
     haupt="warteliste_gruppe",
     einwilligung="Ich bin einverstanden, per E-Mail oder WhatsApp über Neuigkeiten zum Gruppenmentoring „Verkörpert Unperfekt“ informiert zu werden. Wenn ich unten auch Angaben zum Retreat mache, gilt das auch fürs Retreat. (Jederzeit widerrufbar.)",
     haupt_aufklapp="Gib mir gerne ein paar weitere Infos. Dann kann ich die nächste Runde besser für Dich planen.",
@@ -200,7 +215,7 @@ seite(
     titel="Warteliste Retreat",
     beschreibung="Warteliste für das erste deutschsprachige Retreat von Lilly Stradner: somatische Arbeit und Breathwork, gemeinsam vor Ort.",
     h1="Warteliste Retreat",
-    gruss="Schön, dass Du Interesse an meinem ersten deutschsprachigen Retreat hast! Wann, wo und wie genau, steht noch nicht fest. Ich melde mich bei Dir, und Du kannst bei Zeit, Ort und Rahmen mitentscheiden.",
+    gruss="<strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an einem Retreat hast. Ich plane gerade mein erstes deutschsprachiges Retreat in Deutschland. Wann, wo und wie genau, steht noch nicht fest. Sobald es konkreter wird, melde ich mich zuerst bei Dir, und Du kannst bei Zeit, Ort und Rahmen mitentscheiden. Die Warteliste ist natürlich ganz unverbindlich.",
     haupt="warteliste_retreat",
     einwilligung="Ich bin einverstanden, per E-Mail oder WhatsApp über Neuigkeiten zum Retreat informiert zu werden. Wenn ich unten auch Angaben zum Gruppenmentoring mache, gilt das auch fürs Gruppenmentoring „Verkörpert Unperfekt“. (Jederzeit widerrufbar.)",
     haupt_aufklapp="Gib mir gerne ein paar weitere Infos. Dann kann ich das Retreat besser für Dich planen.",

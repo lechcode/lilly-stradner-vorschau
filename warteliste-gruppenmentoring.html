@@ -17,9 +17,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… zusammen mit index.html hochzaehlen -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02d">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02d">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-02d">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02e">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02e">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02e">
 </head>
 <body class="seite-formular">
 
@@ -49,8 +49,8 @@
 
     <!-- data-formular = Hauptliste. Der Zusatz-Bereich (data-teil) geht in die andere Liste. -->
     <form class="anmeldung" id="anmeldung" data-formular="warteliste_gruppe" data-ziel="https://script.google.com/macros/s/AKfycbxu4wqUYeg35pvNa4mQlfB65obCKqUgfc02YzerqcwwBrvkfvERK_j0oRrUYC6PMZGFAQ/exec" novalidate>
-      <h1>Warteliste Gruppenmentoring</h1>
-      <p class="anmeldung-gruss">Schön, dass Du bei der nächsten Runde von <strong>„Verkörpert Unperfekt“</strong> dabei sein möchtest! Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir. Und Du kannst mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden.</p>
+      <h1>Warteliste Gruppenmentoring <svg class="herz-zeichen" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></h1>
+      <p class="anmeldung-gruss"><strong>Juhuuuu!</strong> Ich freu mich, dass Du Interesse an meinem Gruppenmentoring <strong>„Verkörpert Unperfekt“</strong> hast. Wann die nächste Runde startet, steht noch nicht fest. Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir, und Du kannst mitentscheiden, wann wir starten und zu welchen Zeiten die Live-Sessions stattfinden. Die Warteliste ist natürlich ganz unverbindlich.</p>
       <p class="pflicht-hinweis">Felder mit <span aria-hidden="true">*</span><span class="sr">Stern</span> sind Pflicht.</p>
 
       <fieldset class="block">
@@ -109,7 +109,10 @@
           <label class="haken"><input type="checkbox" name="g-zeit" value="Ich bin flexibel"><span>Ich bin flexibel</span></label>
           <label class="haken"><input type="checkbox" name="g-zeit" value="Weiß ich noch nicht, kommt drauf an"><span>Weiß ich noch nicht, kommt drauf an</span></label>
         </div>
-        <div class="haken-liste"><label class="haken"><input type="checkbox" name="g-upgrade" value="Ja" data-frage="Interesse 1:1-Upgrade"><span>Ich hätte grundsätzlich Interesse an einem 1:1-Upgrade.</span></label></div>
+        <div class="frage" role="group" aria-labelledby="g-upgrade-titel">
+          <p class="gruppen-titel" id="g-upgrade-titel">Und noch eine Frage: Wie wäre es mit einem 1:1-Upgrade? <span class="anzahl">zum Anklicken</span></p>
+          <label class="haken"><input type="checkbox" name="g-upgrade" value="Ja" data-frage="Interesse 1:1-Upgrade"><span>Ich hätte grundsätzlich Interesse an einem 1:1-Upgrade.</span></label>
+        </div>
       </fieldset>
       </details>
 
@@ -117,18 +120,19 @@
         <summary><span><span class="freiwillig">Zusätzlich</span>Ich interessiere mich außerdem für ein Offline-Retreat<span class="aufklapp-hinweis">Sobald Du hier etwas angibst, stehst Du auch auf der Retreat-Warteliste.</span></span><span class="format-pfeil" aria-hidden="true"></span></summary>
       <fieldset class="block">
         <legend class="sr">Ich interessiere mich außerdem für ein Offline-Retreat</legend>
-        <p class="feld-hinweis">Ich plane gerade mein erstes deutschsprachiges Retreat in Deutschland.</p>
         <div class="frage" role="group" aria-labelledby="r-zeit" data-frage="Bevorzugte Jahreszeit">
-          <p class="gruppen-titel" id="r-zeit">Wann würdest Du am liebsten fahren? <span class="anzahl">mehrere möglich</span></p>
+          <p class="gruppen-titel" id="r-zeit">Wann würde es Dir am besten passen? <span class="anzahl">mehrere möglich</span></p>
           <label class="haken"><input type="checkbox" name="r-zeit" value="Frühling"><span>Frühling</span></label>
           <label class="haken"><input type="checkbox" name="r-zeit" value="Sommer"><span>Sommer</span></label>
           <label class="haken"><input type="checkbox" name="r-zeit" value="Herbst"><span>Herbst</span></label>
+          <label class="haken"><input type="checkbox" name="r-zeit" value="Weiß ich noch nicht, mir ist alles recht"><span>Weiß ich noch nicht, mir ist alles recht</span></label>
         </div>
         <div class="frage" role="group" aria-labelledby="r-laenge" data-frage="Bevorzugte Länge">
           <p class="gruppen-titel" id="r-laenge">Welche Länge wäre ideal für Dich? <span class="anzahl">mehrere möglich</span></p>
           <label class="haken"><input type="checkbox" name="r-laenge" value="2 Nächte, 3 Tage"><span>2 Nächte, 3 Tage</span></label>
           <label class="haken"><input type="checkbox" name="r-laenge" value="3 Nächte, 4 Tage"><span>3 Nächte, 4 Tage</span></label>
           <label class="haken"><input type="checkbox" name="r-laenge" value="4 Nächte, 5 Tage"><span>4 Nächte, 5 Tage</span></label>
+          <label class="haken"><input type="checkbox" name="r-laenge" value="Weiß ich noch nicht"><span>Weiß ich noch nicht</span></label>
         </div>
         <div class="frage" role="group" aria-labelledby="r-zimmer" data-frage="Zimmer">
           <p class="gruppen-titel" id="r-zimmer">Wie möchtest Du am liebsten wohnen? <span class="anzahl">mehrere möglich, wirkt sich auf den Preis aus</span></p>
@@ -146,7 +150,7 @@
           <label class="haken"><input type="radio" name="r-region" value="Österreich / Schweiz"><span>Österreich / Schweiz</span></label>
         </div>
         <div class="frage" role="radiogroup" aria-labelledby="r-budget" data-frage="Budget">
-          <p class="gruppen-titel" id="r-budget">Wie viel bist Du bereit, für diese Erfahrung zu geben? <span class="anzahl">eine Antwort</span></p>
+          <p class="gruppen-titel" id="r-budget">Wie viel bist Du bereit, in diese Erfahrung zu investieren? <span class="anzahl">eine Antwort</span></p>
           <label class="haken"><input type="radio" name="r-budget" value="500 bis 750 €"><span>500 bis 750 €</span></label>
           <label class="haken"><input type="radio" name="r-budget" value="750 bis 1.000 €"><span>750 bis 1.000 €</span></label>
           <label class="haken"><input type="radio" name="r-budget" value="1.000 bis 1.250 €"><span>1.000 bis 1.250 €</span></label>
@@ -167,15 +171,35 @@
       <p class="meldung formular-meldung" role="alert" aria-live="assertive"></p>
       <button class="knopf" type="submit" data-text="Absenden">
         Auf die Warteliste
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="herz-zeichen" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
       </button>
     </form>
 
     <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
-      <h1 id="danke-titel">Danke Dir!</h1>
-      <p class="danke-gross">Du stehst jetzt auf der Warteliste. <span aria-hidden="true">🤍</span></p>
-      <p>Sobald ich mit der Planung beginne, melde ich mich zuerst bei Dir.</p>
-      <p class="danke-gruss">Ich freu mich auf Dich! xx love, Lilly</p>
+      <h1 id="danke-titel">Juhuuu, ich freu mich! <svg class="herz-zeichen" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></h1>
+      <p class="danke-gross">Voll cool, dass Du dabei bist. Ich melde mich bei Dir, sobald es so weit ist.</p>
+      <p>Bis dahin schau Dir doch super gerne meine Online-Community an:</p>
+      <div class="danke-community">
+        <p class="plakette">Kostenlos und unverbindlich</p>
+        <h2>Transformation geschieht nicht allein.</h2>
+        <p><strong>Heute weiß ich: Gemeinschaft und Verbindung sind so kraftvoll und so wundervoll. Wir sind nicht hier, um es alleine zu machen.</strong></p>
+        <p>Deshalb lade ich Dich von Herzen ein, Teil unserer Online-Community unter Schwestern zu werden. Egal, wo Du gerade stehst, ob ganz am Anfang Deines Weges oder schon erfahren mit Somatics und Breathwork: Du bist willkommen, genau so, wie Du bist.</p>
+        <p>Aus der Gemütlichkeit und Sicherheit unseres Zuhauses begegnen wir uns und gehen gemeinsam in die Arbeit mit Körper und Atem. (Und wer weiß, was daraus offline entsteht. 😉)</p>
+      <p class="liste-titel"><strong>So läuft’s:</strong></p>
+          <ul class="community-liste">
+            <li><strong>Regelmäßige Sessions</strong> über Zoom (Somatics, Breathwork und mehr) zu verschiedenen Themen. Wenn Du magst, gestaltest Du mit.</li>
+            <li>Die Community ist <strong>kostenlos</strong>. Du zahlst nur für Sessions, zu denen Du Dich anmeldest.</li>
+            <li>Deine erste Session ist auf Spendenbasis. So kannst Du die Arbeit ganz entspannt ausprobieren. Wenn Du mir danach etwas geben möchtest, gerne. Wenn nicht, völlig okay.</li>
+            <li><strong>Kein Spam:</strong> Du landest zuerst im Ankündigungskanal, in dem nur ich schreibe. Ob Du den anderen Gruppen beitrittst, entscheidest Du.</li>
+            <li>Du kannst jederzeit <strong>austreten</strong>.</li>
+          </ul>
+          <p class="klein">Offen für alle Frauen und FLINTA*. Du bist ein Mann und interessierst Dich für meine Arbeit? Meld Dich gern direkt bei mir.</p>
+          <p class="vorfreude">Wir freuen uns auf DICH!</p>
+          <p><a class="knopf" href="community.html">Hier beitreten
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a></p>
+      </div>
+      <p class="danke-gruss">xx love, Lilly</p>
     </section>
 
   </div>
@@ -219,6 +243,6 @@
   </div>
 </footer>
 
-<script src="assets/formular.js?v=2026-12-02d" defer></script>
+<script src="assets/formular.js?v=2026-12-02e" defer></script>
 </body>
 </html>

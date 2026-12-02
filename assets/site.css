@@ -1039,3 +1039,9 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 /* 02.12.: Wartelisten, Hinweis im aufklappbaren Zusatz */
 .aufklapp-hinweis{display:block; margin-top:.35rem; font:italic 400 var(--klein)/1.45 var(--leib); color:var(--tinte-2)}
 .aufklapp-block + .aufklapp-block{margin-top:1rem}
+
+/* 02.12. (Lilly): Herzchen auf den Wartelisten + Community in der Danke-Ansicht */
+.herz-zeichen{display:inline-block; width:.62em; height:.62em; vertical-align:.02em; color:var(--tinte)}
+.knopf .herz-zeichen{width:1em; height:1em; vertical-align:-.12em; color:currentColor}
+.danke-community{margin-top:1.8rem; padding-top:1.8rem; border-top:1px solid #E0D0BC}
+.danke-community h2{font-size:var(--h3); margin:0 0 1rem}
