@@ -1423,3 +1423,7 @@ html,body{overflow-x:clip}
   .fenster-ganz::after{background:linear-gradient(180deg, #F7F0E6a6 0%, #F7F0E6c2 50%, #F7F0E6a6 100%)}
   .fenster-ganz .fenster-inhalt a{color:var(--bordeaux) !important; text-decoration-color:var(--bordeaux)}
 }
+/* „Wie es sich anfühlen kann": Lächeln soll sichtbar bleiben */
+.foto-text .fenster-bild{object-position:70% 42% !important}
+.foto-text.fenster-dunkel::after{background:linear-gradient(90deg, #140b09d9 0%, #140b09b3 50%, #140b0959 100%)}
+@media (max-width:759.98px){ .foto-text.fenster-dunkel::after{background:linear-gradient(180deg, #140b09c7 0%, #140b09b3 60%, #140b0980 100%)} }

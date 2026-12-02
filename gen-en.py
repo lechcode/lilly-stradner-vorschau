@@ -77,7 +77,7 @@ ALLE = [
     ('alt="Lilly sitzt mit Schmuck und Blumen auf einem roten Tuch, hinter ihr sitzen zwei Frauen mit unkenntlich gemachten Gesichtern."', 'alt="Lilly sitting on a red cloth with jewellery and flowers, two women with blurred faces sitting behind her."'),
     ('alt="Ein steinerner Torbogen, durch den die Sonne scheint."', 'alt="A stone archway with the sun shining through."'),
     ('<h2>Bist Du bereit, durchs Portal zu gehen?</h2>', '<h2>Are you ready to step through the portal?</h2>'),
-    ('alt="Ein Bildschirm mit einer Online-Gruppensession, weichgezeichnet."', 'alt="A screen showing an online group session, blurred."'),
+    ('alt="Ein Laptop mit einer Online-Gruppensession, die Gesichter sind unkenntlich gemacht."', 'alt="A laptop showing an online group session, faces blurred."'),
     ('alt="Lilly sitzt bei Sonnenuntergang im Meer und hält das Gesicht ins Licht."', 'alt="Lilly sitting in the sea at sunset, face turned towards the light."'),
     ('alt="Lilly steht barfuß in einem grünen See zwischen Bäumen."', 'alt="Lilly standing barefoot in a green lake between trees."'),
     ('alt="Lilly steht in einem großen Festivalzelt vor vielen Menschen, die auf Matten liegen."', 'alt="Lilly standing in a large festival tent in front of many people lying on mats."'),
