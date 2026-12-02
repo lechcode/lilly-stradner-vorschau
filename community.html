@@ -17,9 +17,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… zusammen mit index.html hochzaehlen -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-01h">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-01h">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-01h">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-02b">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-02b">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-02b">
 </head>
 <body class="seite-formular">
 
@@ -97,6 +97,8 @@
           <label class="haken"><input type="checkbox" name="stabil" value="Ja" required data-kurz="Bei Instabilität später"><span>Wenn ich mich gerade sehr instabil oder dysreguliert fühle, nehme ich lieber zu einem anderen Zeitpunkt teil.</span></label>
           <label class="haken"><input type="checkbox" name="keine-therapie" value="Ja" required data-kurz="Keine Therapie"><span>Die Community und die Sessions sind keine Therapie und keine medizinische Behandlung, sondern ein Raum für Selbsterfahrung.</span></label>
           <label class="haken"><input type="checkbox" name="volljaehrig" value="Ja" required data-kurz="Mindestens 18"><span>Ich bin mindestens 18 Jahre alt.</span></label>
+          <!-- 02.12. (Lilly): niemand soll sich abgewiesen fühlen -->
+          <p class="sanft-hinweis">Wenn Du gerade nicht alles bestätigen kannst, ist nichts falsch mit Dir. Meld Dich super gerne einmal direkt bei mir, über das <a href="index.html#kontakt">Kontaktformular</a> oder per <a href="https://www.instagram.com/echt.lilly/" target="_blank" rel="noopener">Instagram</a>, und wir checken einmal persönlich ein. 🤍</p>
           <label class="haken"><input type="checkbox" name="whatsapp-datenschutz" value="Ja" required data-kurz="Nummer sichtbar / Datenschutz"><span>Ich bin einverstanden, dass meine Nummer in der WhatsApp-Gruppe für die anderen Mitglieder sichtbar ist, und habe die <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen.</span></label>
         </div>
       </fieldset>
@@ -164,13 +166,14 @@
       </details>
 
       <fieldset class="block">
-        <legend>E-Mail-Adresse <span class="freiwillig">optional</span></legend>
+        <legend>E-Mail-Adresse</legend>
         <div class="feld">
-          <label for="email">E-Mail-Adresse</label>
-          <input id="email" name="email" type="email" autocomplete="email" data-frage="E-Mail-Adresse" data-pruefung="email">
+          <label for="email">E-Mail-Adresse <span class="stern" aria-hidden="true">*</span></label>
+          <p class="feld-hinweis" id="email-hinweis">Falls sich bei der Nummer ein Zahlendreher eingeschlichen hat, kann ich Dich so trotzdem erreichen.</p>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-hinweis" data-frage="E-Mail-Adresse" data-pruefung="email">
         </div>
         <div class="haken-liste">
-          <label class="haken"><input type="checkbox" name="newsletter" value="Ja" data-frage="Infos per E-Mail" data-braucht="email"><span>Ich bin einverstanden, per E-Mail über zukünftige Angebote informiert zu werden. (Jederzeit abbestellbar.)</span></label>
+          <label class="haken"><input type="checkbox" name="newsletter" value="Ja" data-frage="Infos per E-Mail"><span>Ich möchte zukünftig per E-Mail über neue Angebote informiert werden. (Optional, jederzeit widerrufbar.)</span></label>
         </div>
       </fieldset>
 
@@ -239,6 +242,6 @@
   </div>
 </footer>
 
-<script src="assets/formular.js?v=2026-12-01h" defer></script>
+<script src="assets/formular.js?v=2026-12-02b" defer></script>
 </body>
 </html>

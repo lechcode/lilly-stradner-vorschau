@@ -1021,3 +1021,9 @@ footer{background:var(--bordeaux-tief); color:var(--auf-bordeaux); padding:clamp
 .format summary .format-name{flex:1 1 auto}
 .format summary .format-dauer{flex:none; margin-left:auto; text-align:right}
 @media (max-width:480px){ .format summary{gap:.7rem} .format-dauer{font-size:.8em} }
+
+/* 02.12. (Lilly): lieber Hinweis in den Bestätigungen + Hinweis unter E-Mail */
+.sanft-hinweis{margin:.6rem 0 .5rem; padding:.8rem 1rem; border-left:2px solid #C9A35B; background:#F3E6CC66; border-radius:0 6px 6px 0; font-style:italic; color:var(--tinte)}
+.sanft-hinweis a{color:var(--bordeaux)}
+.feld-hinweis{margin:.1rem 0 .45rem; font-size:var(--klein); color:var(--tinte-2)}
+.feld + .haken-liste{margin-top:.9rem}

@@ -226,10 +226,11 @@ SEITEN.append(dict(
       <p>Wenn Du Dich über das Formular auf <a href="community.html">lillystradner.de/community.html</a>
         für meine WhatsApp-Community anmeldest, verarbeite ich Deinen Namen, Deine WhatsApp-Nummer, Deine
         Bestätigungen (zum Beispiel, dass Du die gesundheitlichen Hinweise gelesen hast), Deine freiwilligen
-        Wünsche für die Sessions und, wenn Du sie angibst, Deine E-Mail-Adresse.</p>
+        Wünsche für die Sessions und Deine E-Mail-Adresse.</p>
       <p>Ich nutze diese Angaben, um Dich in die Community aufzunehmen, Deine Bestätigungen als Nachweis
-        aufzubewahren und die Sessions nach Euren Wünschen zu planen. Deine E-Mail-Adresse nutze ich nur,
-        wenn Du eingewilligt hast, um Dich über zukünftige Angebote zu informieren.</p>
+        aufzubewahren und die Sessions nach Euren Wünschen zu planen. Deine E-Mail-Adresse brauche ich, um Dich
+        auch dann erreichen zu können, wenn es mit der WhatsApp-Nummer nicht klappt. Über zukünftige Angebote
+        informiere ich Dich per E-Mail nur, wenn Du dem extra zugestimmt hast.</p>
       <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Teilnahme an der Community). Für die Bestätigung
         zu den gesundheitlichen Hinweisen ist es Deine ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a
         DSGVO, für E-Mails über Angebote Deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Einwilligungen
@@ -306,10 +307,11 @@ SEITEN.append(dict(
       <p>If you sign up to my WhatsApp community using the form at
         <a href="community.html">lillystradner.de/community.html</a>, I process your name, your WhatsApp
         number, your confirmations (for example that you have read the health notes), your optional wishes
-        for the sessions and, if you provide it, your email address.</p>
+        for the sessions and your email address.</p>
       <p>I use this information to add you to the community, to keep your confirmations as a record and to
-        plan the sessions around your wishes. I only use your email address to tell you about future offers
-        if you have agreed to this.</p>
+        plan the sessions around your wishes. I need your email address so I can still reach you if something
+        doesn't work with your WhatsApp number. I only email you about future offers if you have separately
+        agreed to this.</p>
       <p>The legal basis is Art. 6(1)(b) GDPR (taking part in the community). For the confirmation about
         the health notes it is your explicit consent under Art. 9(2)(a) GDPR, and for emails about offers
         your consent under Art. 6(1)(a) GDPR. You can withdraw your consent at any time with effect for the
