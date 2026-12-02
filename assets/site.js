@@ -31,7 +31,7 @@
   var knopf = document.getElementById('menue'),
       nav   = document.getElementById('nav');
 
-  function navSetzen(offen){
+  function navSetzen(offen, tastatur){
     nav.dataset.offen = offen ? 'true' : 'false';
     knopf.setAttribute('aria-expanded', offen ? 'true' : 'false');
     document.body.style.overflow = offen ? 'hidden' : '';
@@ -43,15 +43,20 @@
     document.querySelectorAll('main, footer, .rail').forEach(function(el){ el.inert = offen; });
     /* Kurz warten: solange das Menue noch visibility:hidden hat, ignoriert
        der Browser focus() stillschweigend (rAF war dafuer zu frueh). */
-    if (offen) setTimeout(function(){ nav.querySelector('a').focus(); }, 60);
+    /* 03.12.: Nur bei Tastatur auf den ersten Punkt springen. Beim Tippen
+       zeigen manche Handys sonst einen weißen Rahmen unter „Über mich“. */
+    if (offen) setTimeout(function(){
+      if (tastatur) nav.querySelector('a').focus();
+      else { nav.setAttribute('tabindex', '-1'); nav.focus({preventScroll:true}); }
+    }, 60);
   }
   /* Ab 1024px steht das Menue dauerhaft links: ein offenes Mobil-Menue schliessen */
   var breit = window.matchMedia('(min-width:1024px)');
   if (breit.addEventListener) breit.addEventListener('change', function(){
     if (breit.matches && nav.dataset.offen === 'true') navSetzen(false);
   });
-  knopf.addEventListener('click', function(){
-    navSetzen(nav.dataset.offen !== 'true');
+  knopf.addEventListener('click', function(e){
+    navSetzen(nav.dataset.offen !== 'true', e.detail === 0);
   });
   /* Kennenlernen/Sprache in der Kopfleiste schliessen ein offenes Menue */
   document.querySelectorAll('.kopf a').forEach(function(a){

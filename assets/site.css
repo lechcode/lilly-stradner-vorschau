@@ -1479,3 +1479,12 @@ html,body{overflow-x:clip}
 /* 03.12. (Lilly): Hand rechts neben „Das ist meine Zahl", wie eine Maus, die klickt */
 .skala .skala-aktion .hand{justify-self:start; width:1.9rem; height:1.9rem; margin:0 0 0 -.4rem; rotate:-30deg; transform-origin:50% 100%}
 .skala .skala-frage{display:block}
+.nav:focus{outline:none}
+
+/* ── 03.12. (Lilly): Handy-Menü ohne Scrollen, Bücher oben und unten schmaler ── */
+@media (max-width:1023.98px){
+  .nav{--streifen:clamp(52px, 8vh, 100px); --luft:.7rem}
+  .nav a{font-size:clamp(1rem, min(2.75vh, 4.85vw), 1.55rem); padding:clamp(.16rem, .7vh, .42rem) .3rem}
+  .nav li.unter a{font-size:clamp(.88rem, min(2.15vh, 3.75vw), 1.2rem)}
+  .nav li.nav-kontakt a{margin-top:0}
+}
