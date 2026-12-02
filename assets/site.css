@@ -1372,3 +1372,25 @@ section.hat-fenster{padding-top:0}
 .paar.einzeln{grid-template-columns:minmax(0,1fr) !important; max-width:var(--text-breite)}
 .fenster-karte.fenster-unten .fenster-bild{object-position:50% 18% !important}
 .fenster-karte.fenster-unten::after{background:linear-gradient(180deg, #140b0940 0%, #140b0966 40%, #140b09e6 100%)}
+
+/* ── 03.12. Runde 3: Fotos randlos wie die Abschnitts-Fenster ── */
+html,body{overflow-x:clip}
+.randlos{width:100vw !important; max-width:none !important; margin-left:calc(50% - 50vw) !important; margin-right:0 !important; border-radius:0 !important}
+@media (min-width:1024px){
+  .randlos{width:calc(100vw - var(--seitennav)) !important; margin-left:calc(50% - (100vw - var(--seitennav)) / 2) !important}
+}
+.randlos img{border-radius:0 !important; box-shadow:none !important}
+.fenster.randlos{min-height:clamp(24rem,62vh,36rem)}
+.weg-bild.randlos{margin-top:3.4rem}
+.weg-bild.randlos img{aspect-ratio:16/9}
+.foto-text.randlos .fenster-inhalt{width:min(100% - 2.5rem, 42rem)}
+.foto-text.randlos .fenster-inhalt p{font-size:1.05rem}
+/* Gruppencall: ganzer Laptop sichtbar statt angeschnitten */
+.fenster-ganz{background:#0f0b0a}
+.fenster-ganz .fenster-bild{object-fit:contain; top:4%; height:92%}
+@media (max-width:759.98px){
+  .fenster-ganz{display:block; min-height:0}
+  .fenster-ganz .fenster-bild{position:relative; top:0; height:auto; aspect-ratio:auto; object-fit:cover; transform:none !important; display:block}
+  .fenster-ganz::after{display:none}
+  .fenster-ganz .fenster-inhalt{margin:0 auto; padding:2rem 0 2.6rem}
+}
