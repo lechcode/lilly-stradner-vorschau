@@ -20,6 +20,7 @@
   var TEXT = {
     pflicht:   'Bitte fülle dieses Feld aus.',
     haken:     'Bitte bestätige diesen Punkt.',
+    auswahl:   'Bitte wähle eine Antwort aus.',
     telefon:   'Bitte gib Deine Nummer mit Ländervorwahl an, zum Beispiel +49 151 2345678.',
     email:     'Diese E-Mail-Adresse sieht noch nicht ganz richtig aus.',
     braucht:   'Damit ich Dir schreiben kann, gib bitte noch Deine E-Mail-Adresse an.',
@@ -36,6 +37,7 @@
     TEXT = {
       pflicht:   'Please fill in this field.',
       haken:     'Please confirm this point.',
+      auswahl:   'Please choose one answer.',
       telefon:   'Please enter your number with country code, for example +44 7700 900123.',
       email:     'This email address doesn’t look quite right yet.',
       braucht:   'So I can write to you, please add your email address.',
@@ -95,6 +97,15 @@
         if (!/^(\+|00)/.test(wert) || ziffern.length < 7 || /[^\d+\s()\/.-]/.test(wert)){ markieren(f, TEXT.telefon); fehler.push(f); }
       }
       if (wert && f.dataset.pruefung === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(wert)){ markieren(f, TEXT.email); fehler.push(f); }
+    });
+    /* 02.12.: Pflicht-Auswahl bei Kreisen: <div class="frage" data-pflicht> */
+    form.querySelectorAll('.frage[data-pflicht]').forEach(function(g, i){
+      if (!g.querySelector('input:checked')){
+        if (!g.id) g.id = 'pflichtgruppe-' + i;
+        markieren(g, TEXT.auswahl);
+        var erstes = g.querySelector('input');
+        if (erstes) fehler.push(erstes);
+      }
     });
     return fehler;
   }

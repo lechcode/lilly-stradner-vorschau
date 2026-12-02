@@ -284,6 +284,12 @@ def seite_en():
           <label for="email">Email address <span class="stern" aria-hidden="true">*</span></label>
           <input id="email" name="email" type="email" autocomplete="email" required data-frage="Email" data-pruefung="email">
         </div>
+        <div class="frage" role="radiogroup" aria-labelledby="f-gender" data-frage="Gender" data-pflicht>
+          <p class="gruppen-titel" id="f-gender">How do you identify? <span class="stern" aria-hidden="true">*</span></p>
+          <label class="haken"><input type="radio" name="gender" value="Female"><span>Female</span></label>
+          <label class="haken"><input type="radio" name="gender" value="Male"><span>Male</span></label>
+          <label class="haken"><input type="radio" name="gender" value="Non-binary / beyond gender roles"><span>Non-binary / beyond gender roles</span></label>
+        </div>
       </fieldset>
 
       <fieldset class="block">
@@ -299,14 +305,7 @@ def seite_en():
       </fieldset>
 
       <fieldset class="block">
-        <legend>A little more about you <span class="freiwillig">optional</span></legend>
-        <div class="frage" role="radiogroup" aria-labelledby="f-gender" data-frage="Gender">
-          <p class="gruppen-titel" id="f-gender">How do you identify? <span class="anzahl">one answer</span></p>
-          <label class="haken"><input type="radio" name="gender" value="Woman"><span>Woman</span></label>
-          <label class="haken"><input type="radio" name="gender" value="Man"><span>Man</span></label>
-          <label class="haken"><input type="radio" name="gender" value="Non-binary / beyond gender roles"><span>Non-binary / beyond gender roles</span></label>
-          <label class="haken"><input type="radio" name="gender" value="Prefer not to say"><span>Prefer not to say</span></label>
-        </div>
+        <legend>Where are you at? <span class="freiwillig">optional</span></legend>
         <div class="feld">
           <label for="stand">Feel free to tell me roughly where you’re at</label>
           <p class="feld-hinweis" id="stand-hinweis">Have you worked with me before, or do you have experience with somatic work and breathwork? A few sentences are plenty, but no pressure.</p>
