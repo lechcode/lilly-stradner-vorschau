@@ -75,7 +75,7 @@ ALLE = [
     ('<span class="mini-vor">Meine Methode:</span>', '<span class="mini-vor">My method:</span>'),
     ('<span>03</span> Online-Angebote</a>', '<span>03</span> Online offers</a>'),
     ('<span>04</span> Offline-Angebote</a>', '<span>04</span> Offline offers</a>'),
-    ('<span>↳</span> Akuthilfe</a>', '<span>↳</span> Immediate help</a>'),
+    ('<span>06</span> Akuthilfe</a>', '<span>06</span> Immediate help</a>'),
     ('aria-label="Weiter zu Über mich"', 'aria-label="Continue to About me"'),
     ('aria-label="Weiter zu Meine Arbeit"', 'aria-label="Continue to My work"'),
     # „Lass uns kennenlernen“ (20.11.): unter „Meine Arbeit“ und nach der 1:1-Begleitung
@@ -134,8 +134,7 @@ PAARE = [
      '<span>2a</span> Food &amp; Body</a>'),
     ('<span>4a</span> Gruppenangebote &amp; Kooperationen</a>', '<span>4a</span> Group offerings &amp; collaborations</a>'),
     ('<span>4b</span> 1:1-Sessions</a>', '<span>4b</span> 1:1 sessions</a>'),
-    ('<span>→</span> Kontakt &amp; Kennenlerncall</a>',
-     '<span>→</span> Contact &amp; check-in call</a>'),
+    ('<span>05</span> Kontakt &amp; Check-in-Call</a>', '<span>05</span> Contact &amp; check-in call</a>'),
 
     # ── Hero ─────────────────────────────────────────────────────────────
     ('alt="Lilly vor zehn Jahren in einer Höhle: weißes Shirt, Haare hochgesteckt, vorsichtiges Lächeln."',
@@ -302,7 +301,7 @@ PAARE = [
     # ── Hilfe ────────────────────────────────────────────────────────────
 
     # ── Kontakt ──────────────────────────────────────────────────────────
-    ('<p class="marke">05 — Kontakt &amp; Kennenlerncall</p>',
+    ('<p class="marke">05 — Kontakt &amp; Check-in-Call</p>',
      '<p class="marke">05 — Contact &amp; check-in call</p>'),
     ('<p class="lese reveal kontakt-einleitung">Für Anfragen zu <strong>Offline-Sessions</strong>, <strong>Kooperationen</strong> und alle anderen <strong>Fragen</strong> kannst Du mir hier direkt eine Nachricht schicken.</p>',
      '<p class="lese reveal kontakt-einleitung">For <strong>in-person sessions</strong>, <strong>collaborations</strong> or any other <strong>questions</strong>, you can send me a message right here.</p>'),
