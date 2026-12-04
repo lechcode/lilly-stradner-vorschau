@@ -1488,3 +1488,102 @@ html,body{overflow-x:clip}
   .nav li.unter a{font-size:clamp(.88rem, min(2.15vh, 3.75vw), 1.2rem)}
   .nav li.nav-kontakt a{margin-top:0}
 }
+
+/* ── 04.12. (Lilly): Unterüberschriften 03a, 03b, 04a … größer und fetter ── */
+.box .marke,.offline-teil .marke,.gruppe-teaser .marke{
+  font-size:clamp(1.12rem,2.1vw,1.45rem); font-weight:700; letter-spacing:.1em; gap:1rem;
+}
+.box .marke::before,.offline-teil .marke::before,.gruppe-teaser .marke::before{width:2.4rem; height:3px}
+@media (max-width:600px){
+  .box .marke,.offline-teil .marke,.gruppe-teaser .marke{font-size:1.06rem; letter-spacing:.06em; gap:.7rem; text-wrap:pretty}
+  .box .marke::before,.offline-teil .marke::before,.gruppe-teaser .marke::before{width:1.3rem}
+}
+
+/* ── 04.12. (Lilly): mehr Bewegung beim Scrollen (Klassen kommen aus effekte.js) ── */
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal.eff-links{transform:translateX(-64px)}
+  .js .reveal.eff-rechts{transform:translateX(64px)}
+  .js .reveal.eff-links,.js .reveal.eff-rechts{transition:opacity .9s var(--ease), transform 1s var(--ease)}
+  .js .reveal.eff-tiefe{transform:scale(.8); filter:blur(6px); transition:opacity 1s var(--ease), transform 1.2s var(--ease), filter 1s var(--ease)}
+  .js .reveal.eff-wisch{opacity:1; transform:none; clip-path:inset(0 100% 0 0); transition:clip-path 1.2s var(--ease)}
+  .js .reveal.eff-wisch-rechts{opacity:1; transform:none; clip-path:inset(0 0 0 100%); transition:clip-path 1.2s var(--ease)}
+  .js .reveal.eff-hoch{transform:translateY(70px); transition:opacity .9s var(--ease), transform 1s var(--ease)}
+  .js .reveal.eff-liste{opacity:1; transform:none}
+  .js .reveal.eff-liste > li{opacity:0; transform:translateY(16px); transition:opacity .6s var(--ease), transform .6s var(--ease)}
+  .js .reveal.eff-liste.da > li{opacity:1; transform:none}
+  .js .reveal.eff-liste.da > li:nth-child(2){transition-delay:.1s}
+  .js .reveal.eff-liste.da > li:nth-child(3){transition-delay:.2s}
+  .js .reveal.eff-liste.da > li:nth-child(4){transition-delay:.3s}
+  .js .reveal.eff-liste.da > li:nth-child(5){transition-delay:.4s}
+  .js .reveal.eff-liste.da > li:nth-child(n+6){transition-delay:.5s}
+  .js .fenster-inhalt .reveal.eff-aufstieg{opacity:0 !important; transform:translateY(34px) !important; transition:opacity 1s var(--ease), transform 1.1s var(--ease)}
+  .js .fenster-inhalt .reveal.eff-aufstieg.da{opacity:1 !important; transform:none !important}
+  .js .reveal[class*="eff-"].da{opacity:1; transform:none; filter:none; clip-path:inset(0 0 0 0)}
+}
+
+/* ── 04.12. (Lilly): Stimmen (Texte in assets/stimmen-daten.js) ──────── */
+.stimmen-band{
+  position:relative; isolation:isolate; overflow:hidden; border-radius:18px;
+  margin:clamp(1.6rem,4vw,2.6rem) 0; padding:clamp(1.7rem,5vw,2.8rem) clamp(1rem,4vw,2.6rem) clamp(1.1rem,3vw,1.6rem);
+  background:#0F3F22; color:#fff; text-align:center;
+}
+.stimmen-bild{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2}
+.stimmen-band::before{content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(165deg, rgba(19,96,47,.80) 0%, rgba(13,62,32,.86) 55%, rgba(8,38,20,.93) 100%)}
+.stimmen-titel{font-family:var(--kopf); font-weight:400; font-size:clamp(1.45rem,3.6vw,2.1rem); line-height:1.2; color:#fff; margin:0 0 clamp(1rem,3vw,1.5rem); text-wrap:balance}
+.stimmen-kicker{display:block; font:600 .74rem/1.3 var(--leib); letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:.5rem}
+.stimmen-spur{display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scrollbar-width:none; overscroll-behavior-x:contain; border-radius:8px}
+.stimmen-spur::-webkit-scrollbar{display:none}
+.stimmen-spur:focus-visible{outline:2px solid var(--gold); outline-offset:4px}
+.stimme{flex:0 0 100%; min-width:0; scroll-snap-align:start; margin:0; padding:0 clamp(.2rem,2vw,1.5rem); display:flex; flex-direction:column; align-items:center; justify-content:center}
+.stimme-text{margin:0; position:relative}
+.stimme-text::before{content:"“"; display:block; font:400 3.4rem/1 var(--kopf); color:var(--gold); opacity:.85; height:1.6rem; margin-bottom:.3rem}
+.stimme-text p{font-family:var(--leib); font-style:italic; font-size:clamp(1.08rem,2.3vw,1.32rem); line-height:1.6; color:#fff; max-width:40rem; margin:0 auto; text-wrap:pretty}
+.stimme:not(.offen) .stimme-text p{display:-webkit-box; -webkit-line-clamp:5; line-clamp:5; -webkit-box-orient:vertical; overflow:hidden}
+.stimme-zeile{margin-top:.9rem; font-size:.8rem; letter-spacing:.06em; color:rgba(255,255,255,.8)}
+.stimme-hinweis{display:block; margin-top:.25rem; font-size:.74rem; font-style:italic; letter-spacing:0; color:rgba(255,255,255,.66)}
+.stimme-mehr{display:none}
+.stimme.lang .stimme-mehr{display:inline-flex; align-items:center; gap:.4rem; min-height:44px; margin-top:.2rem; padding:.4rem .8rem; background:none; border:0; color:var(--gold); font:600 .85rem/1 var(--leib); letter-spacing:.04em; cursor:pointer}
+.stimme-mehr svg{width:14px; height:14px; transform:rotate(90deg); transition:transform .35s var(--ease)}
+.stimme.offen .stimme-mehr svg{transform:rotate(-90deg)}
+.stimmen-steuer{display:flex; justify-content:center; align-items:center; gap:.6rem; margin-top:.8rem}
+.stimmen-pfeil{width:44px; height:44px; border-radius:50%; border:0; background:rgba(255,255,255,.14); color:#fff; display:grid; place-items:center; cursor:pointer; transition:background .25s}
+.stimmen-pfeil:hover{background:rgba(255,255,255,.26)}
+.stimmen-pfeil svg{width:18px; height:18px}
+.stimmen-pfeil.vor svg{transform:scaleX(-1)}
+.stimmen-punkte{display:flex; flex-wrap:wrap; justify-content:center}
+.stimmen-punkt{width:22px; height:32px; border:0; padding:0; background:none; display:grid; place-items:center; cursor:pointer}
+.stimmen-punkt::before{content:""; width:7px; height:7px; border-radius:4px; background:rgba(255,255,255,.42); transition:width .3s var(--ease), background .3s}
+.stimmen-punkt[aria-current="true"]::before{width:18px; background:var(--gold)}
+.stimmen-pfeil:focus-visible,.stimmen-punkt:focus-visible,.stimme-mehr:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+/* Startseite: Band unter dem Text, über dem Pfeil */
+.hero .stimmen-band{margin:clamp(1.4rem,4vh,2.4rem) 0 clamp(1rem,3vh,1.6rem)}
+@media (min-width:900px) and (max-width:1023.98px){
+  .hero-gitter{grid-template-areas:". bilder" "titel bilder" "skala bilder" "kern bilder" "absatz bilder" "zeile bilder" "wege bilder" ". bilder" "stimmen stimmen"}
+  .hero .stimmen-band{grid-area:stimmen}
+}
+@media (min-width:1024px){
+  .hero-gitter{grid-template-rows:repeat(7, auto); grid-template-areas:"title title" "photos skala" "quote quote" "text text" "zeile zeile" "stimmen stimmen" "cta cta"}
+  .hero .stimmen-band{grid-area:stimmen; justify-self:center; width:min(100% - var(--rand-r), 54rem); margin-right:var(--rand-r)}
+}
+/* in der 1:1-Box und im Gruppen-Teaser: etwas Luft */
+.box .stimmen-band,.gruppe-teaser .stimmen-band{margin:clamp(1.8rem,4vw,2.6rem) 0}
+
+/* Laufband (Community) */
+.laufband-rahmen{margin:clamp(1.6rem,4vw,2.4rem) 0; padding:clamp(1.4rem,4vw,2rem) 0 clamp(1.2rem,3vw,1.6rem); border-radius:18px; background:linear-gradient(165deg,#13602F,#0B3A1D); color:#fff; text-align:center; overflow:hidden}
+.laufband-rahmen .stimmen-titel{margin-bottom:1.1rem; padding:0 1rem}
+.laufband{overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.laufband-bahn{display:flex; width:max-content}
+.laufband-reihe{display:flex; align-items:flex-start; gap:.9rem; padding:0 .9rem 0 0; margin:0; list-style:none}
+.laufband-stimme{flex:0 0 auto; width:min(17rem, 72vw); padding:1rem 1.1rem; border-radius:12px; background:rgba(255,255,255,.09); text-align:left; display:flex; flex-direction:column; justify-content:space-between}
+.laufband-stimme q{font-family:var(--leib); font-style:italic; font-size:1rem; line-height:1.5; color:#fff}
+.laufband-zeile{display:block; margin-top:.6rem; font-size:.74rem; letter-spacing:.05em; color:rgba(255,255,255,.72)}
+@keyframes laufen{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:no-preference){
+  .laufband-bahn{animation:laufen 90s linear infinite}
+  .laufband:hover .laufband-bahn,.laufband:focus-within .laufband-bahn{animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){
+  .laufband{overflow-x:auto; -webkit-mask-image:none; mask-image:none}
+  .laufband-reihe{padding-left:.9rem}
+}
