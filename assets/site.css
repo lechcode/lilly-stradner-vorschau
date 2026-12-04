@@ -1586,3 +1586,11 @@ html,body{overflow-x:clip}
 
 /* Stimmen-Bänder nicht breiter als die Lesespalte, mittig */
 .stimmen-band{max-width:56rem; margin-left:auto; margin-right:auto}
+
+/* ── 04.12. (Lilly): Skala ohne Zitat, beginnt mit der Frage ── */
+.skala .skala-frage{margin-top:.4rem; margin-bottom:.5rem !important}
+.hero .skala{padding-top:.4rem}
+/* Zahlen in derselben Schrift wie „0 = gar nicht · 10 = zu 100 %“, gleich hohe Ziffern */
+.skala-zahl,.skala-legende{font-family:var(--leib); font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1, "tnum" 1}
+.skala-zahl{font-weight:500; font-size:.9rem}
+@media (max-width:600px){ .skala-zahl{font-size:.95rem} }
