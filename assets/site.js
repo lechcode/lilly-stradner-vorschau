@@ -551,7 +551,7 @@
   zahlen.forEach(function(z){ z.addEventListener('click', function(){ setzen(z.dataset.zahl); regler.focus(); }); });
   knopf.addEventListener('click', function(){
     anhalten();
-    var w = +regler.value, bereich = w >= 9 ? 'hoch' : (w >= 4 ? 'mitte' : 'tief');
+    var w = +regler.value, bereich = w >= 9 ? 'hoch' : (w >= 7 ? 'gut' : (w >= 4 ? 'mitte' : 'tief'));   /* 04.12.: vier Stufen */
     teile.forEach(function(t){ t.hidden = t.dataset.bereich !== bereich; });
     skala.classList.add('beantwortet');
   });
