@@ -1539,7 +1539,8 @@ html,body{overflow-x:clip}
 .stimme-text{margin:0; position:relative}
 .stimme-text::before{content:"“"; display:block; font:400 3.4rem/1 var(--kopf); color:var(--gold); opacity:.85; height:1.6rem; margin-bottom:.3rem}
 .stimme-text p{font-family:var(--leib); font-style:italic; font-size:clamp(1.08rem,2.3vw,1.32rem); line-height:1.6; color:#fff; max-width:40rem; margin:0 auto; text-wrap:pretty}
-.stimme:not(.offen) .stimme-text p{display:-webkit-box; -webkit-line-clamp:5; line-clamp:5; -webkit-box-orient:vertical; overflow:hidden}
+.stimme.hat-vorschau:not(.offen) .stimme-voll,.stimme.hat-vorschau.offen .stimme-kurz{display:none}
+.stimme:not(.offen):not(.hat-vorschau) .stimme-voll{display:-webkit-box; -webkit-line-clamp:6; line-clamp:6; -webkit-box-orient:vertical; overflow:hidden}
 .stimme-zeile{margin-top:.9rem; font-size:.8rem; letter-spacing:.06em; color:rgba(255,255,255,.8)}
 .stimme-hinweis{display:block; margin-top:.25rem; font-size:.74rem; font-style:italic; letter-spacing:0; color:rgba(255,255,255,.66)}
 .stimme-mehr{display:none}
@@ -1547,8 +1548,9 @@ html,body{overflow-x:clip}
 .stimme-mehr svg{width:14px; height:14px; transform:rotate(90deg); transition:transform .35s var(--ease)}
 .stimme.offen .stimme-mehr svg{transform:rotate(-90deg)}
 .stimmen-steuer{display:flex; justify-content:center; align-items:center; gap:.6rem; margin-top:.8rem}
-.stimmen-pfeil{width:44px; height:44px; border-radius:50%; border:0; background:rgba(255,255,255,.14); color:#fff; display:grid; place-items:center; cursor:pointer; transition:background .25s}
-.stimmen-pfeil:hover{background:rgba(255,255,255,.26)}
+/* Pfeile ruhig und in Gold (Lilly 04.12.) */
+.stimmen-pfeil{width:44px; height:44px; border-radius:50%; border:1px solid rgba(201,163,91,.65); background:transparent; color:var(--gold); display:grid; place-items:center; cursor:pointer; transition:background .25s, border-color .25s}
+.stimmen-pfeil:hover{background:rgba(201,163,91,.16); border-color:var(--gold)}
 .stimmen-pfeil svg{width:18px; height:18px}
 .stimmen-pfeil.vor svg{transform:scaleX(-1)}
 .stimmen-punkte{display:flex; flex-wrap:wrap; justify-content:center}
@@ -1569,21 +1571,18 @@ html,body{overflow-x:clip}
 /* in der 1:1-Box und im Gruppen-Teaser: etwas Luft */
 .box .stimmen-band,.gruppe-teaser .stimmen-band{margin:clamp(1.8rem,4vw,2.6rem) 0}
 
-/* Laufband (Community) */
-.laufband-rahmen{margin:clamp(1.6rem,4vw,2.4rem) 0; padding:clamp(1.4rem,4vw,2rem) 0 clamp(1.2rem,3vw,1.6rem); border-radius:18px; background:linear-gradient(165deg,#13602F,#0B3A1D); color:#fff; text-align:center; overflow:hidden}
+/* Laufband (Community und 04a): Foto + Grün wie die Stimmen-Bänder, Steuerung darunter */
+.stimmen-band.laufband-rahmen{padding:clamp(1.5rem,4vw,2.2rem) 0 clamp(1rem,3vw,1.4rem)}
 .laufband-rahmen .stimmen-titel{margin-bottom:1.1rem; padding:0 1rem}
-.laufband{overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.laufband-bahn{display:flex; width:max-content}
-.laufband-reihe{display:flex; align-items:flex-start; gap:.9rem; padding:0 .9rem 0 0; margin:0; list-style:none}
-.laufband-stimme{flex:0 0 auto; width:min(17rem, 72vw); padding:1rem 1.1rem; border-radius:12px; background:rgba(255,255,255,.09); text-align:left; display:flex; flex-direction:column; justify-content:space-between}
-.laufband-stimme q{font-family:var(--leib); font-style:italic; font-size:1rem; line-height:1.5; color:#fff}
-.laufband-zeile{display:block; margin-top:.6rem; font-size:.74rem; letter-spacing:.05em; color:rgba(255,255,255,.72)}
-@keyframes laufen{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:no-preference){
-  .laufband-bahn{animation:laufen 90s linear infinite}
-  .laufband:hover .laufband-bahn,.laufband:focus-within .laufband-bahn{animation-play-state:paused}
-}
-@media (prefers-reduced-motion:reduce){
-  .laufband{overflow-x:auto; -webkit-mask-image:none; mask-image:none}
-  .laufband-reihe{padding-left:.9rem}
-}
+.laufband{overflow:hidden; touch-action:pan-y; cursor:grab; user-select:none; -webkit-user-select:none; -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.laufband:active{cursor:grabbing}
+.laufband-bahn{display:flex; width:max-content; will-change:transform}
+.laufband-reihe{display:flex; align-items:center; column-gap:.9rem; padding:0 .9rem 0 0; margin:0; list-style:none}
+.laufband-stimme{flex:0 0 auto; width:min(17rem, 72vw); padding:1rem 1.1rem; border-radius:12px; background:rgba(255,255,255,.1); text-align:left}
+.laufband-text{margin:0; font-family:var(--leib); font-style:italic; font-size:1rem; line-height:1.5; color:#fff}
+.laufband-zeile{display:block; margin-top:.6rem; font-size:.74rem; letter-spacing:.05em; color:rgba(255,255,255,.75)}
+.laufband-steuer{margin-top:1rem}
+.laufband-fuss{margin:.6rem 1rem 0; font-size:.72rem; font-style:italic; color:rgba(255,255,255,.66)}
+
+/* Stimmen-Bänder nicht breiter als die Lesespalte, mittig */
+.stimmen-band{max-width:56rem; margin-left:auto; margin-right:auto}

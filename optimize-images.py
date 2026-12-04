@@ -14,6 +14,7 @@ Freisteller (rembg, u2net_human_seg) liegen als PNG mit Alpha in material/freist
 
 Aufruf:  python3 optimize-images.py
          python3 optimize-images.py --nur-buecher   (nur die Menue-Buecher)
+         python3 optimize-images.py --nur-sessions  (nur die Session-Fotos)
 """
 from pathlib import Path
 from PIL import Image, ImageOps, ImageEnhance
@@ -265,11 +266,44 @@ def main():
     print(f"\n{len(list(ZIEL.iterdir()))} Dateien · {gesamt/1024:.0f} KB gesamt")
 
 
+# ── 04.12. (Lilly): Session-Fotos aus material/fotos-website/ ────────────
+# Handy-Screenshots haben schwarze Balken oben/unten, die werden abgeschnitten.
+# name: (datei, breiten, verhaeltnis|None, mitte_y)
+#   verhaeltnis None = ganzes Foto (Hintergrund hinter den Stimmen, object-fit:cover)
+SESSIONS_ORDNER = MATERIAL / "fotos-website"
+SESSIONS = {
+    "session-saal":    ("IMG_3106.PNG", [700, 1320], (2, 1), 0.50),   # 04a großes Bild
+    "session-pavillon":("IMG_3094.PNG", [700, 1320], None, 0.5),      # Stimmen Breathwork
+    "session-lichter": ("IMG_2746.PNG", [700, 1320], None, 0.5),      # Stimmen 1:1 vor Ort
+    "session-matten":  ("IMG_2640.jpg", [700, 1320], None, 0.5),      # Stimmen Female Rage
+    "session-zelt":    ("IMG_3077.jpg", [700, 1320], None, 0.5),      # Laufband 04a
+    "session-berge":   ("IMG_3088.PNG", [700, 1320], None, 0.5),      # Stimmen Retreat
+    "session-natur":   ("IMG_4219.PNG", [700, 1320], None, 0.5),      # Laufband Community
+}
+
+
+def sessions():
+    print("Session-Fotos:")
+    for name, (datei, breiten, verh, mitte) in SESSIONS.items():
+        im = ImageOps.exif_transpose(Image.open(SESSIONS_ORDNER / datei)).convert("RGB")
+        im = im.crop(im.convert("L").point(lambda v: 255 if v > 22 else 0).getbbox())
+        if verh:
+            b, h = im.size
+            nh = int(b * verh[1] / verh[0])
+            oben = int(min(max(mitte * h - nh / 2, 0), h - nh))
+            im = im.crop((0, oben, b, oben + nh))
+        # Hintergründe liegen unter Grün, da fällt stärkere Kompression nicht auf
+        schreiben(im, name, breiten, guete=(72, 76) if verh else (58, 60))
+
+
 if __name__ == "__main__":
     import sys
     if "--nur-buecher" in sys.argv:        # python3 optimize-images.py --nur-buecher
         buecher()
+    elif "--nur-sessions" in sys.argv:     # python3 optimize-images.py --nur-sessions
+        sessions()
     else:
         main()
         print("Buecher:")
         buecher()
+        sessions()

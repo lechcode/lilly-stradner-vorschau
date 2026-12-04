@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-04a">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-04a">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-04a">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-04b">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-04b">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-04b">
 </head>
 <body>
 
@@ -157,7 +157,7 @@
     <!-- Großer Website-Check: interaktive Skala. Die Zahl wird nirgends gespeichert oder gesendet. -->
     <div class="skala" id="skala" role="group" aria-labelledby="skala-frage">
       <p class="skala-zitat">“I know I’m good enough. So why don’t I feel it?”</p>
-      <p class="skala-kennst">Sound familiar?</p>
+      <p class="skala-kennst">Sounds familiar?</p>
       <p class="skala-frage" id="skala-frage">Be honest: how much do you like yourself right now?</p>
       <p class="skala-legende" id="skala-legende">0 = not at all · 10 = 100&nbsp;%</p>
       <div class="skala-regler">
@@ -178,7 +178,12 @@
     <!-- Runde 2: ohne Strich davor, „&" statt Punkt, am Handy in EINER Zeile. -->
     <p class="zeile">Trauma-informed somatic process facilitation &amp; breathwork</p>
 
-        <div class="hero-wege">
+    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (start) -->
+    <div class="stimmen-band reveal eff-hoch" data-ort="start">
+      <img class="stimmen-bild" src="assets/img/fenster-see-1100.jpg" srcset="assets/img/fenster-see-700.jpg 700w, assets/img/fenster-see-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+      <div class="stimmen" data-stimmen="start" data-auto></div>
+    </div>
+    <div class="hero-wege">
       <a class="weiter-runter" href="#ueber-mich" aria-label="Continue to About me"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
@@ -494,6 +499,11 @@
       <p>We often know so much already. But <strong>the transformation happens when we learn to actually live it in the present moment.</strong><br>Of course we bring along our beautiful mind on the journey as well, just like anything beyond words, if you’re open to it.</p>
     </div>
 
+    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (arbeit) -->
+    <div class="stimmen-band reveal eff-hoch" data-ort="arbeit">
+      <img class="stimmen-bild" src="assets/img/atem-1160.jpg" srcset="assets/img/atem-580.jpg 580w, assets/img/atem-1160.jpg 1160w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+      <div class="stimmen" data-stimmen="arbeit"></div>
+    </div>
     <!-- Lillys Text vom 19.11. Bleibt zugeklappt, wer mag, klickt drauf. -->
     <div class="falten reveal" id="nerds">
       <details class="falte">
@@ -653,7 +663,12 @@
       <p class="gross">What I ask of myself is to <strong>create a space with you where you feel truly seen</strong> and where absolutely everything is allowed to be there. This is often where a big part of the transformation begins.</p>
     </div>
 
-        <!-- Kennenlern-Ablauf (Baustein, siehe gen-en.py) -->
+    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (einszueins) -->
+    <div class="stimmen-band reveal eff-hoch" data-ort="einszueins">
+      <img class="stimmen-bild" src="assets/img/fenster-kerze-1100.jpg" srcset="assets/img/fenster-kerze-700.jpg 700w, assets/img/fenster-kerze-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+      <div class="stimmen" data-stimmen="einszueins"></div>
+    </div>
+    <!-- Kennenlern-Ablauf (Baustein, siehe gen-en.py) -->
     <div class="kennenlernen-block karte reveal">
       <!--baustein:kennenlernen-->
       <h3>Let’s get to know each other</h3>
@@ -678,6 +693,10 @@
       <p class="teaser-unterzeile">My online group journey (embodied, imperfect). So far only in German.</p>
       <p>13 weeks online in a small, intimate group. Step by step through the body, from the roots upwards, with somatic work and breathwork. Every week there are impulses and practices for your everyday life, a live session and a group to share with.<br>
         <span class="teaser-betont">You don’t have to walk this path alone. Safety grows in connection.</span></p>
+      <div class="stimmen-band reveal eff-hoch" data-ort="gruppe">
+        <img class="stimmen-bild" src="assets/img/fenster-zuhause-1100.jpg" srcset="assets/img/fenster-zuhause-700.jpg 700w, assets/img/fenster-zuhause-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+        <div class="stimmen" data-stimmen="gruppe"></div>
+      </div>
       <p>Right now this journey only exists in German. If you feel drawn to it, join the waitlist. As soon as there is an English round, you will be part of it from the very beginning and the first to hear about it.</p>
       <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="english-offers.html?auswahl=i-gruppe">Join the waitlist
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -704,6 +723,10 @@
       <h3>My online community</h3>
       <p class="teaser-unterzeile">So far only in German.</p>
       <p>A free space on WhatsApp where we meet and stay with the work together. Depending on interest, online breathwork and somatics sessions with optional sharings grow out of it, and you can help shape it from the very beginning.</p>
+      <div class="stimmen-band laufband-rahmen reveal eff-hoch">
+        <img class="stimmen-bild" src="assets/img/session-natur-1320.webp" srcset="assets/img/session-natur-700.webp 700w, assets/img/session-natur-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+        <div class="laufband" data-stimmen="laufband"></div>
+      </div>
       <p>Right now the community only exists in German. If this speaks to you, put your name on the list. As soon as there is an English version, you will be there from the start and the first to know.</p>
       <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="english-offers.html?auswahl=i-community">Put me on the list
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -738,9 +761,14 @@
       </div>
     </div>
 
+    <div class="stimmen-band reveal eff-hoch" data-ort="breathwork">
+      <img class="stimmen-bild" src="assets/img/session-pavillon-1320.webp" srcset="assets/img/session-pavillon-700.webp 700w, assets/img/session-pavillon-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+      <div class="stimmen" data-stimmen="breathwork" data-auto></div>
+    </div>
+
     <div class="offline-teil reveal" id="gruppenangebote">
       <p class="marke">04a · Group offerings &amp; collaborations</p>
-        <figure class="box-bild breit"><img src="assets/img/gruppe-shala-1400.jpg" srcset="assets/img/gruppe-shala-700.jpg 700w, assets/img/gruppe-shala-1400.jpg 1400w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Many people sitting on mats in a large, bright hall."></figure>
+        <figure class="box-bild breit"><img src="assets/img/session-saal-1320.jpg" srcset="assets/img/session-saal-700.jpg 700w, assets/img/session-saal-1320.jpg 1320w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Lilly in a yellow coat leading a session in a bright hall, participants sitting on mats."></figure>
       <div class="lese">
         <p>These are the sessions and workshops I hold for groups.</p>
         <ul class="formate">
@@ -753,6 +781,10 @@
           <li><details class="format"><summary><span class="format-name">Women’s circles</span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Spaces just for women* can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure magic.</p><p class="format-text">I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no competition.</p><p class="format-text flinta">Open to all women and FLINTA*.</p></details></li>
         </ul>
         <p>All my sessions and workshops have a ceremonial character, can be <strong>tailored to you</strong> and are held in German or English.</p>
+        <div class="stimmen-band reveal eff-hoch" data-ort="rage">
+          <img class="stimmen-bild" src="assets/img/session-matten-1320.webp" srcset="assets/img/session-matten-700.webp 700w, assets/img/session-matten-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+          <div class="stimmen" data-stimmen="rage"></div>
+        </div>
         <details class="format ethik"><summary><span class="format-name">My ethics</span><span class="format-pfeil" aria-hidden="true"></span></summary>
           <ul class="ethik-liste">
             <li>All my sessions are held in a <strong>trauma-informed</strong> way.</li>
@@ -770,6 +802,10 @@
         <p><a class="knopf" href="#kontakt" data-thema="Group session / collaboration">Get in touch
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
+        <div class="stimmen-band laufband-rahmen reveal eff-hoch">
+          <img class="stimmen-bild" src="assets/img/session-zelt-1320.webp" srcset="assets/img/session-zelt-700.webp 700w, assets/img/session-zelt-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+          <div class="laufband" data-stimmen="laufband"></div>
+        </div>
       </div>
     </div>
 
@@ -781,6 +817,10 @@
         <p>With my method Spirit of Body and Breath as the frame, I hold a <strong>powerful, safe space</strong> for you in person, where you can meet yourself, your body and your themes deeply.</p>
         <p>In person I can also support your process through <strong>touch and physical guidance</strong>, of course only ever with your consent. With both somatic work and breathwork, we can move so much in person.</p>
         <p>You <strong>always stay in control</strong> and decide on boundaries and pace.</p>
+        <div class="stimmen-band reveal eff-hoch" data-ort="vorort">
+          <img class="stimmen-bild" src="assets/img/session-lichter-1320.webp" srcset="assets/img/session-lichter-700.webp 700w, assets/img/session-lichter-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+          <div class="stimmen" data-stimmen="vorort"></div>
+        </div>
         <p>If you’re interested, just send me a request and we’ll figure out together when, how and where we can make it happen.</p>
         <p><a class="knopf" href="#kontakt" data-thema="1:1 session">Request
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -800,6 +840,10 @@
         <p>Connecting in person and really feeling each other in presence is something else entirely. That is why I am planning to host a retreat.</p>
         <p>For me, a retreat is not just wellness. Of course there is time to relax, slow down, feel and simply be. And at the same time we do the work together, in connection. A space we hold together in person is incredibly powerful.</p>
         <p>So far the retreat is planned in German. Maybe there will be an English one too. If you would love to join an English retreat, let me know. You will be the first to hear about it and can help decide on time and place.</p>
+        <div class="stimmen-band reveal eff-hoch" data-ort="retreat">
+          <img class="stimmen-bild" src="assets/img/session-berge-1320.webp" srcset="assets/img/session-berge-700.webp 700w, assets/img/session-berge-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+          <div class="stimmen" data-stimmen="retreat"></div>
+        </div>
         <p><a class="knopf" href="english-offers.html?auswahl=i-retreat">I am interested
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
@@ -934,9 +978,9 @@
   </div>
 </footer>
 
-<script src="assets/stimmen-daten.js?v=2026-12-04a" defer></script>
-<script src="assets/effekte.js?v=2026-12-04a" defer></script>
-<script src="assets/stimmen.js?v=2026-12-04a" defer></script>
-<script src="assets/site.js?v=2026-12-04a" defer></script>
+<script src="assets/stimmen-daten.js?v=2026-12-04b" defer></script>
+<script src="assets/effekte.js?v=2026-12-04b" defer></script>
+<script src="assets/stimmen.js?v=2026-12-04b" defer></script>
+<script src="assets/site.js?v=2026-12-04b" defer></script>
 </body>
 </html>
