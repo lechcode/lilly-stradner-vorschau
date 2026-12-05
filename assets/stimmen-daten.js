@@ -190,7 +190,7 @@
     }
   };
 
-  /* 04a Reiter „Feedback“ (05.12.): Stimmen aus Sessions gemischt, läuft von selbst.
+  /* 04a unter dem Anfrage-Knopf (05.12.): Stimmen aus Sessions gemischt, läuft von selbst.
      Breathwork und Female Rage von oben, dazu kurze Sätze aus dem Laufband.
      Bei den kurzen Sätzen kommt auf Englisch der Übersetzungshinweis in die Unterschrift. */
   var B = window.STIMMEN.breathwork.liste, R = window.STIMMEN.rage.liste;

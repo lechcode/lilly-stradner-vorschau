@@ -1606,7 +1606,4 @@ html,body{overflow-x:clip}
   .js .reveal[class*="eff-"].da{opacity:1; transform:none; filter:none; clip-path:inset(0 0 0 0)}
 }
 
-/* 05.12. (Lilly): Reiter „Feedback“ direkt unter „Meine Ethik“, darin die Stimmen */
-.format.ethik + .format.feedback{margin-top:-1rem}
-.format.feedback .stimmen-band{margin:.2rem .7rem .8rem; border-radius:12px}
 @media (max-width:480px){ .stimmen-punkt{width:17px} .stimmen-steuer{gap:.35rem} }
