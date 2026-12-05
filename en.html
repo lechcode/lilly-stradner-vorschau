@@ -32,9 +32,9 @@
 <link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-04d">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-04d">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-04d">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-05a">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-05a">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-05a">
 </head>
 <body>
 
@@ -179,7 +179,7 @@
 
     <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (start) -->
     <div class="stimmen-band reveal eff-hoch" data-ort="start">
-      <img class="stimmen-bild" src="assets/img/fenster-see-1100.jpg" srcset="assets/img/fenster-see-700.jpg 700w, assets/img/fenster-see-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+      <img class="stimmen-bild" style="object-position:50% 40%" src="assets/img/session-saal-hoch-1320.webp" srcset="assets/img/session-saal-hoch-700.webp 700w, assets/img/session-saal-hoch-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
       <div class="stimmen" data-stimmen="start" data-auto></div>
     </div>
     <div class="hero-wege">
@@ -760,14 +760,9 @@
       </div>
     </div>
 
-    <div class="stimmen-band reveal eff-hoch" data-ort="breathwork">
-      <img class="stimmen-bild" src="assets/img/session-pavillon-1320.webp" srcset="assets/img/session-pavillon-700.webp 700w, assets/img/session-pavillon-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-      <div class="stimmen" data-stimmen="breathwork" data-auto></div>
-    </div>
-
     <div class="offline-teil reveal" id="gruppenangebote">
       <p class="marke">04a · Group offerings &amp; collaborations</p>
-        <figure class="box-bild breit"><img src="assets/img/session-saal-1320.jpg" srcset="assets/img/session-saal-700.jpg 700w, assets/img/session-saal-1320.jpg 1320w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Lilly in a yellow coat leading a session in a bright hall, participants sitting on mats."></figure>
+        <figure class="box-bild breit"><img src="assets/img/gruppe-shala-1400.jpg" srcset="assets/img/gruppe-shala-700.jpg 700w, assets/img/gruppe-shala-1400.jpg 1400w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Many people sitting on mats in a large, bright hall."></figure>
       <div class="lese">
         <p>These are the sessions and workshops I hold for groups.</p>
         <ul class="formate">
@@ -780,10 +775,6 @@
           <li><details class="format"><summary><span class="format-name">Women’s circles</span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Spaces just for women* can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure magic.</p><p class="format-text">I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no competition.</p><p class="format-text flinta">Open to all women and FLINTA*.</p></details></li>
         </ul>
         <p>All my sessions and workshops have a ceremonial character, can be <strong>tailored to you</strong> and are held in German or English.</p>
-        <div class="stimmen-band reveal eff-hoch" data-ort="rage">
-          <img class="stimmen-bild" src="assets/img/session-matten-1320.webp" srcset="assets/img/session-matten-700.webp 700w, assets/img/session-matten-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="rage"></div>
-        </div>
         <details class="format ethik"><summary><span class="format-name">My ethics</span><span class="format-pfeil" aria-hidden="true"></span></summary>
           <ul class="ethik-liste">
             <li>All my sessions are held in a <strong>trauma-informed</strong> way.</li>
@@ -798,13 +789,15 @@
             <li>I never film without agreement and consent, and never close up during intimate and vulnerable moments.</li>
           </ul>
         </details>
+        <details class="format ethik feedback"><summary><span class="format-name">Feedback</span><span class="format-pfeil" aria-hidden="true"></span></summary>
+          <div class="stimmen-band" data-ort="sessions">
+            <img class="stimmen-bild" src="assets/img/session-pavillon-1320.webp" srcset="assets/img/session-pavillon-700.webp 700w, assets/img/session-pavillon-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
+            <div class="stimmen" data-stimmen="sessions" data-auto></div>
+          </div>
+        </details>
         <p><a class="knopf" href="#kontakt" data-thema="Group session / collaboration">Get in touch
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a></p>
-        <div class="stimmen-band laufband-rahmen reveal eff-hoch">
-          <img class="stimmen-bild" src="assets/img/session-zelt-1320.webp" srcset="assets/img/session-zelt-700.webp 700w, assets/img/session-zelt-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="laufband" data-stimmen="laufband"></div>
-        </div>
       </div>
     </div>
 
@@ -977,9 +970,9 @@
   </div>
 </footer>
 
-<script src="assets/stimmen-daten.js?v=2026-12-04d" defer></script>
-<script src="assets/effekte.js?v=2026-12-04d" defer></script>
-<script src="assets/stimmen.js?v=2026-12-04d" defer></script>
-<script src="assets/site.js?v=2026-12-04d" defer></script>
+<script src="assets/stimmen-daten.js?v=2026-12-05a" defer></script>
+<script src="assets/effekte.js?v=2026-12-05a" defer></script>
+<script src="assets/stimmen.js?v=2026-12-05a" defer></script>
+<script src="assets/site.js?v=2026-12-05a" defer></script>
 </body>
 </html>

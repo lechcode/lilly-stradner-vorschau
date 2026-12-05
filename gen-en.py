@@ -83,7 +83,7 @@ ALLE = [
     ('alt="Lilly steht in einem großen Festivalzelt vor vielen Menschen, die auf Matten liegen."', 'alt="Lilly standing in a large festival tent in front of many people lying on mats."'),
     ('alt="Lilly in einer Yogahaltung in einem hellen Raum vor großen Fenstern."', 'alt="Lilly in a yoga pose in a bright room in front of large windows."'),
     ('alt="Laptop mit einer Online-Gruppensession, viele Teilnehmende in kleinen Kacheln."', 'alt="Laptop showing an online group session with many participants in small tiles."'),
-    ('alt="Lilly im gelben Mantel leitet eine Session in einem hellen Saal, Teilnehmende sitzen auf Matten."', 'alt="Lilly in a yellow coat leading a session in a bright hall, participants sitting on mats."'),
+    ('alt="Viele Menschen sitzen auf Matten in einer großen, hellen Halle."', 'alt="Many people sitting on mats in a large, bright hall."'),
     ('alt="Lilly begleitet eine Person, die auf einer Matte liegt, mit ihren Händen."', 'alt="Lilly supporting a person lying on a mat with her hands."'),
     ('alt="Füße im Kreis um eine Mitte aus Kerzen am Boden."', 'alt="Feet in a circle around a centre of candles on the floor."'),
     ('alt="Hände halten Tassen mit Kakao im Kreis, in lila Licht."', 'alt="Hands holding cups of cacao in a circle, in purple light."'),

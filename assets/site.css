@@ -1594,3 +1594,19 @@ html,body{overflow-x:clip}
 .skala-zahl,.skala-legende{font-family:var(--leib); font-variant-numeric:lining-nums tabular-nums; font-feature-settings:"lnum" 1, "tnum" 1}
 .skala-zahl{font-weight:500; font-size:.9rem}
 @media (max-width:600px){ .skala-zahl{font-size:.95rem} }
+
+/* ── 05.12. (Lilly): noch mehr Bewegung. Kästen fliegen deutlich von der
+   Seite herein, Diagramme fliegen herein und wachsen dabei. ── */
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal.eff-links{transform:translateX(calc(-1 * clamp(90px, 22vw, 240px))) rotate(-1.5deg)}
+  .js .reveal.eff-rechts{transform:translateX(clamp(90px, 22vw, 240px)) rotate(1.5deg)}
+  .js .reveal.eff-links,.js .reveal.eff-rechts{transition:opacity .9s var(--ease), transform 1.15s cubic-bezier(.2,.9,.25,1.05)}
+  .js .reveal.eff-tiefe{transform:translateX(clamp(110px, 26vw, 300px)) scale(.7) rotate(8deg); filter:none;
+    transition:opacity .9s var(--ease), transform 1.3s cubic-bezier(.2,.9,.25,1.05)}
+  .js .reveal[class*="eff-"].da{opacity:1; transform:none; filter:none; clip-path:inset(0 0 0 0)}
+}
+
+/* 05.12. (Lilly): Reiter „Feedback“ direkt unter „Meine Ethik“, darin die Stimmen */
+.format.ethik + .format.feedback{margin-top:-1rem}
+.format.feedback .stimmen-band{margin:.2rem .7rem .8rem; border-radius:12px}
+@media (max-width:480px){ .stimmen-punkt{width:17px} .stimmen-steuer{gap:.35rem} }

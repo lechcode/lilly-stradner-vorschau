@@ -273,6 +273,7 @@ def main():
 SESSIONS_ORDNER = MATERIAL / "fotos-website"
 SESSIONS = {
     "session-saal":    ("IMG_3106.PNG", [700, 1320], (2, 1), 0.50),   # 04a großes Bild
+    "session-saal-hoch":("IMG_3106.PNG", [700, 1320], None, 0.5),      # Stimmen Startseite (05.12.)
     "session-pavillon":("IMG_3094.PNG", [700, 1320], None, 0.5),      # Stimmen Breathwork
     "session-lichter": ("IMG_2746.PNG", [700, 1320], None, 0.5),      # Stimmen 1:1 vor Ort
     "session-matten":  ("IMG_2640.jpg", [700, 1320], None, 0.5),      # Stimmen Female Rage

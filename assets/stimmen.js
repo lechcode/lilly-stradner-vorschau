@@ -16,7 +16,7 @@
     ? { kicker:'Voices', mehr:'read more', weniger:'show less', zurueck:'Previous voice', vor:'Next voice', stimme:'Voice', von:' of ', karussell:'carousel', a:'“', z:'”' }
     : { kicker:'Stimmen', mehr:'mehr lesen', weniger:'weniger', zurueck:'Vorherige Stimme', vor:'Nächste Stimme', stimme:'Stimme', von:' von ', karussell:'Karussell', a:'„', z:'“' };
   var ruhig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var TAKT = 7000;   /* so lange bleibt eine Stimme im Karussell stehen (ms) */
+  var TAKT = 6000;   /* so lange bleibt eine Stimme im Karussell stehen (ms) */
   var TEMPO = 26;    /* Laufband: Pixel pro Sekunde */
 
   function el(tag, klasse, text){
@@ -136,13 +136,15 @@
     var pausiertBis = 0, schweben = false, sichtbar = false;
     function pause(ms){ pausiertBis = Date.now() + ms; }
     if (auto){
-      karte.addEventListener('mouseenter', function(){ schweben = true; });
-      karte.addEventListener('mouseleave', function(){ schweben = false; });
-      karte.addEventListener('touchstart', function(){ pause(12000); }, { passive: true });
-      karte.addEventListener('focusin', function(){ schweben = true; });
+      /* Nur eine echte Maus hält an. Am Handy meldet ein Antippen sonst
+         „Maus darüber“ und das Karussell bliebe für immer stehen (05.12.). */
+      karte.addEventListener('pointerenter', function(e){ if (e.pointerType === 'mouse') schweben = true; });
+      karte.addEventListener('pointerleave', function(e){ if (e.pointerType === 'mouse') schweben = false; });
+      karte.addEventListener('touchstart', function(){ pause(10000); }, { passive: true });
+      karte.addEventListener('focusin', function(e){ if (e.target.matches && e.target.matches(':focus-visible')) schweben = true; });
       karte.addEventListener('focusout', function(){ schweben = false; });
       if ('IntersectionObserver' in window){
-        new IntersectionObserver(function(e){ sichtbar = e[0].isIntersecting; }, { threshold: 0.5 }).observe(karte);
+        new IntersectionObserver(function(e){ sichtbar = e[0].isIntersecting; }, { threshold: 0.3 }).observe(karte);
       } else sichtbar = true;
       setInterval(function(){
         if (!sichtbar || schweben || offenGesamt || Date.now() < pausiertBis || document.hidden) return;
@@ -222,8 +224,8 @@
     window.addEventListener('pointerup', loslassen);
     window.addEventListener('pointercancel', loslassen);
 
-    box.addEventListener('mouseenter', function(){ schweben = true; });
-    box.addEventListener('mouseleave', function(){ schweben = false; });
+    box.addEventListener('pointerenter', function(e){ if (e.pointerType === 'mouse') schweben = true; });
+    box.addEventListener('pointerleave', function(e){ if (e.pointerType === 'mouse') schweben = false; });
     if ('IntersectionObserver' in window){
       new IntersectionObserver(function(e){ sichtbar = e[0].isIntersecting; }).observe(box);
     }
@@ -247,6 +249,11 @@
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(messen);
     requestAnimationFrame(lauf);
   }
+
+  /* Stimmen in einem Reiter (details): beim Aufklappen neu ausrichten */
+  document.addEventListener('toggle', function(e){
+    if (e.target.open && e.target.querySelector && e.target.querySelector('[data-stimmen]')) window.dispatchEvent(new Event('resize'));
+  }, true);
 
   Array.prototype.slice.call(document.querySelectorAll('[data-stimmen]')).forEach(function(box){
     var ort = DATEN[box.getAttribute('data-stimmen')];

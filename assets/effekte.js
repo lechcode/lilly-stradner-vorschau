@@ -13,7 +13,13 @@
     geben(el, i % 2 ? 'eff-rechts' : 'eff-links');
   });
 
-  /* Diagramme tauchen von hinten nach vorne auf */
+  /* Rot hinterlegte Kästen (z. B. „Alles darf da sein …“, Zitate) fliegen
+     ebenfalls von der Seite herein, abwechselnd links und rechts (05.12.) */
+  alle('.markiert, .pergament, .andock').forEach(function(el, i){
+    geben(el, i % 2 ? 'eff-rechts' : 'eff-links');
+  });
+
+  /* Diagramme fliegen von der Seite herein und wachsen dabei (05.12.: mehr Bewegung) */
   alle('.methode-bild, .methode-mini, .venn').forEach(function(el){
     if (el.closest('.eff-tiefe')) return;
     geben(el.closest('figure') || el, 'eff-tiefe');

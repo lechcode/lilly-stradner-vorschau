@@ -127,10 +127,10 @@
       ]
     },
 
-    /* 03c Community und 04a Gruppenangebote: Laufband */
+    /* 03c Community: Laufband */
     laufband: LAUFBAND,
 
-    /* 04 Offline, oben: Breathwork (online und vor Ort), läuft von selbst */
+    /* Breathwork (online und vor Ort): wird im Reiter „Feedback“ in 04a gezeigt (sessions) */
     breathwork: {
       titel: [`Aus den Breathwork-Sessions`, `From the breathwork sessions`],
       liste: [
@@ -149,7 +149,7 @@
       ]
     },
 
-    /* 04a Female Rage Sessions */
+    /* Female Rage Sessions: wird im Reiter „Feedback“ in 04a gezeigt (sessions) */
     rage: {
       titel: [`Aus den Female Rage Sessions`, `From the Female Rage Sessions`],
       liste: [
@@ -188,5 +188,18 @@
         { text: [`Was du entstehen lässt, ist kaum in Worte zu fassen: so viel Tiefe, so viel Emotion und Befreiung, auch mit den wunderbaren Frauen, die jeweils dabei sind.`, `What you allow to emerge can hardly be put into words: so much depth, so much emotion and liberation, also with the wonderful women who are there each time.`], zeile: Z.wut }
       ]
     }
+  };
+
+  /* 04a Reiter „Feedback“ (05.12.): Stimmen aus Sessions gemischt, läuft von selbst.
+     Breathwork und Female Rage von oben, dazu kurze Sätze aus dem Laufband.
+     Bei den kurzen Sätzen kommt auf Englisch der Übersetzungshinweis in die Unterschrift. */
+  var B = window.STIMMEN.breathwork.liste, R = window.STIMMEN.rage.liste;
+  function kurz(i){
+    var s = LAUFBAND.liste[i];
+    return { text: s.text, zeile: [s.zeile[0], s.zeile[1] + ` · AI-translated from German`] };
+  }
+  window.STIMMEN.sessions = {
+    titel: [`Aus den Sessions`, `From the sessions`],
+    liste: [B[0], R[0], kurz(5), B[1], R[1], kurz(6), B[2], kurz(1), R[2], kurz(10)]
   };
 })();
