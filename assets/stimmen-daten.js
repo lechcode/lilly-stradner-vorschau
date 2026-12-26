@@ -208,6 +208,23 @@
       `My relationship with breathing has already changed: I now breathe with more volume and don't get out of breath so quickly anymore.`)
   );
 
+  /* Kooperationen (27.12., Lilly): die stärksten Stimmen für Veranstalterinnen, vor allem aus Gruppensessions */
+  var K = window.STIMMEN.breathwork.liste, G = window.STIMMEN.rage.liste;
+  window.STIMMEN.kooperationen = {
+    titel: [`Aus meinen Sessions`, `From my sessions`],
+    liste: [
+      { text: [K[0].text[0] + ` […] Und ich habe nicht nur persönlich unglaublich viel für mich mitgenommen, sondern konnte auch nochmal ganz viel lernen und Inspiration für meine eigenen Circles mitnehmen. Gerade zu erleben, wie sicher und liebevoll ein Raum gehalten werden kann, war für mich total wertvoll.`,
+               K[0].text[1] + ` […] And I not only took away an incredible amount for myself personally, but was also able to learn a lot and gather inspiration for my own circles. Experiencing how safely and lovingly a space can be held was really valuable for me.`],
+        vorschau: K[0].vorschau, zeile: K[0].zeile },
+      mitVorschau(E[4], `Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`,
+        `This mix of warmth, intuition and professionalism is something very special.`),
+      { text: [`Und obwohl wir mehrere Menschen in der Session waren, habe ich mich die ganze Zeit unglaublich gesehen und gehalten gefühlt.`, `And even though there were several people in the session, I felt incredibly seen and held the whole time.`], zeile: Z.bwg },
+      G[0],
+      { text: [`Die Art wie du den Raum hältst und leitest, hab ich vorher noch nicht erlebt. So frei und authentisch.`, `I had never experienced the way you hold and guide the space before. So free and authentic.`], zeile: [`Session · 04/2026 · gekürzt`, `Session · 04/2026 · shortened · AI-translated from German`] },
+      LAUFBAND.liste[8]
+    ]
+  };
+
   /* Meine Arbeit (26.12., Lilly): Stimmen, die zeigen, was sich im Körper bewegt. */
   var A = window.STIMMEN.arbeit.liste;
   window.STIMMEN.arbeit.liste = [
