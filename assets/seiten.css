@@ -46,6 +46,10 @@ main a:not(.knopf):not(.kachel):hover{color:var(--bordeaux-tief); text-decoratio
 [id]{scroll-margin-top:84px}
 .klein,.leise,.meldung{font-size:var(--g-klein)}
 .klein{color:var(--tinte-2)}
+.kursiv{font-style:italic}
+.mittig{text-align:center}
+/* Lange Wörter trennen: Die Trennstellen setzt gen-seiten.py (Liste SILBEN). Mittiger Text bleibt ungetrennt. */
+.skala-antwort p,.mittig,.leise{hyphens:none; -webkit-hyphens:none}
 
 /* ── Raster und Abstände ── */
 .buehne,.lese{width:min(100% - 2.5rem, var(--text-breite)); margin-inline:auto}
@@ -94,11 +98,11 @@ section + section:not(.einladung):not(.fenster){padding-top:0}
 .glutlinie span{display:block; height:100%; background:var(--bordeaux); transform-origin:left; transform:scaleX(var(--fortschritt,0))}
 
 /* ── Menü ── */
-.nav{position:fixed; inset:0; z-index:95; display:grid; align-items:center; padding:calc(6rem + clamp(64px, 12vh, 150px)) 1.8rem calc(1rem + clamp(64px, 12vh, 150px)); overflow-y:auto; background:var(--bordeaux); color:var(--auf-bordeaux);
+.nav{--stapel:clamp(56px, calc(50svh - 215px), 230px); position:fixed; inset:0; z-index:95; display:grid; align-items:center; padding:calc(6rem + var(--stapel)) 1.8rem calc(1rem + var(--stapel)); overflow-y:auto; background:var(--bordeaux); color:var(--auf-bordeaux);
   opacity:0; visibility:hidden; transition:opacity .35s var(--ease), visibility .35s}
 .nav[data-offen=true]{opacity:1; visibility:visible}
 /* Lillys Bücherstapel: obere Hälfte oben, untere unten, feine Goldlinie als Kante */
-.nav::before,.nav::after{content:''; position:absolute; left:0; right:0; height:clamp(64px, 12vh, 150px); pointer-events:none; opacity:.5; mix-blend-mode:multiply; background:center/cover no-repeat}
+.nav::before,.nav::after{content:''; position:absolute; left:0; right:0; height:var(--stapel); pointer-events:none; opacity:.5; mix-blend-mode:multiply; background:center/cover no-repeat}
 .nav::before{top:5rem; background-image:url(img/buecher-oben-grau-1000.jpg); background-position:center 20%; border-bottom:1px solid #C9A35B}
 .nav::after{bottom:0; background-image:url(img/buecher-unten-grau-1000.jpg); background-position:center 70%; border-top:1px solid #C9A35B}
 .nav ol{list-style:none; width:min(100%, 32rem); margin:0 auto}
@@ -144,9 +148,13 @@ section + section:not(.einladung):not(.fenster){padding-top:0}
 .punkte li::before{content:''; position:absolute; left:0; top:.68em; width:7px; height:7px; border-radius:50%; background:var(--gold)}
 
 /* ── Startseite ── */
-.hero{padding-top:6.2rem}
+.hero{padding-top:6.2rem; text-align:center}
+.beruf{font:400 var(--g-text)/1.4 var(--kopf); text-wrap:balance}
+/* Startseite: Überschriften mittig, längerer Text linksbündig */
+.wegweiser h2,.wegweiser ~ .einladung h2{text-align:center}
 .hero .buehne > * + *{margin-top:var(--a-mittel)}
-.hero .buehne > .unterzeile{margin-top:.8rem; text-wrap:pretty}
+.hero .buehne > h1{margin-top:.9rem}
+.hero .buehne > .unterzeile{margin-top:.8rem}
 .dipt{display:grid; grid-template-columns:1fr 1fr; gap:.7rem}
 .dipt img{width:100%; aspect-ratio:5/7; object-fit:cover; border-radius:var(--rund)}
 .dipt figcaption{margin-top:.5rem; font-size:var(--g-klein); line-height:1.4; color:var(--tinte-2)}
@@ -190,7 +198,7 @@ a[href^="tel:"]{white-space:nowrap}
 /* ── Bilder ── */
 .bilderreihe ol{list-style:none; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:.45rem}
 .bilderreihe img{width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:6px}
-.bilderreihe span{display:block; hyphens:auto; margin-top:.45rem; text-align:center; font-size:clamp(.66rem, 2.6vw, .875rem); line-height:1.3; color:var(--tinte-2)}
+.bilderreihe span{display:block; hyphens:manual; margin-top:.45rem; text-align:center; font-size:clamp(.66rem, 2.6vw, .875rem); line-height:1.3; color:var(--tinte-2)}
 .bild img,.weg-bild img{width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:var(--rund)}
 .bild-reihe{display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem}
 .bild-reihe img{width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--rund)}

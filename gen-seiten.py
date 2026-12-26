@@ -107,11 +107,11 @@ FUSS = f"""<footer>
 
 KENNENLERNEN = f"""<p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
       <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><h3>Kurzer Check-in-Call (10 bis 20 Minuten)</h3><p>Kostenlos und unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</p></li>
-        <li><span class="schritt-nr" aria-hidden="true">2</span><h3>Kostenlose Kennenlern-Session (ca. 1 Stunde)</h3><p>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">1</span><h3>Kurzer Check-in-Call (10 bis 20 Minuten)</h3><p>Kostenlos und unverbindlich. Wir schauen, wo Du stehst, wo Du hinwillst und ob die Rahmenbedingungen grundsätzlich passen. Ein kleiner Vibe-Check.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><h3>Kennenlern-Session (ca. 1 Stunde)</h3><p>Auch kostenlos und unverbindlich. Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Du kannst in Ruhe alle Deine Fragen stellen und erlebst meine Arbeit direkt im Körper.</p></li>
         <li><span class="schritt-nr" aria-hidden="true">3</span><h3>Gemeinsame Entscheidung</h3><p>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</p></li>
       </ol>
-      <p>Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
+      <p class="klein kursiv">Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
       <p><a class="knopf" {CALL}>Check-in-Call vereinbaren</a></p>"""
 
 EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
@@ -164,6 +164,51 @@ def bausteine(datei):
     }
 
 
+# Lange Wörter bekommen im Fließtext eine unsichtbare Trennstelle (|), damit sie nicht
+# ganz in die nächste Zeile rutschen (Lilly 26.12.2026). Neues langes Wort: hier ergänzen.
+SILBEN = """
+Abhängig|keiten Ankündi|gungs|kanal Anteile|arbeit Arbeits|kontexte Aufar|beitung Aufmerk|samkeit
+Austausch|runden Beglei|tungen Bindungs|muster Bundes|weites Einver|ständnis Einzel|session Empfin|dungen
+Energie|arbeit Entschei|dung Erinne|rungen Ess|störungen Ess|verhalten Familien|systeme Frauen|kreise
+Fress|anfälle Funktio|nieren Ganzheit|liche Gemein|schaft Gemütlich|keit Gesell|schaft Gleich|zeitig
+Gruppen|größe Gruppen|mentoring Hilfs|angebote Inhalts|hinweis Kapita|lismus Kennen|lernen
+Kleider|schrank Kontra|indikationen Koopera|tionen Körper|arbeit Körper|funktionen Körper|intelligenz
+Körper|wahrnehmung Lebens|realität Leiden|schaft Neokolo|nialismus Nerven|system Nervensystem|regulation
+Nerven|systems Neuro|plastizität Neuro|zeption Prozess|begleitung Psycho|therapie Rahmen|bedingungen
+Referenz|erfahrungen Regulations|werkzeuge Rück|verbindung Schatten|arbeit Schul|systeme Schwanger|schaft
+Schwestern|schaft Selbst|annahme Selbst|erfahrung Spenden|basis Suizid|gedanken System|bewusstsein
+Teilneh|menden Telefon|seelsorge Transfor|mation Trauma|informierte Unsicher|heit Unter|drückung
+Unter|stützung Verant|wortung Vergewal|tigung Verkör|perung Verlet|zungen Verur|teilung Weiter|führende
+Wieder|holung Wut|ausbrüche Yoga|ausbildung Zusammen|hänge Zyklus|arbeit aufge|zeichnet ausführ|liche
+ausge|liefert auspro|bieren auszu|drücken auszu|probieren beein|flussen beängs|tigende durch|brechen
+dysregu|liertes einge|schränkt einzu|tauchen energe|tische entschei|dest entspre|chend festge|halten
+festzu|stecken freige|setzte funktio|nieren genera|tionale gesell|schaftliche gleich|zeitig
+grund|sätzlich hinzu|schauen intelli|gente interes|sierst irgend|welchen jahrtausende|alte kennen|lernen
+kennen|zulernen kommu|niziert lang|fristige lebens|gefährlich nach|haltigen persön|lichen psychia|trische
+realis|tischen thera|peutische transfor|mieren trauma|informiert trauma|informierten unantast|baren
+unter|bewusste unter|drücken unter|drückten unterschied|lichen unver|bindlich verge|waltigt
+verletz|lichen verschie|dene verschie|denen verschie|densten vertrau|liche weiter|zuentwickeln
+wieder|erkennst wunder|vollen zeremo|niellen zusammen|kommen Überlebens|modus
+""".split()
+TRENNEN = {w.replace("|", ""): w.replace("|", "&shy;") for w in SILBEN}
+TRENN_MUSTER = re.compile(r"(?<![\w-])(?<!&shy;)(" + "|".join(sorted(TRENNEN, key=len, reverse=True)) + r")(?!\w)(?!&shy;)")
+
+
+def trennen(text):
+    """Trennstellen nur im Inhalt von <p> und <li>, nie in Überschriften, Attributen oder Knöpfen."""
+    kopf, main_auf, rest = text.partition("<main")
+    inhalt, main_zu, fuss = rest.partition("</main>")
+
+    def absatz(m):
+        if re.search(r'class="[^"]*(unterzeile|beruf|satz-gross)', m[1]) or 'class="kachel"' in m[2]:
+            return m[0]
+        stuecke = re.split(r"(<h3.*?</h3>|<summary.*?</summary>|<[^>]+>)", m[2], flags=re.S)
+        return m[1] + "".join(t if t.startswith("<") else TRENN_MUSTER.sub(lambda w: TRENNEN[w[1]], t)
+                              for t in stuecke) + m[3]
+    inhalt = re.sub(r"(<(?:p|li)\b[^>]*>)(.*?)(</(?:p|li)>)", absatz, inhalt, flags=re.S)
+    return kopf + main_auf + inhalt + main_zu + fuss
+
+
 def main():
     fehler = []
     for datei in SEITEN:
@@ -187,6 +232,7 @@ def main():
                 fehler.append(f"{datei}: Calendly-Knopf mit falschem Link: {a}")
         # Kein kurzes Wort allein in der letzten Zeile
         text = re.sub(r" ([^\s<>&]{1,11})(</(?:strong|b)>)?([.!?:]*)(<br>|</p>|</li>)", r"&nbsp;\1\2\3\4", text)
+        text = trennen(text)
         # Interne Links und Sprungmarken prüfen
         for ziel in re.findall(r'href="([^"#:?]*)(?:\?[^"#]*)?(?:#[^"]*)?"', text):
             if not ziel or ziel == "./" or ziel.startswith("//"):

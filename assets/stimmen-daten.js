@@ -47,30 +47,6 @@
 
   window.STIMMEN = {
 
-    /* Startseite, läuft von selbst */
-    start: {
-      titel: [`Du bist damit nicht allein.`, `You’re not alone in this.`],
-      liste: [
-        { text: [`Ich habe meinen Körper sehr gehasst und mich so für ihn geschämt […]. Nach unserer Zusammenarbeit fühlt es sich leichter an. Ich bin sanfter zu mir, liebevoller, verständnisvoller.`,
-                 `I really hated my body and was so ashamed of it […]. After our work together, it feels lighter. I am gentler with myself, more loving, more understanding.`],
-          zeile: Z.c1 },
-        { text: [`Ich kam zu dir mit einer sehr großen Ablehnung gegen mich selbst und meinem Körper. Deine eigene Erfahrung zu dem Thema hat mich total abgeholt und mir gezeigt, das ich mit dem Gefühl nicht alleine bin. Das ich mich dafür nicht schämen muss. […] Wenn nun der Widerstand da ist, begegne ich ihm mit Weichheit anstatt mit Härte wie zuvor und das fühlt sich wirklich gut an.`,
-                 `I came to you with a very strong rejection of myself and my body. Your own experience with the topic really reached me and showed me that I am not alone with this feeling. That I don't have to be ashamed of it. […] Now, when the resistance is there, I meet it with softness instead of harshness like before, and that feels really good.`],
-          vorschau: [`Deine eigene Erfahrung zu dem Thema hat mich total abgeholt und mir gezeigt, das ich mit dem Gefühl nicht alleine bin.`,
-                     `Your own experience with the topic really reached me and showed me that I am not alone with this feeling.`],
-          zeile: Z.s07 },
-        { text: [`Ich durfte mit all dem da sein. Mit meiner Angst. Mit meinem Kontrollbedürfnis. Mit meiner Verletzlichkeit.`,
-                 `I was allowed to be there with all of it. With my fear. With my need for control. With my vulnerability.`],
-          zeile: Z.bwg },
-        { text: [`Deine Breathwork-Session war mit Abstand die schönste, die ich je erleben durfte.`,
-                 `Your breathwork session was by far the most beautiful one I have ever experienced.`],
-          zeile: Z.bwg },
-        { text: [`Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`,
-                 `This mix of warmth, intuition and professionalism is something very special.`],
-          zeile: Z.einz }
-      ]
-    },
-
     /* 02 Meine Arbeit: was im Körper passiert */
     arbeit: {
       titel: [`Was im Körper passiert`, `What happens in the body`],
@@ -188,6 +164,27 @@
         { text: [`Was du entstehen lässt, ist kaum in Worte zu fassen: so viel Tiefe, so viel Emotion und Befreiung, auch mit den wunderbaren Frauen, die jeweils dabei sind.`, `What you allow to emerge can hardly be put into words: so much depth, so much emotion and liberation, also with the wonderful women who are there each time.`], zeile: Z.wut }
       ]
     }
+  };
+
+  /* Startseite (26.12., Lilly): die stärksten Stimmen für Ari, vor allem aus dem 1:1.
+     Die langen Texte kommen von oben, hier steht nur der Satz, der zuerst zu sehen ist. */
+  var E = window.STIMMEN.einszueins.liste;
+  function mitVorschau(s, de, en){ return { text: s.text, zeile: s.zeile, vorschau: [de, en] }; }
+  window.STIMMEN.start = {
+    titel: [`Du bist damit nicht allein.`, `You’re not alone in this.`],
+    liste: [
+      mitVorschau(E[0], `Ich habe meinen Körper sehr gehasst und mich so für ihn geschämt […]. Nach unserer Zusammenarbeit fühlt es sich leichter an. Ich bin sanfter zu mir, liebevoller, verständnisvoller.`,
+        `I really hated my body and was so ashamed of it […]. After our work together, it feels lighter. I am gentler with myself, more loving, more understanding.`),
+      mitVorschau(E[3], `Deine eigene Erfahrung zu dem Thema hat mich total abgeholt und mir gezeigt, das ich mit dem Gefühl nicht alleine bin.`,
+        `Your own experience with the topic really reached me and showed me that I am not alone with this feeling.`),
+      E[1],
+      mitVorschau(window.STIMMEN.gruppe.liste[0], `Jetzt habe ich viel mehr Verständnis für mich und meinen Körper und kann ihn mit liebevollem Blick betrachten.`,
+        `Now I have much more understanding for myself and my body and can look at it with loving eyes.`),
+      E[2],
+      window.STIMMEN.breathwork.liste[1],
+      mitVorschau(E[4], `Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`,
+        `This mix of warmth, intuition and professionalism is something very special.`)
+    ]
   };
 
   /* 04a unter dem Anfrage-Knopf (05.12.): Stimmen aus Sessions gemischt, läuft von selbst.

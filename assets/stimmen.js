@@ -46,7 +46,12 @@
   function kurzeZeile(z){
     if (EN) return z;
     var t = z.split(' · '), datum = t.filter(function(x){ return /^\d{2}\/\d{4}$|^\d{4}\/\d{2}$/.test(x); })[0];
-    var art = t[0].replace(/, Gruppe$/, '').replace(/ online$/, '').replace(/^1:1 /, '1:1-');
+    /* Nur wenige, immer gleiche Bezeichnungen (26.12., Lilly) */
+    var art = /Gruppenmentoring/.test(z) ? 'Gruppenmentoring'
+      : /1:1 Begleitung|5 Sessions/.test(z) ? '1:1-Begleitung'
+      : /1:1|Einzelsession|Somatische Session/.test(z) ? '1:1-Session'
+      : /Grupp|Wut-Session/.test(z) ? 'Gruppensession'
+      : 'Session';
     return datum ? art + ' · ' + datum : art;
   }
   function sammelZeile(box, ort){
