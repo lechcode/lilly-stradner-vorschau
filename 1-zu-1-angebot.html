@@ -19,9 +19,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
 <!-- ?v=… bei jeder Änderung an CSS oder JS auf ALLEN Seiten hochzählen -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-26u">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-26u">
-<link rel="stylesheet" href="assets/seiten.css?v=2026-12-26u">
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-26w">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-26w">
+<link rel="stylesheet" href="assets/seiten.css?v=2026-12-26w">
 </head>
 <body>
 <!--baustein:kopf-->
@@ -57,7 +57,10 @@
 
 <main id="inhalt">
 <section class="fenster" data-fenster>
-  <img class="fenster-bild" src="assets/img/fenster-begleitung-1100.jpg" srcset="assets/img/fenster-begleitung-700.jpg 700w, assets/img/fenster-begleitung-1100.jpg 1100w" sizes="100vw" style="object-position:50% 14%" fetchpriority="high" alt="Lilly lächelt eine Frau mit langen Locken an, die ihr gegenübersteht.">
+  <picture>
+    <source media="(min-width:700px)" srcset="assets/img/fenster-begleitung-1100.jpg">
+    <img class="fenster-bild" src="assets/img/fenster-begleitung-nah-1000.jpg" srcset="assets/img/fenster-begleitung-nah-700.jpg 700w, assets/img/fenster-begleitung-nah-1000.jpg 1000w" sizes="115vw" style="object-position:50% 14%" fetchpriority="high" alt="Lilly lächelt eine Frau mit langen Locken an, die ihr gegenübersteht.">
+  </picture>
   <div class="fenster-inhalt">
     <h1>1:1-Begleitung</h1>
     <p class="unterzeile">Für Dich, wenn Du es ernst meinst mit&nbsp;Dir.</p>
@@ -214,9 +217,9 @@
   </div>
 </footer>
 <!--/baustein:fuss-->
-<script src="assets/stimmen-daten.js?v=2026-12-26u" defer></script>
-<script src="assets/effekte.js?v=2026-12-26u" defer></script>
-<script src="assets/stimmen.js?v=2026-12-26u" defer></script>
-<script src="assets/seiten.js?v=2026-12-26u" defer></script>
+<script src="assets/stimmen-daten.js?v=2026-12-26w" defer></script>
+<script src="assets/effekte.js?v=2026-12-26w" defer></script>
+<script src="assets/stimmen.js?v=2026-12-26w" defer></script>
+<script src="assets/seiten.js?v=2026-12-26w" defer></script>
 </body>
 </html>
