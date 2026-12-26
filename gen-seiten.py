@@ -146,8 +146,8 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
 # Steht am Ende jeder Angebotsseite (Lilly 27.12.2026)
 ZURUECK = """<nav class="wege" aria-label="Weiter auf der Website">
       <a href="weitere-angebote">← Alle Angebote</a>
-      <a href="meine-arbeit">→ Meine Arbeit</a>
-      <a href="ueber-mich">→ Über mich</a>
+      <a href="meine-arbeit">← Meine Arbeit</a>
+      <a href="ueber-mich">← Über mich</a>
     </nav>"""
 
 # Für Seiten, die schon einen eigenen Anfrage-Knopf haben
