@@ -144,9 +144,6 @@ SEITEN.append(dict(
 
       <h2>Bildnachweis</h2>
       <p>Alle Fotografien stammen aus dem privaten Bestand von Lilly Stradner.</p>
-
-      <h2>Umsetzung der Website</h2>
-      <p>Gestaltung und Umsetzung: Schönbach &amp; Storz GbR, Landsberg am Lech.</p>
     </div>"""))
 
 # ── Impressum EN ─────────────────────────────────────────────────────────
@@ -187,9 +184,6 @@ SEITEN.append(dict(
 
       <h2>Image credits</h2>
       <p>All photographs come from Lilly Stradner's private collection.</p>
-
-      <h2>Website</h2>
-      <p>Design and build: Schönbach &amp; Storz GbR, Landsberg am Lech, Germany.</p>
     </div>"""))
 
 # ── Datenschutz DE ───────────────────────────────────────────────────────

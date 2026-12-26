@@ -67,9 +67,9 @@ GRUPPE_FRAGEN = (
                "Ich bin flexibel", "Weiß ich noch nicht, kommt drauf an"],
               frage="Passende Zeiten", zusatz="mehrere möglich, deutsche Zeit")
     + '        <div class="frage" role="group" aria-labelledby="g-upgrade-titel">\n'
-      '          <p class="gruppen-titel" id="g-upgrade-titel">Und noch eine Frage: Wie wäre es mit einem 1:1-Upgrade? <span class="anzahl">zum Anklicken</span></p>\n'
+      '          <p class="gruppen-titel" id="g-upgrade-titel">Und noch eine Frage: Wie wäre es mit einem 1:1&nbsp;Upgrade? <span class="anzahl">zum Anklicken</span></p>\n'
       '          <label class="haken"><input type="checkbox" name="g-upgrade" value="Ja" data-frage="Interesse 1:1-Upgrade">'
-      '<span>Ich hätte grundsätzlich Interesse an einem 1:1-Upgrade.</span></label>\n        </div>\n'
+      '<span>Ich hätte grundsätzlich Interesse an einem 1:1&nbsp;Upgrade.</span></label>\n        </div>\n'
 )
 
 # ── Fragen Retreat ───────────────────────────────────────────────────────
@@ -170,9 +170,9 @@ def seite(datei, titel, beschreibung, h1, gruss, haupt, einwilligung, zusatz_tei
     <section class="danke" id="danke" data-danke-fuer="anmeldung" hidden tabindex="-1" aria-labelledby="danke-titel">
       <h1 id="danke-titel">Juhuuu, ich freu mich! {HERZ}</h1>
       <p class="danke-gross">Voll cool, dass Du dabei bist. Ich melde mich bei Dir, sobald es so weit ist.</p>
-      <p>Bis dahin schau Dir doch, falls Du noch nicht dabei bist, super gerne mal meine Online-Community an:</p>
+      <p>Bis dahin schau Dir doch, falls Du noch nicht dabei bist, super gerne mal meine Online&nbsp;Community an:</p>
       <!-- 02.12. (Lilly): kein Text hier, sondern ein Link zum normalen Abschnitt auf der Startseite -->
-      <p><a class="knopf" href="index.html#community">Zur Online-Community
+      <p><a class="knopf" href="online-community">Zur Online&nbsp;Community
         {PFEIL}
       </a></p>
       <p class="danke-gruss">xx love, Lilly</p>
@@ -197,7 +197,7 @@ seite(
     haupt_aufklapp="Gib mir gerne ein paar weitere Infos. Dann kann ich die nächste Runde besser für Dich planen.",
     haupt_fragen=GRUPPE_FRAGEN,
     zusatz_teil="warteliste_retreat",
-    zusatz_titel="Ich interessiere mich außerdem für ein Offline-Retreat",
+    zusatz_titel="Ich interessiere mich außerdem für ein Offline&nbsp;Retreat",
     zusatz_hinweis="Sobald Du hier etwas angibst, stehst Du auch auf der Retreat-Warteliste.",
     zusatz_fragen=RETREAT_FRAGEN,
     zurueck="gruppen",
@@ -227,7 +227,7 @@ seite(
 # Vorauswahl über die Adresse: english-offers.html?auswahl=i-retreat
 def seite_en():
     datei = "english-offers.html"
-    en = (W / "en.html").read_text(encoding="utf-8")
+    en = (W / datei).read_text(encoding="utf-8")   # Fuß aus der bisherigen Datei (en.html ist seit 27.12. neu gebaut)
     fuss = en[en.index("<footer>"):en.index("</footer>") + len("</footer>")]
     fuss += f'\n\n<script src="assets/formular.js?v={VERSION}" defer></script>\n</body>\n</html>\n'
     kopf = vorlage[:KOPF_ENDE]
@@ -329,7 +329,7 @@ def seite_en():
       <h1 id="danke-titel">Yaaay, thank you! {HERZ}</h1>
       <p class="danke-gross">I’m so happy you’re here. As soon as I open up more English offers, I’ll get back to you.</p>
       <p>Until then, feel free to check out my online 1:1 journey:</p>
-      <p><a class="knopf" href="en.html#begleitung">My 1:1 journey
+      <p><a class="knopf" href="1-1-journey">My 1:1 journey
         {PFEIL}
       </a></p>
       <p class="danke-gruss">xx love, Lilly</p>

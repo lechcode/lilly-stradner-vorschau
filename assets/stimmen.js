@@ -40,24 +40,38 @@
     band.insertBefore(p, box);
   }
 
-  /* ── Deutsch: Unterschrift kurz halten (26.12., Lilly) ──
+  /* ── Unterschrift kurz halten (26.12., Lilly) ──
      Unter dem Zitat steht nur „Art · Datum“. „gekürzt“, „übersetzt“ und
      „kein Heilversprechen“ stehen gesammelt in EINER Zeile unter dem Band. */
   function kurzeZeile(z){
-    if (EN) return z;
     var t = z.split(' · '), datum = t.filter(function(x){ return /^\d{2}\/\d{4}$|^\d{4}\/\d{2}$/.test(x); })[0];
     /* Nur wenige, immer gleiche Bezeichnungen (26.12., Lilly) */
+    if (EN){
+      var en = /Group mentoring/i.test(z) ? 'Group mentoring'
+        : /1:1 journey|5 sessions/i.test(z) ? '1:1 journey'
+        : /1:1|Single session|Somatic session/i.test(z) ? '1:1 session'
+        : /group/i.test(z) || /^Rage session/.test(z) ? 'Group session'
+        : 'Session';
+      return datum ? en + ' · ' + datum : en;
+    }
     var art = /Gruppenmentoring/.test(z) ? 'Gruppenmentoring'
-      : /1:1 Begleitung|5 Sessions/.test(z) ? '1:1-Begleitung'
-      : /1:1|Einzelsession|Somatische Session/.test(z) ? '1:1-Session'
+      : /1:1 Begleitung|5 Sessions/.test(z) ? '1:1 Begleitung'
+      : /1:1|Einzelsession|Somatische Session/.test(z) ? '1:1 Session'
       : /Grupp|Wut-Session/.test(z) ? 'Gruppensession'
       : 'Session';
     return datum ? art + ' · ' + datum : art;
   }
   function sammelZeile(box, ort){
-    if (EN) return;
-    var alle = ort.liste.map(function(s){ return s.zeile[0]; }).join(' ');
+    var alle = ort.liste.map(function(s){ return s.zeile[S]; }).join(' ');
     var teile = [];
+    if (EN){
+      if (/shortened/.test(alle)) teile.push('some shortened');
+      if (/AI-translated/.test(alle)) teile.push('some AI-translated from German');
+      var fuss = teile.length ? 'Quotes: ' + teile.join(', ') + '.' : '';
+      if (/promise of results/.test(alle)) fuss += ' Individual experiences, not a promise of results.';
+      if (fuss) box.closest('.stimmen-band').appendChild(el('p', 'stimmen-fuss', fuss.trim()));
+      return;
+    }
     if (/gekürzt/.test(alle)) teile.push('teils gekürzt');
     if (/übersetzt/.test(alle)) teile.push('teils mit KI aus dem Englischen übersetzt');
     var text = teile.length ? 'Zitate ' + teile.join(', ') + '.' : '';

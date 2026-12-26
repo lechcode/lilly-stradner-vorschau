@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Füllt die gemeinsamen Bausteine in alle deutschen Seiten (26.12.2026).
+Füllt die gemeinsamen Bausteine in alle Seiten, Deutsch und Englisch (27.12.2026).
 
-Die Seiten selbst (index.html, ueber-mich.html, …) sind die Quelle und werden
+Die Seiten selbst (index.html, ueber-mich.html, … und en.html, about-me.html, …) sind die Quelle und werden
 direkt bearbeitet. Nur was zwischen <!--baustein:name--> und
 <!--/baustein:name--> steht, kommt von hier und wird überschrieben:
 
@@ -13,8 +13,8 @@ direkt bearbeitet. Nur was zwischen <!--baustein:name--> und
     einladung-anfrage   Einladung am Seitenende (Nachricht schreiben)
     essen          Aufklappfeld „Essen und Körper“
     ende           Wegweiser am Seitenende (alle Seiten außer Start und Übersicht)
-    sessions       Liste aller Gruppen-Sessions (Gruppen-Sessions, Kooperationen)
-    ethik          Aufklappfeld „Meine Ethik“ (Gruppen-Sessions, Kooperationen)
+    sessions       Liste aller Gruppen&nbsp;Sessions (Gruppen&nbsp;Sessions, Kooperationen)
+    ethik          Aufklappfeld „Meine Ethik“ (Gruppen&nbsp;Sessions, Kooperationen)
     unterwegs      wo Lilly gerade ist (Gruppen, 1:1 vor Ort, Kooperationen)
 
 Nach jeder Änderung hier:   python3 gen-seiten.py
@@ -27,24 +27,38 @@ W = Path(__file__).parent
 CALENDLY = "https://calendly.com/lillystradner/check-in-call"
 CALL = f'href="{CALENDLY}" target="_blank" rel="noopener" data-calendly'
 
-# Datei → Stelle auf der (noch alten) englischen Seite für den Sprachwechsel
+# Deutsche Seite → englische Seite für den Sprachwechsel
 SEITEN = {
-    "index.html": "",
-    "ueber-mich.html": "#ueber-mich",
-    "meine-arbeit.html": "#arbeit",
-    "1-zu-1-angebot.html": "#einszueins",
-    "weitere-angebote.html": "#begleitung",
-    "gruppenmentoring.html": "#gruppen",
-    "online-community.html": "#community",
-    "gruppen-sessions.html": "#gruppenangebote",
-    "1-zu-1-vor-ort.html": "#offline-1zu1",
-    "retreat.html": "#retreat",
-    "kooperationen.html": "#offline",
-    "kontakt.html": "#kontakt",
-    "hilfe.html": "#hilfe",
+    "index.html": "en.html",
+    "ueber-mich.html": "about-me",
+    "meine-arbeit.html": "my-work",
+    "1-zu-1-angebot.html": "1-1-journey",
+    "weitere-angebote.html": "more-offers",
+    # Diese drei gibt es nur auf Deutsch, Englisch hat dafür eine Interessenliste
+    "gruppenmentoring.html": "more-offers",
+    "online-community.html": "more-offers",
+    "retreat.html": "more-offers",
+    "gruppen-sessions.html": "group-sessions",
+    "1-zu-1-vor-ort.html": "1-1-in-person",
+    "kooperationen.html": "collaborations",
+    "kontakt.html": "contact",
+    "hilfe.html": "help",
+}
+# Englische Seite → deutsche Seite
+SEITEN_EN = {
+    "en.html": "./",
+    "about-me.html": "ueber-mich",
+    "my-work.html": "meine-arbeit",
+    "1-1-journey.html": "1-zu-1-angebot",
+    "more-offers.html": "weitere-angebote",
+    "group-sessions.html": "gruppen-sessions",
+    "1-1-in-person.html": "1-zu-1-vor-ort",
+    "collaborations.html": "kooperationen",
+    "contact.html": "kontakt",
+    "help.html": "hilfe",
 }
 
-HAUPT = [("ueber-mich", "Über mich"), ("meine-arbeit", "Meine Arbeit"), ("1-zu-1-angebot", "1:1-Begleitung")]
+HAUPT = [("ueber-mich", "Über mich"), ("meine-arbeit", "Meine Arbeit"), ("1-zu-1-angebot", "1:1&nbsp;Begleitung")]
 NEBEN = [("weitere-angebote", "Weitere Angebote &amp; Kooperationen"), ("kontakt", "Kontakt")]
 # Jedes weitere Angebot hat eine eigene Seite (Lilly 27.12.2026)
 ANGEBOTE = ("gruppenmentoring", "online-community", "gruppen-sessions", "1-zu-1-vor-ort", "retreat", "kooperationen")
@@ -60,7 +74,7 @@ def kopf(datei):
     # Der schwebende Knopf führt zu den 3 Schritten, dort sitzt der Calendly-Knopf
     eigene = s in ("index", "ueber-mich", "meine-arbeit", "1-zu-1-angebot", "kontakt")
     schritte = "#kennenlernen" if eigene else "1-zu-1-angebot#kennenlernen"
-    # Der Kennenlern-Knopf gehört nur zur langen 1:1-Begleitung, nicht zu den weiteren Angeboten (Lilly 27.12.2026)
+    # Der Kennenlern-Knopf gehört nur zur langen 1:1&nbsp;Begleitung, nicht zu den weiteren Angeboten (Lilly 27.12.2026)
     schwebt = "" if s == "weitere-angebote" or s in ANGEBOTE else \
         f'<a class="kennenlernen" href="{schritte}">Unverbindlich kennenlernen</a>\n    '
     haupt = "\n".join(f"    <li>{link(z, t, s)}</li>" for z, t in HAUPT)
@@ -79,7 +93,7 @@ def kopf(datei):
   <div class="kopf-rechts">
     {schwebt}<nav class="sprache" aria-label="Sprache wählen">
       <a href="{'./' if s == 'index' else s}" aria-current="true" hreflang="de">DE</a>
-      <a href="en.html{SEITEN[datei]}" hreflang="en">EN</a>
+      <a href="{SEITEN[datei]}" hreflang="en">EN</a>
     </nav>
   </div>
 </header>
@@ -149,7 +163,7 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
 # Auf den Angebotsseiten „Zurück zu den Angeboten“, sonst „Weitere Angebote“. Die eigene Seite fehlt.
 def ende(s):
     ziele = [("weitere-angebote", "Zurück zu den Angeboten" if s in ANGEBOTE else "Weitere Angebote"),
-             ("1-zu-1-angebot", "1:1-Begleitung"), ("meine-arbeit", "Meine Arbeit"), ("ueber-mich", "Über mich")]
+             ("1-zu-1-angebot", "1:1&nbsp;Begleitung"), ("meine-arbeit", "Meine Arbeit"), ("ueber-mich", "Über mich")]
     links = "\n".join(f'      <a href="{z}">← {n}</a>' for z, n in ziele if z != s)
     return f"""<section class="einladung">
   <div class="lese">
@@ -193,7 +207,7 @@ ESSEN = """<details class="falte" id="essen">
         <div class="inhalt">
           <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach und mit Dir ist nichts falsch.</p>
           <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: <strong>Das Essen und Dein Körper sind nie das eigentliche Problem.</strong> Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
-          <p>Und genau das machen wir auch in meiner 1:1-Begleitung, mit meiner Methode Spirit of Body and Breath.</p>
+          <p>Und genau das machen wir auch in meiner 1:1&nbsp;Begleitung, mit meiner Methode Spirit of Body and Breath.</p>
           <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen <strong>ist nicht das Ziel meiner Arbeit</strong>.</p>
           <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchen wirst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
           <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren.<br><strong>Es&nbsp;darf&nbsp;dauern.</strong></p>
@@ -205,9 +219,202 @@ ESSEN = """<details class="falte" id="essen">
       </details>"""
 
 
-def bausteine(datei):
+# ══════════ ENGLISCH ══════════
+HAUPT_EN = [("about-me", "About me"), ("my-work", "My work"), ("1-1-journey", "1:1&nbsp;journey")]
+NEBEN_EN = [("more-offers", "More offers &amp; collaborations"), ("contact", "Contact")]
+ANGEBOTE_EN = ("group-sessions", "1-1-in-person", "collaborations")
+
+
+def kopf_en(datei):
     s = datei[:-5]
-    # Bei den Gruppen-Sessions steht davor „Online: …“, darum hier „Offline: …“ (Lilly 27.12.2026)
+    eigene = s in ("en", "about-me", "my-work", "1-1-journey", "contact")
+    schritte = "#kennenlernen" if eigene else "1-1-journey#kennenlernen"
+    schwebt = "" if s == "more-offers" or s in ANGEBOTE_EN else \
+        f'<a class="kennenlernen" href="{schritte}">Get to know me</a>\n    '
+    haupt = "\n".join(f"    <li>{link(z, t, s)}</li>" for z, t in HAUPT_EN)
+    neben = "\n".join(f'    <li class="neben">{link(z, t, s)}</li>' for z, t in NEBEN_EN)
+    return f"""<a class="skip" href="#inhalt">Skip to content</a>
+<div class="glutlinie" aria-hidden="true"><span></span></div>
+<header class="kopf">
+  <button class="menue-knopf" id="menue" aria-expanded="false" aria-controls="nav">
+    <svg viewBox="0 0 15 11" aria-hidden="true"><line class="b1" x1="0" y1="1" x2="15" y2="1"/><line class="b2" x1="0" y1="5.5" x2="15" y2="5.5"/><line class="b3" x1="0" y1="10" x2="15" y2="10"/></svg>
+    <span>Menu</span>
+  </button>
+  <a class="kopf-marke" href="en.html">
+    <img src="assets/img/siegel-120.webp" width="40" height="41" srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="34px" alt="">
+    <span><b>Lilly Stradner</b><i>Spirit of Body and Breath</i></span>
+  </a>
+  <div class="kopf-rechts">
+    {schwebt}<nav class="sprache" aria-label="Choose language">
+      <a href="{SEITEN_EN[datei]}" hreflang="de">DE</a>
+      <a href="{'en.html' if s == 'en' else s}" aria-current="true" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
+<nav class="nav" id="nav" data-offen="false" aria-label="Main menu">
+  <ol>
+{haupt}
+{neben}
+  </ol>
+</nav>"""
+
+
+FUSS_EN = f"""<footer>
+  <div class="buehne">
+    <div class="fuss-marke">
+      <img src="assets/img/siegel-120.webp" width="46" height="47" alt="" loading="lazy">
+      <span><b>Lilly Stradner</b><i>Spirit of Body and Breath</i></span>
+    </div>
+    <div class="sozial">
+      <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">{INSTA} @thewitchylilly (English)</a>
+      <a href="https://www.instagram.com/echt.lilly/" target="_blank" rel="noopener">{INSTA} @echt.lilly (German)</a>
+    </div>
+    <nav class="fuss-links" aria-label="Legal">
+      <a href="impressum-en.html">Legal notice</a>
+      <a href="agb-en.html">Terms</a>
+      <a href="datenschutz-en.html">Privacy</a>
+      <a href="help">Help</a>
+      <a href="./">Deutsche Fassung</a>
+    </nav>
+    <p class="handschrift">Handmade in Landsberg am Lech, Germany. No cookies, no trackers, fonts served from this server.</p>
+  </div>
+</footer>"""
+
+KENNENLERNEN_EN = f"""<p>If you’ve become curious, we’ll start in a really relaxed way:</p>
+      <ol class="schritte">
+        <li><span class="schritt-nr" aria-hidden="true">1</span><h3>Short check-in call (10 to 20 minutes)</h3><p>Free and with no strings attached. We look at where you are, where you want to go and whether we’re generally a good fit. A little vibe check.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><h3>Intro session (about 1 hour)</h3><p>Also free, no strings attached. If it feels right for both of us and you’re open to a longer journey, we take a closer look in a second call. You can ask all your questions in your own time and experience my work directly in your body.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><h3>Deciding together</h3><p>Afterwards we decide together whether we walk this path together. No pressure.</p></li>
+      </ol>
+      <p class="klein kursiv">You don’t need to prepare anything or decide right away. You can just come as you are. I’ll call you on WhatsApp. If you prefer Zoom or Telegram, just let me know.</p>
+      <p><a class="knopf" {CALL}>Book a check-in call</a></p>"""
+
+THERAPIE_EN = """<div class="hinweis klein">
+      <p>I’m <strong>not a therapist and not a doctor</strong>. I don’t offer medical or therapeutic treatment, but somatic process facilitation.</p>
+      <p>If you’re not sure whether my work is right for you, or if you have open questions, we’ll talk it through in person, in your own time.</p>
+    </div>"""
+
+EINLADUNG_EN = f"""<section class="einladung links" id="kennenlernen">
+  <div class="lese">
+    <h2>Let’s get to know each other</h2>
+    {KENNENLERNEN_EN}
+    <p class="klein">You have a specific question first?<br><a href="contact#nachricht-schreiben">Send me a message</a>.</p>
+    {THERAPIE_EN}
+  </div>
+</section>"""
+
+EINLADUNG_ANFRAGE_EN = """<section class="einladung">
+  <div class="lese reveal">
+    <h2>Contact</h2>
+    <p>You’re interested,<br>have a request or an&nbsp;idea?<br>Just write to me through the&nbsp;form.</p>
+    <p><a class="knopf" href="contact#nachricht-schreiben">Send a message</a></p>
+  </div>
+</section>"""
+
+
+def ende_en(s):
+    ziele = [("more-offers", "Back to all offers" if s in ANGEBOTE_EN else "More offers"),
+             ("1-1-journey", "1:1&nbsp;journey"), ("my-work", "My work"), ("about-me", "About me")]
+    links = "\n".join(f'      <a href="{z}">← {n}</a>' for z, n in ziele if z != s)
+    return f"""<section class="einladung">
+  <div class="lese">
+    <nav class="wege" aria-label="More on this website">
+{links}
+    </nav>
+  </div>
+</section>"""
+
+
+UNTERWEGS_EN = """<p>In summer I’m mostly in <strong>Germany</strong> (around Cologne, Bielefeld and Berlin) and in different places across <strong>Europe</strong>, in winter in Asia, above all in <strong>India</strong>. You can see where I am right now on my Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
+
+
+def session_en(name, dauer, *absaetze, signature=False, hinweis="", offen=False):
+    sig = '<span class="signature">Signature</span>' if signature else ""
+    hin = f'<span class="format-hinweis">{hinweis}</span>' if hinweis else ""
+    text = "".join(f"<p>{a}</p>" for a in absaetze)
+    if offen:
+        text += '<p class="klein">Open to all women and gender-diverse&nbsp;folks.</p>'
+    return (f'          <li><details class="falte"><summary><span class="format-name">{sig}{name}{hin}</span>'
+            f'<span class="format-dauer">{dauer}</span></summary><div class="inhalt">{text}</div></details></li>')
+
+
+SESSIONS_EN = '<ul class="falten-liste">\n' + "\n".join([
+    session_en("Spirit of Body and Breath Session", "~2 to 2.5 hrs",
+        "The heart of my work. A deep journey of somatic work and breath, to meet yourself more deeply and come into connection with the&nbsp;group.",
+        "Through different exercises we dive into the body and explore what wants to be seen. No right, no wrong, just the permission to feel, experience, express and&nbsp;be.",
+        "In the breath journey we surrender to the connected breath. With breath holds, sound and touch (if you want it), you can come into deep contact with&nbsp;yourself.", signature=True),
+    session_en("Female Rage Session", "~1 to 2 hrs",
+        "Everyone is talking about female empowerment and the patriarchy. But what does it mean to truly allow your rage, our collective rage at this system of oppression, in your&nbsp;body?",
+        "It means power, expansion and newly released energy for everything you want to do and be. It means breaking generational patterns that are thousands of years&nbsp;old.",
+        "Having been raped by a man as a child, I know what it means to be an angry woman in the patriarchy. And I also know what it’s like to be cut off from that rage for 20 years, to have frightening outbursts and above all to be paralysed by guilt, shame and self-hatred. Finding access to my own rage and to our collective rage was probably the biggest breakthrough on my&nbsp;path.",
+        "This process can be intense. That’s exactly what this space is for: a safe container to connect with this rage and everything that comes with it, among sisters, and to build a healthy relationship with&nbsp;it.",
+        signature=True, hinweis="Content note: sexual violence", offen=True),
+    session_en("Somatic sessions", "~1 to 1.5 hrs",
+        "Shadow work, parts work, inner child work and&nbsp;more.",
+        "Here we give space to what we usually want to push away. Not just in our heads, but with our whole body: feeling, moving, experiencing. An invitation to let everything be there and to create new reference experiences for our&nbsp;system.",
+        "Possible themes: shadows, parts, the inner child, specific emotions, systems and much&nbsp;more."),
+    session_en("Connected breath journeys", "~1.5 hrs",
+        "Conscious Connected&nbsp;Breathwork.",
+        "After the theory you need, we go straight into the connected breath journey. With breath holds, sound and touch (if you’d like), you can come into deep contact with yourself. Everything is allowed to be&nbsp;there."),
+    session_en("Workshops: nervous system, inner safety and self-worth", "~1 to 1.5 hrs",
+        "Everyone is talking about nervous system regulation. But what does it actually mean to be regulated? Not being calm all the time, but being flexible and responding in a way that fits the&nbsp;situation.",
+        "How we recognise this, support ourselves and build more capacity is what this workshop is about. Understanding it and experiencing it directly in the body. Because a chronically dysregulated nervous system is often exactly what keeps us from inner safety and an untouchable sense of&nbsp;self-worth.",
+        "And yes … there are a few “regulation tools”&nbsp;too."),
+    session_en("Somatic Yin Yoga", "~1.5 hrs",
+        "The perfect counterpart to the more activating somatic and breath sessions. Yin Yoga is a practice of surrender, letting go and stillness: seated and lying asanas are held for several minutes, and every bit of tension is allowed to go. Sounds relaxing, but sometimes it’s not that easy at&nbsp;all.",
+        "I combine it with body awareness exercises and, depending on the theme, a guided meditation to dive even deeper into the&nbsp;body."),
+    session_en("Women’s circles", "~1 to 2 hrs",
+        "Spaces just for women can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure&nbsp;magic.",
+        "I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no&nbsp;competition.", offen=True),
+]) + "\n        </ul>"
+
+ETHIK_EN = """<details class="falte"><summary><span class="format-name">My ethics</span></summary><div class="inhalt">
+          <ul class="punkte">
+            <li>All my sessions are held in a trauma-informed&nbsp;way.</li>
+            <li>We always begin by arriving together and connecting with our&nbsp;resources.</li>
+            <li>You can step out at any time and listen to your&nbsp;body.</li>
+            <li>Before breath journeys and intense somatic sessions, I check for possible&nbsp;contraindications.</li>
+            <li>Everything is allowed to be there, everything is an invitation. Nothing is a&nbsp;must.</li>
+            <li>Sometimes the experience we need right now is that nothing happens at all. And that’s just as valuable as an intense&nbsp;release.</li>
+            <li>From a certain group size, a suitable person holds the space with&nbsp;me.</li>
+            <li>At the end there’s always time for integration and, depending on the setting, an optional&nbsp;sharing.</li>
+            <li>After the sessions I’m still there for participants if needed, in person or&nbsp;online.</li>
+            <li>I never film without agreement and consent, and never close up during intimate and vulnerable&nbsp;moments.</li>
+          </ul>
+        </div></details>"""
+
+ESSEN_EN = """<details class="falte" id="essen">
+        <summary>If you struggle with food and your&nbsp;body</summary>
+        <div class="inhalt">
+          <p>First things first: if you’re struggling with your body and your eating, it is <strong>never your fault</strong>. You are not weak, and there is nothing wrong with you.</p>
+          <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: <strong>food and your body are never the real problem.</strong> They are an expression of something underneath. And that’s exactly what we’re allowed to look at and transform.</p>
+          <p>And that’s exactly what we do in my 1:1&nbsp;journey too, with my method Spirit of Body and Breath.</p>
+          <p>At the same time, let me be really clear: “getting rid of” food or losing weight as fast as possible <strong>is not the goal of my work</strong>.</p>
+          <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. <strong>This is your nervous system protecting you.</strong></p>
+          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first.<br><strong>It’s allowed to take&nbsp;time.</strong></p>
+          <p><strong>My motto: acceptance before weight&nbsp;loss.</strong></p>
+          <p>I know how impossible that might sound. But that’s exactly the point: <strong>your worth doesn’t depend on your weight.</strong> It is untouchable.</p>
+          <p>When we understand why our body carries the weight, we can stop fighting against it. And we can step out of the game the system drills into us: that we have to live up to any ideals at all. Then <strong>change can come from love</strong> instead of hate.</p>
+          <p>The goal of my work is always to develop <strong>a loving relationship with yourself</strong>. It’s about learning to navigate towards your goals step by step, from a healthy intention.</p>
+        </div>
+      </details>"""
+
+
+def bausteine_en(datei):
+    s = datei[:-5]
+    unterwegs = UNTERWEGS_EN.replace("<p>", "<p><strong>In person:</strong> ", 1) if s == "group-sessions" else UNTERWEGS_EN
+    return {
+        "kopf": kopf_en(datei), "fuss": FUSS_EN, "kennenlernen": KENNENLERNEN_EN + "\n    " + THERAPIE_EN,
+        "einladung": EINLADUNG_EN, "einladung-anfrage": EINLADUNG_ANFRAGE_EN, "essen": ESSEN_EN,
+        "ende": ende_en(s), "unterwegs": unterwegs, "sessions": SESSIONS_EN, "ethik": ETHIK_EN,
+    }
+
+
+def bausteine(datei):
+    if datei in SEITEN_EN:
+        return bausteine_en(datei)
+    s = datei[:-5]
+    # Bei den Gruppen&nbsp;Sessions steht davor „Online: …“, darum hier „Offline: …“ (Lilly 27.12.2026)
     unterwegs = UNTERWEGS.replace("<p>", "<p><strong>Offline:</strong> ", 1) if s == "gruppen-sessions" else UNTERWEGS
     return {
         "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN + "\n    " + THERAPIE,
@@ -243,6 +450,8 @@ unter|bewusste unter|drücken unter|drückten unterschied|lichen unver|bindlich 
 verletz|lichen verschie|dene verschie|denen verschie|densten vertrau|liche weiter|zuentwickeln
 wieder|erkennst wunder|vollen zeremo|niellen zusammen|kommen Überlebens|modus
 """.split()
+# Dasselbe für sehr lange englische Wörter (bewusst wenige, sonst wirkt es zerhackt)
+SILBEN += "contra|indications neuro|plasticity neocolo|nialism psycho|therapy".split()
 TRENNEN = {w.replace("|", ""): w.replace("|", "&shy;") for w in SILBEN}
 TRENN_MUSTER = re.compile(r"(?<![\w-])(?<!&shy;)(" + "|".join(sorted(TRENNEN, key=len, reverse=True)) + r")(?!\w)(?!&shy;)")
 
@@ -264,7 +473,7 @@ def trennen(text):
 
 def main():
     fehler = []
-    for datei in SEITEN:
+    for datei in [*SEITEN, *SEITEN_EN]:
         pfad = W / datei
         text = pfad.read_text(encoding="utf-8")
         teile = bausteine(datei)
@@ -295,7 +504,7 @@ def main():
         pfad.write_text(text, encoding="utf-8")
     if fehler:
         sys.exit("ABBRUCH, bitte prüfen:\n  " + "\n  ".join(sorted(set(fehler))))
-    print(f"{len(SEITEN)} Seiten aktualisiert.")
+    print(f"{len(SEITEN) + len(SEITEN_EN)} Seiten aktualisiert.")
 
 
 if __name__ == "__main__":

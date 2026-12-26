@@ -1,9 +1,12 @@
-/* Verhalten der deutschen Seiten (26.12.2026). en.html nutzt noch site.js. */
+/* Verhalten aller Seiten, Deutsch und Englisch (27.12.2026). Sprache kommt aus <html lang>. */
 (function(){
   'use strict';
   var ruhig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function $(s){ return document.querySelector(s); }
   function alle(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
+
+  var EN = /^en/i.test(document.documentElement.lang || '');
+  function t(de, en){ return EN ? en : de; }
 
   /* ── Alte Links (…/#arbeit usw.) auf die neuen Unterseiten führen ── */
   var ALT = {
@@ -11,6 +14,12 @@
     essen:'meine-arbeit#essen', begleitung:'1-zu-1-angebot', einszueins:'1-zu-1-angebot', gruppen:'gruppenmentoring',
     community:'online-community', offline:'weitere-angebote', gruppenangebote:'gruppen-sessions',
     'offline-1zu1':'1-zu-1-vor-ort', retreat:'retreat', kontakt:'kontakt', hilfe:'hilfe'
+  };
+  if (EN) ALT = {
+    'ueber-mich':'about-me', arbeit:'my-work', methode:'my-work#methode', nerds:'my-work#nerds',
+    essen:'my-work#essen', begleitung:'1-1-journey', einszueins:'1-1-journey', gruppen:'more-offers',
+    community:'more-offers', offline:'more-offers', gruppenangebote:'group-sessions',
+    'offline-1zu1':'1-1-in-person', retreat:'more-offers', kontakt:'contact', hilfe:'help'
   };
   if ($('.hero')){
     var alt = ALT[location.hash.slice(1)];
@@ -139,11 +148,11 @@
     form.addEventListener('submit', function(e){
       e.preventDefault();
       if (form.botcheck.value) return;
-      if (!form.checkValidity()){ meldung.textContent = 'Mir fehlen noch Dein Name oder Deine E-Mail-Adresse.'; return; }
-      if (!SCHARF){ meldung.textContent = 'Das Formular ist noch nicht aktiv. Schreib mir gern direkt per E-Mail.'; return; }
+      if (!form.checkValidity()){ meldung.textContent = t('Mir fehlen noch Dein Name oder Deine E-Mail-Adresse.', 'I’m still missing your name or your email address.'); return; }
+      if (!SCHARF){ meldung.textContent = t('Das Formular ist noch nicht aktiv. Schreib mir gern direkt per E-Mail.', 'The form isn’t active yet. Feel free to email me directly.'); return; }
       var knopf = form.querySelector('[type=submit]');
       knopf.disabled = true;
-      meldung.textContent = 'Einen Moment …';
+      meldung.textContent = t('Einen Moment …', 'One moment …');
       /* text/plain: so nimmt das Google-Skript die Daten ohne Zusatz-Anfrage an */
       fetch(form.dataset.ziel, {
         method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
@@ -155,10 +164,10 @@
         ] })
       }).then(function(r){ return r.json(); }).then(function(d){
         if (!d || !d.ok) throw new Error((d && d.fehler) || 'unbekannt');
-        meldung.textContent = 'Angekommen. Ich melde mich bei Dir.';
+        meldung.textContent = t('Angekommen. Ich melde mich bei Dir.', 'It’s arrived. I’ll get back to you.');
         form.reset();
       }).catch(function(){
-        meldung.textContent = 'Das hat gerade nicht geklappt. Schreib mir gern direkt per E-Mail.';
+        meldung.textContent = t('Das hat gerade nicht geklappt. Schreib mir gern direkt per E-Mail.', 'That didn’t work just now. Feel free to email me directly.');
       }).then(function(){ knopf.disabled = false; });
     });
   }

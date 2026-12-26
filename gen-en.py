@@ -13,6 +13,9 @@ auf Deutsch — alles zwischen <!--nur-de--> und <!--/nur-de--> faellt raus.
 Nach jeder Aenderung an index.html erneut laufen lassen:
     python3 gen-en.py
 """
+import sys
+sys.exit("GESPERRT seit 27.12.2026: Die englischen Seiten sind jetzt eigene Dateien (en.html, about-me.html, …).\n"
+         "Bitte dort direkt bearbeiten und danach python3 gen-seiten.py laufen lassen.")
 import re
 import sys
 from pathlib import Path

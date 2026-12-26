@@ -62,9 +62,9 @@
       ]
     },
 
-    /* 03a 1:1-Begleitung online */
+    /* 03a 1:1 Begleitung online */
     einszueins: {
-      titel: [`Aus der 1:1-Begleitung`, `From the 1:1 journey`],
+      titel: [`Aus der 1:1 Begleitung`, `From the 1:1 journey`],
       liste: [
         { text: [`Ich habe meinen Körper sehr gehasst und mich so für ihn geschämt, und ich wünschte mir so sehr eine Veränderung. Jedes Mal, wenn ich in Gesellschaft war, habe ich mich mit anderen Frauen verglichen […]. Und ich habe mich als Versagerin gefühlt. Nach unserer Zusammenarbeit fühlt es sich leichter an. Ich bin sanfter zu mir, liebevoller, verständnisvoller. Klar, die Trigger kommen hin und wieder mal auf, aber dennoch nicht mehr so mit dieser Intensität und ich registriere sie bewusster. […] Ich war abends immer sehr unruhig und habe dann gerne zu Schokolade gegriffen. Das hat sich tatsächlich verändert. Ich fühle diese abendliche Unruhe nicht mehr so stark. […] Und gerade dieser liebevolle Umgang und die Sanftmut mit mir selbst ist die größte Errungenschaft aus diesem Coaching.`,
                  `I really hated my body and was so ashamed of it, and I wished so much for a change. Every time I was around other people, I compared myself to other women […]. And I felt like a failure. After our work together, it feels lighter. I am gentler with myself, more loving, more understanding. Sure, the triggers still come up now and then, but no longer with that intensity, and I notice them more consciously. […] In the evenings I was always very restless and would reach for chocolate. That has actually changed. I don't feel that evening restlessness as strongly anymore. […] And it is exactly this loving way of treating myself, this gentleness with myself, that is the biggest achievement of this coaching.`],
@@ -144,9 +144,9 @@
       ]
     },
 
-    /* 04b 1:1-Session vor Ort */
+    /* 04b 1:1 Session vor Ort */
     vorort: {
-      titel: [`Aus meinen 1:1‑Sessions`, `From my 1:1 sessions`],
+      titel: [`Aus meinen 1:1 Sessions`, `From my 1:1 sessions`],
       liste: [
         { text: [`Diese erste Breathwork-Session mit dir hat mich auf so vielen Ebenen berührt. Du hast einen Raum geschaffen, in dem ich mich von Anfang bis Ende gesehen, gehalten und vollkommen sicher gefühlt habe. Ich hätte mir mein erstes Breathwork-Erlebnis wirklich nicht schöner vorstellen können. Deine ruhige, achtsame und gleichzeitig so präsente Art hat es mir ermöglicht, mich ganz auf den Prozess einzulassen und mich auf das einzulassen, was gerade da sein wollte. Danke für diesen wundervollen ersten Einstieg ins Breathwork, deine Begleitung und vor allem für diesen absoluten Safe Space. 🙏🏼`,
                  `This first breathwork session with you touched me on so many levels. You created a space in which I felt seen, held and completely safe from beginning to end. I truly couldn't have imagined a more beautiful first breathwork experience. Your calm, mindful and at the same time so present way made it possible for me to fully engage in the process and to open up to whatever wanted to be there. Thank you for this wonderful first introduction to breathwork, your guidance and above all for this absolute safe space. 🙏🏼`],
@@ -191,7 +191,7 @@
     ]
   };
 
-  /* Online-Community (27.12., Lilly): gleiches Karussell wie überall, neun kurze Stimmen, damit die Punkte in eine Zeile passen */
+  /* Online Community (27.12., Lilly): gleiches Karussell wie überall, neun kurze Stimmen, damit die Punkte in eine Zeile passen */
   window.STIMMEN.community = {
     titel: LAUFBAND.titel, fuss: LAUFBAND.fuss,
     /* zwei längere Stimmen aus Online-Gruppen vorn, damit das Feld aussieht wie auf den anderen Seiten */

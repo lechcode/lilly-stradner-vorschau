@@ -6,21 +6,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/en.html"/>
   </url>
   <url>
-    <loc>https://lillystradner.de/en.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/en.html"/>
-  </url>
-  <url>
     <loc>https://lillystradner.de/ueber-mich</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/ueber-mich"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/about-me"/>
   </url>
   <url>
     <loc>https://lillystradner.de/meine-arbeit</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/meine-arbeit"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/my-work"/>
   </url>
   <url>
     <loc>https://lillystradner.de/1-zu-1-angebot</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/1-zu-1-angebot"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/1-1-journey"/>
   </url>
   <url>
     <loc>https://lillystradner.de/weitere-angebote</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/weitere-angebote"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/more-offers"/>
   </url>
   <url>
     <loc>https://lillystradner.de/gruppenmentoring</loc>
@@ -30,17 +33,70 @@
   </url>
   <url>
     <loc>https://lillystradner.de/gruppen-sessions</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/gruppen-sessions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/group-sessions"/>
   </url>
   <url>
     <loc>https://lillystradner.de/1-zu-1-vor-ort</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/1-zu-1-vor-ort"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/1-1-in-person"/>
   </url>
   <url>
     <loc>https://lillystradner.de/retreat</loc>
   </url>
   <url>
     <loc>https://lillystradner.de/kooperationen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/kooperationen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/collaborations"/>
   </url>
   <url>
     <loc>https://lillystradner.de/kontakt</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/contact"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/about-me</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/ueber-mich"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/about-me"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/my-work</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/meine-arbeit"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/my-work"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/1-1-journey</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/1-zu-1-angebot"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/1-1-journey"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/more-offers</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/weitere-angebote"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/more-offers"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/group-sessions</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/gruppen-sessions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/group-sessions"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/1-1-in-person</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/1-zu-1-vor-ort"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/1-1-in-person"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/collaborations</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/kooperationen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/collaborations"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/contact"/>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/en.html"/>
   </url>
 </urlset>
