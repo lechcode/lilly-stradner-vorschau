@@ -199,13 +199,12 @@
       .concat([5, 3, 6, 0, 8, 10].map(function(i){ return LAUFBAND.liste[i]; }))
   };
 
-  /* 1:1 vor Ort (27.12., Lilly): weitere 1:1-Stimmen, auch aus Online-Sessions, darum heißt der Titel „Aus meinen 1:1-Sessions“ */
+  /* 1:1 vor Ort (27.12., Lilly): nur Stimmen, die wirklich aus Sessions vor Ort sind */
+  window.STIMMEN.vorort.titel = [`Aus meinen Sessions vor\u00a0Ort`, `From my in-person sessions`];
   window.STIMMEN.vorort.liste.push(
-    mitVorschau(E[4], `Ich hätte vorher nicht gedacht, dass sich in einer einzigen Session etwas so tiefes bewegen kann.`,
-      `I wouldn't have thought beforehand that something so deep could move in a single session.`),
-    window.STIMMEN.breathwork.liste[2],
-    mitVorschau(E[2], `Meine Beziehung zum Atmen hat sich schon verändert, ich atme mittlerweile mit mehr Volumen und bin auch nicht mehr so schnell außer Atem.`,
-      `My relationship with breathing has already changed: I now breathe with more volume and don't get out of breath so quickly anymore.`)
+    window.STIMMEN.breathwork.liste[1],
+    window.STIMMEN.breathwork.liste[0],
+    window.STIMMEN.rage.liste[0]
   );
 
   /* Kooperationen (27.12., Lilly): die stärksten Stimmen für Veranstalterinnen, vor allem aus Gruppensessions */
