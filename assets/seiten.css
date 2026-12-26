@@ -389,8 +389,9 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   .fenster.fenster .fenster-bild{left:auto; right:0; top:0; width:50%; height:100%; transform:none !important}
   .fenster.fenster .fenster-inhalt{--links:max(2.5rem, 50vw - var(--buehne) / 2); width:calc(50vw - var(--links)); margin-left:var(--links); padding-right:2rem; text-align:left; color:var(--tinte); text-shadow:none}
   .fenster.fenster h1{font-size:clamp(2.5rem, 3.9vw, 3.6rem)}
-  .fenster-bild.hoeher{object-position:50% 9% !important}
+  .fenster-bild.hoeher{object-position:50% 30% !important}
   .gesicht .fenster-bild,.ganz .fenster-bild{object-position:50% 20% !important}
+  .fenster .fenster-bild[src*="fenster-arbeit"]{object-position:50% 31% !important}
 
   /* Foto mitten im Text: Farbe aus dem Foto, das Foto läuft weich und leicht durchsichtig hinein (Lilly 27.12., nie schwarz) */
   .fenster.fenster-text{--feld:#3B3A25; width:100%; margin-left:0; min-height:30rem; padding:0; background:var(--feld); border-radius:var(--rund)}
@@ -407,11 +408,19 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   .angebot{display:grid; grid-template-columns:var(--halb); column-gap:var(--luecke); align-items:start}
   .angebot > * + *,.angebot > * + .lese:has(> h2:first-child){margin-top:0}
   .karte-dabei{position:sticky; top:110px; background:var(--sand); border-radius:var(--rund); padding:2.2rem}
-  .buehne > .paare + .angebot,.buehne > .angebot + .angebot{margin-top:var(--a-gross)}
+  .buehne > .einstieg + .angebot,.buehne > .angebot + .angebot{margin-top:var(--a-gross)}
+  /* Kurzer Text neben kurzem Feld: beide gleich hoch */
+  .angebot.gleich{align-items:stretch}
+  .gleich > .lese{display:flex; flex-direction:column; justify-content:center}
+  .gleich > .karte-dabei{position:static}
+  /* Einstieg: Absätze untereinander, damit klar ist, wo man anfängt zu lesen (Lilly 27.12.) */
+  .buehne > .einstieg{max-width:none}
+  .einstieg > p{max-width:48rem}
+  .nur-handy{display:none}
   /* Kurze Absätze stehen zu zweit nebeneinander */
   .buehne > .paare{display:grid; grid-template-columns:var(--halb); column-gap:var(--luecke); row-gap:var(--a-mittel); max-width:none}
   .buehne > .paare > *{margin-top:0}
-  .paare > .markiert,.paare > p:last-child:nth-child(odd):not(.markiert ~ p, .ganz-breit ~ p),.paare > .ganz-breit{grid-column:1 / -1}
+  .paare > .markiert,.paare > p:last-child:nth-child(odd):not(.markiert ~ p){grid-column:1 / -1}
   .buehne > :is(.hinweis,.falten){max-width:none}
   .falte .inhalt{max-width:var(--spalte-text)}
   .buehne > .lese:has(+ h2.mittig),.fuer-wen > .tempo{text-align:center}

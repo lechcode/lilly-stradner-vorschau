@@ -153,7 +153,7 @@ EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
 EINLADUNG_ANFRAGE = """<section class="einladung">
   <div class="lese reveal">
     <h2>Kontakt</h2>
-    <p>Du hast Interesse,<br>eine Anfrage oder eine&nbsp;Idee?<br>Schreib mir einfach über das&nbsp;Formular.</p>
+    <p>Du hast Interesse, <br class="nur-handy">eine Anfrage oder eine&nbsp;Idee?<br>Schreib mir einfach über das&nbsp;Formular.</p>
     <p><a class="knopf" href="kontakt#nachricht-schreiben">Nachricht schreiben</a></p>
   </div>
 </section>"""
@@ -304,7 +304,7 @@ EINLADUNG_EN = f"""<section class="einladung links" id="kennenlernen">
 EINLADUNG_ANFRAGE_EN = """<section class="einladung">
   <div class="lese reveal">
     <h2>Contact</h2>
-    <p>You’re interested,<br>have a request or an&nbsp;idea?<br>Just write to me through the&nbsp;form.</p>
+    <p>You’re interested, <br class="nur-handy">have a request or an&nbsp;idea?<br>Just write to me through the&nbsp;form.</p>
     <p><a class="knopf" href="contact#nachricht-schreiben">Send a message</a></p>
   </div>
 </section>"""
