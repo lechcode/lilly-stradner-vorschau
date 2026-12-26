@@ -152,6 +152,9 @@ main :is(p,h1,h2,h3,blockquote,figcaption,.punkte,.weg-liste):not(.stimmen-band 
 .fenster-text .satz-gross{text-align:center}
 
 /* ── Hervorhebungen ── */
+/* Überschrift zwischen zwei Boxen: oben und unten gleich viel Abstand (Lilly 26.12.) */
+.buehne > .methode + .markiert,
+.buehne > :is(.falten,.kacheln) + :is(h2,.lese:has(> h2:only-child)){margin-top:var(--a-mittel)}
 .markiert,.pergament{background:var(--bordeaux); color:var(--auf-bordeaux); border-radius:var(--rund); padding:1.6rem 1.4rem; font:400 var(--g-h3)/1.4 var(--kopf)}
 .pergament{text-align:center; text-wrap:balance}
 .markiert strong{font-weight:400}
