@@ -423,7 +423,7 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   .paare > .markiert,.paare > p:last-child:nth-child(odd):not(.markiert ~ p){grid-column:1 / -1}
   .buehne > :is(.hinweis,.falten){max-width:none}
   .falte .inhalt{max-width:var(--spalte-text)}
-  .buehne > .lese:has(+ h2.mittig),.fuer-wen > .tempo{text-align:center}
+  .fuer-wen > .tempo{text-align:center}
   .buehne > :is(.lese,.magazin,.hinweis,.fenster-text) + :is(.magazin,.paare){margin-top:var(--a-gross)}
 
   /* Startseite */
