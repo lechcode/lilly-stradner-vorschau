@@ -200,7 +200,7 @@ def trennen(text):
     inhalt, main_zu, fuss = rest.partition("</main>")
 
     def absatz(m):
-        if re.search(r'class="[^"]*(unterzeile|beruf|satz-gross)', m[1]) or 'class="kachel"' in m[2]:
+        if re.search(r'class="[^"]*(unterzeile|satz-gross)', m[1]) or 'class="kachel"' in m[2]:
             return m[0]
         stuecke = re.split(r"(<h3.*?</h3>|<summary.*?</summary>|<[^>]+>)", m[2], flags=re.S)
         return m[1] + "".join(t if t.startswith("<") else TRENN_MUSTER.sub(lambda w: TRENNEN[w[1]], t)
