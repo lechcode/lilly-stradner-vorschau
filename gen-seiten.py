@@ -114,11 +114,18 @@ KENNENLERNEN = f"""<p>Wenn Du neugierig geworden bist, starten wir ganz entspann
       <p class="klein kursiv">Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
       <p><a class="knopf" {CALL}>Check-in-Call vereinbaren</a></p>"""
 
+# Steht nur hier und damit überall gleich: direkt unter dem Weg zum Call (Lilly 26.12.2026)
+THERAPIE = """<div class="hinweis klein">
+      <p>Ich bin <strong>keine Therapeutin und keine Ärztin</strong>. Ich biete keine ärztliche oder therapeutische Behandlung an, sondern somatische Prozessbegleitung.</p>
+      <p>Falls Du Dir nicht sicher bist, ob meine Arbeit das Richtige für Dich ist, oder Du offene Fragen hast, klären wir das in Ruhe im persönlichen Gespräch.</p>
+    </div>"""
+
 EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
   <div class="lese">
     <h2>Lass uns kennenlernen</h2>
     {KENNENLERNEN}
     <p class="klein">Du hast erst mal eine konkrete Frage? <a href="kontakt#nachricht-schreiben">Schreib mir eine Nachricht</a>.</p>
+    {THERAPIE}
   </div>
 </section>"""
 
@@ -134,32 +141,27 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
 ESSEN = """<details class="falte" id="essen">
         <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper hast</summary>
         <div class="inhalt">
-          <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach. Und mit Dir ist nichts falsch!</p>
+          <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach und mit Dir ist nichts falsch.</p>
           <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: <strong>Das Essen und Dein Körper sind nie das eigentliche Problem.</strong> Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
           <p>Und genau das machen wir auch in meiner 1:1-Begleitung, mit meiner Methode Spirit of Body and Breath.</p>
           <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen <strong>ist nicht das Ziel meiner Arbeit</strong>.</p>
-          <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
-          <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren. <strong>Es darf dauern.</strong></p>
+          <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchen wirst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
+          <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren.<br><strong>Es&nbsp;darf&nbsp;dauern.</strong></p>
           <p><strong>Meine Devise: Annahme vor Abnahme.</strong></p>
           <p>Ich weiß, wie unmöglich das klingen mag. Doch genau darum geht es: <strong>Dein Wert hängt nicht an Deinem Gewicht.</strong> Er ist unantastbar.</p>
           <p>Wenn wir verstehen, warum unser Körper das Gewicht trägt, können wir aufhören, gegen ihn zu kämpfen. Und wir können aus dem Spiel aussteigen, das uns das System eintrichtert: dass wir überhaupt irgendwelchen Idealen entsprechen müssen. Dann darf <strong>Veränderung aus Liebe</strong> entstehen statt aus Hass.</p>
           <p>Ziel meiner Arbeit ist es immer, <strong>einen liebevollen Umgang mit Dir selbst</strong> zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
-          <p>Wenn Du gerade mitten in einer akuten Essstörung steckst, ist ärztliche oder therapeutische Begleitung der erste wichtige Schritt. Meine Arbeit ersetzt keine Therapie und keinen Arztbesuch, kann aber gut zusätzlich oder im Anschluss funktionieren. Sprich mich im Check-in-Call gern darauf an, dann schauen wir gemeinsam darauf.</p>
-          <p>{schluss}</p>
         </div>
       </details>"""
 
 
 def bausteine(datei):
     s = datei[:-5]
-    schluss = ('Wenn dieser Ansatz für Dich stimmig klingt, <a href="#kennenlernen">lass uns kennenlernen</a>!'
-               if s == "1-zu-1-angebot" else
-               'Wenn dieser Ansatz für Dich stimmig klingt, schau Dir meine <a href="1-zu-1-angebot">1:1-Begleitung</a> an und lass uns kennenlernen!')
     unter = "\n".join("  " + link(z, t, s) for z, t in UNTER)
     return {
-        "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN,
+        "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN + "\n    " + THERAPIE,
         "einladung": EINLADUNG, "einladung-anfrage": EINLADUNG_ANFRAGE,
-        "essen": ESSEN.replace("{schluss}", schluss),
+        "essen": ESSEN,
         "unternav": f'<nav class="unternav" aria-label="Weitere Angebote">\n{unter}\n</nav>',
     }
 
@@ -167,7 +169,7 @@ def bausteine(datei):
 # Lange Wörter bekommen im Fließtext eine unsichtbare Trennstelle (|), damit sie nicht
 # ganz in die nächste Zeile rutschen (Lilly 26.12.2026). Neues langes Wort: hier ergänzen.
 SILBEN = """
-Abhängig|keiten Ankündi|gungs|kanal Anteile|arbeit Arbeits|kontexte Aufar|beitung Aufmerk|samkeit
+Abhängig|keiten Ankündi|gungs|kanal Glaubens|sätze Unterbe|wusstem zielorien|tiertes Anteile|arbeit Arbeits|kontexte Aufar|beitung Aufmerk|samkeit
 Austausch|runden Beglei|tungen Bindungs|muster Bundes|weites Einver|ständnis Einzel|session Empfin|dungen
 Energie|arbeit Entschei|dung Erinne|rungen Ess|störungen Ess|verhalten Familien|systeme Frauen|kreise
 Fress|anfälle Funktio|nieren Ganzheit|liche Gemein|schaft Gemütlich|keit Gesell|schaft Gleich|zeitig

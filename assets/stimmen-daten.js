@@ -187,6 +187,19 @@
     ]
   };
 
+  /* Meine Arbeit (26.12., Lilly): Stimmen, die zeigen, was sich im Körper bewegt. */
+  var A = window.STIMMEN.arbeit.liste;
+  window.STIMMEN.arbeit.liste = [
+    A[0],
+    mitVorschau(window.STIMMEN.gruppe.liste[0], `Vor dem Mentoring habe ich mich und meinen Körper eher als getrennt voneinander erlebt […]. Jetzt habe ich viel mehr Verständnis für mich und meinen Körper und kann ihn mit liebevollem Blick betrachten.`,
+      `Before the mentoring, I experienced myself and my body as rather separate […]. Now I have much more understanding for myself and my body and can look at it with loving eyes.`),
+    E[3],
+    mitVorschau(window.STIMMEN.breathwork.liste[0], `Ich konnte so viel loslassen, durcharbeiten und vor allem auch wirklich durchfühlen und durchleben.`,
+      `I was able to release so much, work through it and above all really feel it and live through it.`),
+    A[1],
+    window.STIMMEN.rage.liste[0]
+  ];
+
   /* 04a unter dem Anfrage-Knopf (05.12.): Stimmen aus Sessions gemischt, läuft von selbst.
      Breathwork und Female Rage von oben, dazu kurze Sätze aus dem Laufband.
      Bei den kurzen Sätzen kommt auf Englisch der Übersetzungshinweis in die Unterschrift. */
