@@ -184,7 +184,8 @@ a[href^="tel:"]{white-space:nowrap}
 @keyframes pfeil{0%,100%{opacity:.35; transform:none} 50%{opacity:1; transform:translateX(var(--weg))}}
 .skala-legende{display:flex; justify-content:space-between; font-size:var(--g-klein); color:var(--tinte-2); font-feature-settings:"lnum" 1}
 .skala-antwort{margin-top:var(--a-mittel); min-height:3.4em}
-[data-platzhalter]{color:var(--tinte-2)}
+.skala-antwort p{text-wrap:balance}
+.skala-antwort p + p{margin-top:.7em}
 
 /* ── Bilder ── */
 .bilderreihe ol{list-style:none; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:.45rem}

@@ -89,7 +89,7 @@
       skala.style.setProperty('--wert', regler.value / 10);
     };
     var antwortZeigen = function(){
-      var w = +regler.value, b = w >= 9 ? 'hoch' : w >= 7 ? 'gut' : w >= 4 ? 'mitte' : 'tief';
+      var w = +regler.value, b = w >= 9 ? 'hoch' : w >= 6 ? 'gut' : w >= 3 ? 'mitte' : 'tief';
       antworten.forEach(function(a){ a.hidden = a.dataset.bereich !== b; });
     };
     ['pointerdown', 'keydown'].forEach(function(ev){ regler.addEventListener(ev, function(){ skala.classList.add('beruehrt'); }); });
