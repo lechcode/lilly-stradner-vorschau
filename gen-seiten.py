@@ -12,7 +12,7 @@ direkt bearbeitet. Nur was zwischen <!--baustein:name--> und
     einladung      die 3 Schritte als Einladung am Seitenende
     einladung-anfrage   Einladung am Seitenende (Nachricht schreiben)
     essen          Aufklappfeld „Essen und Körper“
-    ende           Abschluss der Seiten mit eigenem Anfrage-Knopf
+    ende           Wegweiser am Seitenende (alle Seiten außer Start und Übersicht)
     sessions       Liste aller Gruppen-Sessions (Gruppen-Sessions, Kooperationen)
     ethik          Aufklappfeld „Meine Ethik“ (Gruppen-Sessions, Kooperationen)
     unterwegs      wo Lilly gerade ist (Gruppen, 1:1 vor Ort, Kooperationen)
@@ -145,26 +145,27 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
   </div>
 </section>"""
 
-# Steht am Ende jeder Angebotsseite (Lilly 27.12.2026)
-ZURUECK = """<nav class="wege" aria-label="Weiter auf der Website">
-      <a href="weitere-angebote">← Alle Angebote</a>
-      <a href="meine-arbeit">← Meine Arbeit</a>
-      <a href="ueber-mich">← Über mich</a>
-    </nav>"""
-
-# Für Seiten, die schon einen eigenen Anfrage-Knopf haben
-ENDE = f"""<section class="einladung">
+# Wegweiser am Seitenende: von jeder Seite überall hin (Lilly 27.12.2026).
+# Auf den Angebotsseiten „Zurück zu den Angeboten“, sonst „Weitere Angebote“. Die eigene Seite fehlt.
+def ende(s):
+    ziele = [("weitere-angebote", "Zurück zu den Angeboten" if s in ANGEBOTE else "Weitere Angebote"),
+             ("1-zu-1-angebot", "1:1-Begleitung"), ("meine-arbeit", "Meine Arbeit"), ("ueber-mich", "Über mich")]
+    links = "\n".join(f'      <a href="{z}">← {n}</a>' for z, n in ziele if z != s)
+    return f"""<section class="einladung">
   <div class="lese">
-    {ZURUECK}
+    <nav class="wege" aria-label="Weiter auf der Website">
+{links}
+    </nav>
   </div>
 </section>"""
+
 
 UNTERWEGS = """<p>Im Sommer bin ich meist in <strong>Deutschland</strong> (Raum Köln, Bielefeld, Berlin) und an verschiedenen Orten in <strong>Europa</strong>, im Winter in Asien, vor allem in <strong>Indien</strong>. Wo ich gerade bin, siehst Du auf meinem englischen Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
 
 # Steht auf zwei Seiten, wird nur hier gepflegt (Lilly 27.12.2026)
 SESSIONS = """<ul class="falten-liste">
-          <li><details class="falte"><summary><span class="format-name">Signature: Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span></summary><div class="inhalt"><p>Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu&nbsp;kommen.</p><p>Über verschiedene Übungen tauchen wir in den Körper ein und erforschen, was gesehen werden will. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu&nbsp;sein.</p><p>In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt&nbsp;kommen.</p></div></details></li>
-          <li><details class="falte"><summary><span class="format-name">Signature: Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper&nbsp;zuzulassen?</p><p>Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p>Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem&nbsp;Weg.</p><p>Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu&nbsp;entwickeln.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name"><span class="signature">Signature</span>Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span></summary><div class="inhalt"><p>Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu&nbsp;kommen.</p><p>Über verschiedene Übungen tauchen wir in den Körper ein und erforschen, was gesehen werden will. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu&nbsp;sein.</p><p>In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt&nbsp;kommen.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name"><span class="signature">Signature</span>Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper&nbsp;zuzulassen?</p><p>Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p>Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem&nbsp;Weg.</p><p>Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu&nbsp;entwickeln.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
           <li><details class="falte"><summary><span class="format-name">Somatische Sessions</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Schattenarbeit, Anteilearbeit, Arbeit mit dem inneren Kind und&nbsp;mehr.</p><p>Hier geben wir dem Raum, was wir sonst oft weghaben wollen. Nicht nur im Kopf, sondern mit dem ganzen Körper: fühlen, bewegen, erleben. Die Einladung, alles da sein zu lassen und neue Referenzerfahrungen für unser System zu&nbsp;machen.</p><p>Mögliche Themen: Schatten, Anteile, inneres Kind, bestimmte Emotionen, Systeme und vieles&nbsp;mehr.</p></div></details></li>
           <li><details class="falte"><summary><span class="format-name">Verbundene Atemreisen</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Conscious Connected&nbsp;Breathwork.</p><p>Nach der nötigen Theorie geht es direkt in die verbundene Atemreise. Mit Atemhalten, Tönen und Berührung (wenn Du das möchtest) kannst Du tief mit Dir selbst in Kontakt kommen. Alles darf da&nbsp;sein.</p></div></details></li>
           <li><details class="falte"><summary><span class="format-name">Workshops: Nervensystem, innere Sicherheit und Selbstwert</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Nervensystemregulation ist in aller Munde. Aber was bedeutet es eigentlich, reguliert zu sein? Nicht, immer ruhig zu sein. Sondern flexibel zu sein und der Situation angemessen zu&nbsp;reagieren.</p><p>Wie wir das erkennen, uns selbst begleiten und mehr Kapazität aufbauen, darum geht es in diesem Workshop. Verstehen und direkt im Körper erfahren. Denn ein chronisch dysreguliertes Nervensystem ist oft genau das, was uns von innerer Sicherheit und einem unantastbaren Selbstwert&nbsp;abhält.</p><p>Und ja … es gibt auch ein paar „Regulationswerkzeuge“.</p></div></details></li>
@@ -206,14 +207,11 @@ ESSEN = """<details class="falte" id="essen">
 
 def bausteine(datei):
     s = datei[:-5]
-    anfrage = EINLADUNG_ANFRAGE
-    if s in ANGEBOTE:
-        anfrage = anfrage.replace("  </div>\n</section>", f"    {ZURUECK}\n  </div>\n</section>")
     return {
         "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN + "\n    " + THERAPIE,
-        "einladung": EINLADUNG, "einladung-anfrage": anfrage,
+        "einladung": EINLADUNG, "einladung-anfrage": EINLADUNG_ANFRAGE,
         "essen": ESSEN,
-        "ende": ENDE, "unterwegs": UNTERWEGS, "sessions": SESSIONS, "ethik": ETHIK,
+        "ende": ende(s), "unterwegs": UNTERWEGS, "sessions": SESSIONS, "ethik": ETHIK,
     }
 
 

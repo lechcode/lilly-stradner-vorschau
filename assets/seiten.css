@@ -237,6 +237,7 @@ a[href^="tel:"]{white-space:nowrap}
 .falten-liste .format-dauer{grid-column:1; grid-row:2}
 .format-dauer,.format-hinweis{font:400 var(--g-klein)/1.4 var(--leib); color:var(--tinte-2)}
 .format-hinweis{display:block; margin-top:.2rem}
+.signature{display:block; width:max-content; margin-bottom:.45rem; padding-bottom:.1rem; border-bottom:2px solid var(--gold); font:600 var(--g-klein)/1.4 var(--leib); letter-spacing:.04em}  /* Lillys eigene Formate, golden unterstrichen */
 .falte .inhalt{padding:.2rem 1.2rem 1.4rem}
 
 /* ── Methode ── */
@@ -278,6 +279,7 @@ a[href^="tel:"]{white-space:nowrap}
 /* ── Einladung am Seitenende: immer Sand ── */
 .einladung{background:var(--sand); text-align:center}
 .einladung.links{text-align:left}
+.einladung + .einladung{padding-top:0}  /* Wegweiser direkt unter einer Einladung */
 
 /* ── Kleines Menü der weiteren Angebote ── */
 /* Kleine Wegweiser: oben auf der Übersicht zu zweit nebeneinander, am Ende der Angebotsseiten untereinander */
