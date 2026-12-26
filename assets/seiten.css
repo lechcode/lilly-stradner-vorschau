@@ -314,7 +314,9 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
 
 /* ── Zwei Teile, die am Computer nebeneinander stehen (am Handy untereinander) ── */
 .zwei > * + *{margin-top:var(--a-gross)}
-.zwei.nah > * + *{margin-top:var(--a-mittel)}
+.zwei.nah > * + *,.magazin > * + *,.fuer-wen > .tempo{margin-top:var(--a-mittel)}
+.buehne > :is(.lese,.magazin,.hinweis) + .magazin,.buehne > .magazin + .lese{margin-top:var(--a-mittel)}
+.buehne > * + .magazin:has(> .lese:first-child > h2){margin-top:var(--a-gross)}
 
 /* ── Stimmen: überall derselbe Aufbau (Texte in stimmen-daten.js) ── */
 .stimmen-band{position:relative; isolation:isolate; overflow:hidden; border-radius:var(--rund); padding:1.75rem 1.2rem; background:#0F3F22; color:#fff; text-align:center}
@@ -365,7 +367,7 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
    Alles darüber gilt fürs Handy und bleibt dort unverändert.
    · Bühne 68rem breit. Lesetext bleibt schmal (--spalte-text), Fotos, Kacheln, Stimmen nutzen die ganze Breite.
    · Kopfbild: Titel links auf Sand, Foto rechts im Hochformat, ohne Verdunklung. So ist das Foto fast ganz zu sehen.
-     Ausnahme .quer: echtes Querformat-Foto über die ganze Breite.
+     Überall genau die Hälfte, Foto und Fläche treffen sich in der Mitte (Lilly 27.12.).
    · Dieselben drei Abstände wie am Handy, nur --a-gross ist größer.
    ═════════════════════════════════════════════════════════════════════ */
 @media (min-width:900px){
@@ -377,19 +379,32 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   .markiert,.pergament,.hinweis{padding:2rem 2.2rem}
 
   /* Kopfbild */
-  .fenster:not(.quer){background:var(--sand); min-height:min(86vh, 50vw); padding:6rem 0 3rem; place-items:center start}
-  .fenster:not(.quer)::after{display:none}
-  .fenster:not(.quer) .fenster-bild{left:auto; right:0; top:0; width:46%; height:100%; transform:none !important}
-  .fenster:not(.quer) .fenster-inhalt{--links:max(2.5rem, 50vw - var(--buehne) / 2); width:calc(54vw - var(--links)); margin-left:var(--links); padding-right:2rem; text-align:left; color:var(--tinte); text-shadow:none}
-  .fenster h1{font-size:var(--g-titel)}
+  .fenster.fenster{background:var(--sand); min-height:min(86vh, 50vw); padding:6rem 0 3rem; place-items:center start}
+  .fenster.fenster::after{display:none}
+  .fenster.fenster .fenster-bild{left:auto; right:0; top:0; width:50%; height:100%; transform:none !important}
+  .fenster.fenster .fenster-inhalt{--links:max(2.5rem, 50vw - var(--buehne) / 2); width:calc(50vw - var(--links)); margin-left:var(--links); padding-right:2rem; text-align:left; color:var(--tinte); text-shadow:none}
+  .fenster.fenster h1{font-size:clamp(2.5rem, 3.9vw, 3.6rem)}
+  .fenster-bild.hoeher{object-position:50% 9% !important}
   .gesicht .fenster-bild,.ganz .fenster-bild{object-position:50% 20% !important}
-  .fenster.quer{min-height:min(80vh, 46vw)}
-  .quer .fenster-bild{top:0; height:100%; transform:none !important}
 
-  /* Foto mitten im Text: Text links, Foto rechts, als ein Feld */
-  .fenster.fenster-text{width:100%; margin-left:0; min-height:30rem; padding:0; background:#1d1310; border-radius:var(--rund)}
+  /* Foto mitten im Text: Farbe aus dem Foto, das Foto läuft weich und leicht durchsichtig hinein (Lilly 27.12., nie schwarz) */
+  .fenster.fenster-text{--feld:#3B3A25; width:100%; margin-left:0; min-height:30rem; padding:0; background:var(--feld); border-radius:var(--rund)}
+  .fenster.fenster-text.kerze{--feld:#52302A}
   .fenster.fenster-text .fenster-inhalt{width:54%; margin-left:0; padding:3.5rem; color:#fff}
+  .fenster.fenster-text .fenster-bild{width:62%; opacity:.62; -webkit-mask-image:linear-gradient(90deg, transparent, #000 45%); mask-image:linear-gradient(90deg, transparent, #000 45%)}
   .fenster-text .satz-gross{text-align:left; font-size:var(--g-h2)}
+
+  /* Lange Texte wie im Magazin: links Überschrift, Zitat oder Fotos (bleiben beim Lesen stehen), rechts der Text */
+  .magazin{display:grid; grid-template-columns:23rem minmax(0,1fr); column-gap:4.5rem; align-items:start}
+  .magazin > * + *{margin-top:0}
+  .magazin > :first-child{position:sticky; top:110px}
+  .magazin .bilderreihe ol{grid-template-columns:1fr 1fr; gap:1.2rem 1rem}
+  /* Kurze Absätze stehen zu zweit nebeneinander */
+  .buehne > .paare{display:grid; grid-template-columns:1fr 1fr; column-gap:4.5rem; row-gap:var(--a-mittel); max-width:none}
+  .buehne > .paare > *{margin-top:0}
+  .paare > .markiert,.paare > p:last-child:nth-child(odd):not(.markiert ~ p){grid-column:1 / -1}
+  .buehne > .hinweis{max-width:none}
+  .buehne > :is(.lese,.magazin,.hinweis,.fenster-text) + :is(.magazin,.paare){margin-top:var(--a-gross)}
 
   /* Startseite */
   .hero{padding-top:8.5rem}
@@ -426,6 +441,7 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   /* Nebeneinander */
   .zwei{display:grid; grid-template-columns:1fr 1fr; column-gap:4.5rem; align-items:start}
   .zwei > * + *,.zwei.nah > * + *{margin-top:0}
+  .fuer-wen > .tempo{grid-area:2 / 1 / auto / span 2; width:100%; max-width:var(--spalte-text); margin:var(--a-gross) auto 0}
   .zwei.nah{align-items:center}
   .zwei .bild img{aspect-ratio:4/5}
   .zwei.weg{grid-template-columns:.8fr 1fr}
