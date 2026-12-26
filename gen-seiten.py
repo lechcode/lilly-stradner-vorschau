@@ -139,7 +139,7 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
 </section>"""
 
 ESSEN = """<details class="falte" id="essen">
-        <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper hast</summary>
+        <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper&nbsp;hast</summary>
         <div class="inhalt">
           <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach und mit Dir ist nichts falsch.</p>
           <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: <strong>Das Essen und Dein Körper sind nie das eigentliche Problem.</strong> Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
