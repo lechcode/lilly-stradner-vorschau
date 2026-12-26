@@ -203,7 +203,7 @@ SEITEN.append(dict(
       <p>Diese Website setzt <strong>keine Cookies</strong> und bindet <strong>kein Tracking</strong> ein.
         Die Schriften liegen auf demselben Server wie die Seite, beim Besuch entsteht also keine
         Verbindung zu Google oder anderen Anbietern. Verarbeitet wird nur, was Du selbst über eines der
-        Formulare schickst. Für die Anmeldung zur Community und zu den Wartelisten nutze ich Dienste von Google (mehr dazu unten).</p>
+        Formulare schickst. Für das Kontaktformular, die Anmeldung zur Community und die Wartelisten nutze ich Dienste von Google (mehr dazu unten).</p>
 
       <h2>Verantwortliche</h2>
       <p>Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
@@ -218,9 +218,13 @@ SEITEN.append(dict(
 
       <h2>Kontaktformular</h2>
       <p>Wenn du das Formular nutzt, werden Name, E-Mail-Adresse, Betreff und Nachricht an Lilly
-        weitergeleitet. Die Übermittlung läuft über einen Server der Schönbach &amp; Storz GbR
-        (Cloudflare Workers, Standort EU). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um
+        weitergeleitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um
         die Anbahnung einer Zusammenarbeit geht, sonst Art. 6 Abs. 1 lit. f DSGVO.</p>
+      <p>Die Angaben werden über ein Google-Skript (Google Apps Script) in eine Google-Tabelle in meinem
+        Google-Konto geschrieben, und ich bekomme eine Kopie per E-Mail (Gmail). Anbieter ist die Google
+        Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Eine Übermittlung an die Google LLC
+        in die USA ist dabei nicht ausgeschlossen. Google ist nach dem EU-US Data Privacy Framework
+        zertifiziert.</p>
       <p>Deine Nachricht wird gelöscht, sobald sie erledigt ist und keine gesetzlichen
         Aufbewahrungsfristen entgegenstehen.</p>
 
@@ -302,7 +306,7 @@ SEITEN.append(dict(
       <p>This website sets <strong>no cookies</strong> and uses <strong>no tracking</strong>. The fonts
         are served from the same server as the page, so visiting it makes no connection to Google or any
         other provider. The only data processed is what you send through one of the forms yourself. For
-        signing up to the community and the waiting lists, I use services provided by Google (see below).</p>
+        the contact form, signing up to the community and the waiting lists, I use services provided by Google (see below).</p>
 
       <h2>Controller</h2>
       <p>Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
@@ -316,9 +320,12 @@ SEITEN.append(dict(
 
       <h2>Contact form</h2>
       <p>If you use the form, your name, email address, subject and message are forwarded to Lilly.
-        Transmission runs through a server operated by Schönbach &amp; Storz GbR (Cloudflare Workers,
-        EU location). The legal basis is Art. 6(1)(b) GDPR where the message concerns starting to work
+        The legal basis is Art. 6(1)(b) GDPR where the message concerns starting to work
         together, otherwise Art. 6(1)(f) GDPR.</p>
+      <p>The information is written into a Google Sheet in my Google account by a Google script (Google
+        Apps Script), and I receive a copy by email (Gmail). The provider is Google Ireland Limited, Gordon
+        House, Barrow Street, Dublin 4, Ireland. A transfer to Google LLC in the USA cannot be ruled out.
+        Google is certified under the EU-US Data Privacy Framework.</p>
       <p>Your message is deleted once it has been dealt with, unless retention periods require
         otherwise.</p>
 

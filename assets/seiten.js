@@ -129,9 +129,10 @@
   }
 
   /* ── Kontaktformular ──
-     SCHARF erst auf true stellen, wenn Lechcode den Empfänger eingerichtet hat
-     (siehe Anleitung in site.js). Solange false, wird NICHTS verschickt. */
-  var SCHARF = false, form = $('#form');
+     Verschickt über Lillys Google-Skript (material/google/formulare.gs, Eintrag „kontakt“),
+     Adresse steht als data-ziel am Formular in kontakt.html.
+     Eingeschaltet am 26.12.2026. SCHARF = false schaltet den Versand wieder aus. */
+  var SCHARF = true, form = $('#form');
   if (form){
     var meldung = $('#meldung'), thema = new URLSearchParams(location.search).get('thema');
     if (thema) form.thema.value = thema;
@@ -140,14 +141,25 @@
       if (form.botcheck.value) return;
       if (!form.checkValidity()){ meldung.textContent = 'Mir fehlen noch Dein Name oder Deine E-Mail-Adresse.'; return; }
       if (!SCHARF){ meldung.textContent = 'Das Formular ist noch nicht aktiv. Schreib mir gern direkt per E-Mail.'; return; }
+      var knopf = form.querySelector('[type=submit]');
+      knopf.disabled = true;
       meldung.textContent = 'Einen Moment …';
-      fetch('https://lechcode-api.nameless-waterfall-55e5.workers.dev/contact', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ site: 'lilly-stradner', name: form.name.value, email: form.email.value, thema: form.thema.value, message: form.message.value })
+      /* text/plain: so nimmt das Google-Skript die Daten ohne Zusatz-Anfrage an */
+      fetch(form.dataset.ziel, {
+        method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ formular: 'kontakt', seite: location.href, bestaetigungen: [], felder: [
+          { frage: 'Name', antwort: form.elements.name.value.trim() },
+          { frage: 'E-Mail-Adresse', antwort: form.elements.email.value.trim() },
+          { frage: 'Worum geht es', antwort: form.elements.thema.value.trim() },
+          { frage: 'Nachricht', antwort: form.elements.message.value.trim() }
+        ] })
       }).then(function(r){ return r.json(); }).then(function(d){
-        meldung.textContent = d.meldung || (d.ok ? 'Angekommen. Ich melde mich bei Dir.' : 'Das hat nicht geklappt. Schreib mir gern direkt.');
-        if (d.ok) form.reset();
-      }).catch(function(){ meldung.textContent = 'Das hat gerade nicht geklappt. Versuch es später noch einmal.'; });
+        if (!d || !d.ok) throw new Error((d && d.fehler) || 'unbekannt');
+        meldung.textContent = 'Angekommen. Ich melde mich bei Dir.';
+        form.reset();
+      }).catch(function(){
+        meldung.textContent = 'Das hat gerade nicht geklappt. Schreib mir gern direkt per E-Mail.';
+      }).then(function(){ knopf.disabled = false; });
     });
   }
 })();

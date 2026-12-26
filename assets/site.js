@@ -272,12 +272,9 @@
   ctaPruefen();
 
   /* ── Formular ──
-     SCHARF auf true stellen, sobald der Worker den Slug kennt:
-       1. plattform/worker/recipients.js → 'lilly-stradner' eintragen
-       2. Domain in ALLOWED_ORIGINS aufnehmen
-       3. npx wrangler deploy
-     Solange false, sagen wir ehrlich, dass nichts gesendet wird. */
-  var SCHARF = false;
+     Verschickt über Lillys Google-Skript (material/google/formulare.gs, Eintrag „kontakt“),
+     wie auf der deutschen Kontaktseite. SCHARF = false schaltet den Versand aus. */
+  var SCHARF = true;
   var form = document.getElementById('form'),
       meldung = document.getElementById('meldung');
 
@@ -296,18 +293,19 @@
     }
     meldung.style.color = '#C9B7A4';
     meldung.textContent = T.moment;
-    fetch('https://lechcode-api.nameless-waterfall-55e5.workers.dev/contact', {
-      method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({
-        site:'lilly-stradner',
-        name: form.name.value, email: form.email.value,
-        thema: form.thema.value, message: form.message.value
-      })
+    fetch('https://script.google.com/macros/s/AKfycbxu4wqUYeg35pvNa4mQlfB65obCKqUgfc02YzerqcwwBrvkfvERK_j0oRrUYC6PMZGFAQ/exec', {
+      method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body: JSON.stringify({ formular:'kontakt', seite: location.href, bestaetigungen: [], felder: [
+        { frage:'Name', antwort: form.elements.name.value.trim() },
+        { frage:'E-Mail-Adresse', antwort: form.elements.email.value.trim() },
+        { frage:'Worum geht es', antwort: form.elements.thema.value.trim() },
+        { frage:'Nachricht', antwort: form.elements.message.value.trim() }
+      ] })
     })
     .then(function(r){ return r.json(); })
     .then(function(d){
       meldung.style.color = d.ok ? '#7FD79E' : '#F6C9C9';
-      meldung.textContent = d.meldung || (d.ok ? T.da : T.fehler);
+      meldung.textContent = d.ok ? T.da : T.fehler;
       if (d.ok) form.reset();
     })
     .catch(function(){
