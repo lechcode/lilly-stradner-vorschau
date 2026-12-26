@@ -138,18 +138,21 @@ EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
 EINLADUNG_ANFRAGE = """<section class="einladung">
   <div class="lese reveal">
     <h2>Wenn Dich das hier angesprochen hat, melde Dich gern bei&nbsp;mir.</h2>
-    <p>Du hast eine Frage oder eine Idee? Schreib mir einfach.</p>
+    <p>Du hast eine Frage oder eine Idee?<br>Schreib mir einfach.</p>
     <p><a class="knopf" href="kontakt#nachricht-schreiben">Nachricht schreiben</a></p>
-    <p>Mehr über <a href="meine-arbeit">meine Arbeit</a> und <a href="ueber-mich">über mich</a>.</p>
   </div>
 </section>"""
 
-ZURUECK = '<p class="zurueck"><a href="weitere-angebote">← Alle Angebote</a></p>'
+# Steht am Ende jeder Angebotsseite (Lilly 27.12.2026)
+ZURUECK = """<nav class="wege" aria-label="Weiter auf der Website">
+      <a href="weitere-angebote">← Alle Angebote</a>
+      <a href="meine-arbeit">→ Meine Arbeit</a>
+      <a href="ueber-mich">→ Über mich</a>
+    </nav>"""
 
 # Für Seiten, die schon einen eigenen Anfrage-Knopf haben
 ENDE = f"""<section class="einladung">
   <div class="lese">
-    <p>Du kennst mich noch nicht?<br>Hier erfährst Du mehr über <a href="meine-arbeit">meine Arbeit</a> und <a href="ueber-mich">über mich</a>.</p>
     {ZURUECK}
   </div>
 </section>"""

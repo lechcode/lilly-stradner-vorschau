@@ -280,8 +280,11 @@ a[href^="tel:"]{white-space:nowrap}
 .einladung.links{text-align:left}
 
 /* ── Kleines Menü der weiteren Angebote ── */
-/* Weg zurück zur Übersicht, am Ende jeder Angebotsseite */
-.zurueck a{display:inline-flex; align-items:center; min-height:44px}
+/* Kleine Wegweiser: oben auf der Übersicht zu zweit nebeneinander, am Ende der Angebotsseiten untereinander */
+.wege{display:grid; grid-template-columns:auto auto; justify-content:start; column-gap:2rem}
+.wege a{display:inline-flex; align-items:center; min-height:44px; justify-self:start}
+.einladung .wege{grid-template-columns:auto; justify-content:center}
+@media (min-width:700px){.wege,.einladung .wege{grid-template-columns:repeat(4,auto)}}
 
 /* ── Formular ── */
 form .feld + .feld,form .knopf{margin-top:var(--a-mittel)}
