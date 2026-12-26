@@ -139,8 +139,8 @@ EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
 
 EINLADUNG_ANFRAGE = """<section class="einladung">
   <div class="lese reveal">
-    <h2>Wenn Dich das hier angesprochen hat, melde Dich gern bei&nbsp;mir.</h2>
-    <p>Du hast eine Frage oder eine Idee?<br>Schreib mir einfach.</p>
+    <h2>Kontakt</h2>
+    <p>Du hast Interesse,<br>eine Anfrage oder eine&nbsp;Idee?<br>Schreib mir einfach über das&nbsp;Formular.</p>
     <p><a class="knopf" href="kontakt#nachricht-schreiben">Nachricht schreiben</a></p>
   </div>
 </section>"""
