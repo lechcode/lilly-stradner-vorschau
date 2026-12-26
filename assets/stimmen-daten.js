@@ -173,6 +173,21 @@
   /* Startseite (26.12., Lilly): die stärksten Stimmen für Ari, vor allem aus dem 1:1.
      Die langen Texte kommen von oben, hier steht nur der Satz, der zuerst zu sehen ist. */
   var E = window.STIMMEN.einszueins.liste;
+  /* Eine Breathwork-Session vor Ort (08/2026): je nach Seite eine andere Passage, stärkster Satz zuerst (Lilly 27.12.) */
+  var M = {
+    start: { text: [`Vom ersten Moment an habe ich mich bei ihr unglaublich sicher, gesehen und gehalten gefühlt. […] Mit ihren Fragen, ihrer ruhigen, einfühlsamen Stimme und ihrer ganzen Energie hat sie mir von Anfang an das Gefühl gegeben, wirklich zuzuhören. Ich habe mich nicht nur gehört, sondern wirklich gesehen und verstanden gefühlt. […] Ich hätte vorher nicht gedacht, dass sich in einer einzigen Session etwas so tiefes bewegen kann.`,
+                    `From the very first moment I felt incredibly safe, seen and held with her. […] With her questions, her calm, empathetic voice and her whole energy, she gave me the feeling from the start that she was really listening. I didn't just feel heard, but truly seen and understood. […] I wouldn't have thought beforehand that something so deep could move in a single session.`],
+             vorschau: [`Ich habe mich nicht nur gehört, sondern wirklich gesehen und verstanden gefühlt.`, `I didn't just feel heard, but truly seen and understood.`], zeile: Z.einz },
+    arbeit: { text: [`Während der Session kam ich an einen Anteil in mir, bei dem ich einen unglaublich starken Widerstand gespürt habe. […] Sie hat nicht versucht, diesen Widerstand zu übergehen oder mich irgendwohin zu drängen. Stattdessen hat sie mit ihren Fragen und ihrer Art immer wieder neue, sanfte Zugänge geschaffen. So konnte ich mich Stück für Stück immer weiter öffnen, wie es sich für mich natürlich angefühlt hat. […] Dieser Anteil, der sich vorher so traurig, schwer und niederdrückend angefühlt hat, durfte wieder zurück in mein Herz kommen. […] Seitdem fühlt es sich tatsächlich ein bisschen so an, als würde ein leichteres, verbundeneres, fröhlicheres Leben auf mich warten. Nicht, weil dieser Teil von mir verschwunden ist, sondern weil er die Kontrolle abgegeben hat.`,
+                     `During the session I came to a part of me where I felt an incredibly strong resistance. […] She didn't try to override this resistance or push me anywhere. Instead, with her questions and her way of being, she kept creating new, gentle ways in. So I could open up more and more, bit by bit, in the way that felt natural to me. […] This part, which had felt so sad, heavy and oppressive before, was allowed to come back into my heart. […] Since then it actually feels a little as if a lighter, more connected, happier life is waiting for me. Not because this part of me has disappeared, but because it has given up control.`],
+              vorschau: [`Dieser Anteil, der sich vorher so traurig, schwer und niederdrückend angefühlt hat, durfte wieder zurück in mein Herz kommen.`, `This part, which had felt so sad, heavy and oppressive before, was allowed to come back into my heart.`], zeile: Z.einz },
+    vorort: { text: [`Vom ersten Moment an habe ich mich bei ihr unglaublich sicher, gesehen und gehalten gefühlt. […] Ich hatte zu jeder Zeit das Gefühl: Ich darf hier wirklich loslassen. Ich darf mich zeigen. Und alles, was kommt, darf da sein. […] Schon die Vorbereitung war so liebevoll. Lilly hatte den Raum wunderschön gestaltet, einen kleinen Altar vorbereitet […] und sich viel Zeit genommen, mir zu erklären, was mich erwartet. […] Zu keinem Zeitpunkt hatte ich das Gefühl, dass irgendein Zeitplan wichtiger wäre als mein Prozess. […] Sie hat mich in meinem ganz eigenen Tempo wieder zurückkommen lassen und mir genau die Zeit gegeben, die ich gebraucht habe.`,
+                     `From the very first moment I felt incredibly safe, seen and held with her. […] At every moment I had the feeling: I can really let go here. I can show myself. And everything that comes is allowed to be there. […] Even the preparation was so loving. Lilly had arranged the space beautifully, prepared a small altar […] and taken a lot of time to explain to me what to expect. […] At no point did I have the feeling that any schedule was more important than my process. […] She let me come back at my very own pace and gave me exactly the time I needed.`],
+              vorschau: [`Ich darf hier wirklich loslassen. Ich darf mich zeigen. Und alles, was kommt, darf da sein.`, `I can really let go here. I can show myself. And everything that comes is allowed to be there.`], zeile: Z.einz },
+    koop: { text: [`Schon die Vorbereitung war so liebevoll. Lilly hatte den Raum wunderschön gestaltet, einen kleinen Altar vorbereitet […] und sich viel Zeit genommen, mir zu erklären, was mich erwartet. […] Was mich besonders beeindruckt hat, ist Lillys feines Gespür dafür, was es gerade braucht. […] Man spürt einfach, dass sie sehr genau weiß, was sie tut. Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`,
+                   `Even the preparation was so loving. Lilly had arranged the space beautifully, prepared a small altar […] and taken a lot of time to explain to me what to expect. […] What impressed me most is Lilly's fine sense for what is needed right now. […] You can simply feel that she knows very well what she is doing. This mix of warmth, intuition and professionalism is something very special.`],
+            vorschau: [`Man spürt einfach, dass sie sehr genau weiß, was sie tut. Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`, `You can simply feel that she knows very well what she is doing. This mix of warmth, intuition and professionalism is something very special.`], zeile: Z.einz }
+  };
   function mitVorschau(s, de, en){ return { text: s.text, zeile: s.zeile, vorschau: [de, en] }; }
   window.STIMMEN.start = {
     titel: [`Du bist damit nicht allein.`, `You’re not alone in this.`],
@@ -186,8 +201,7 @@
         `Now I have much more understanding for myself and my body and can look at it with loving eyes.`),
       E[2],
       window.STIMMEN.breathwork.liste[1],
-      mitVorschau(E[4], `Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`,
-        `This mix of warmth, intuition and professionalism is something very special.`)
+      M.start
     ]
   };
 
@@ -201,6 +215,7 @@
 
   /* 1:1 vor Ort (27.12., Lilly): nur Stimmen, die wirklich aus Sessions vor Ort sind */
   window.STIMMEN.vorort.titel = [`Aus meinen Sessions vor\u00a0Ort`, `From my in-person sessions`];
+  window.STIMMEN.vorort.liste.unshift(M.vorort);
   window.STIMMEN.vorort.liste.push(
     window.STIMMEN.breathwork.liste[1],
     window.STIMMEN.breathwork.liste[0],
@@ -215,8 +230,7 @@
       { text: [K[0].text[0] + ` […] Und ich habe nicht nur persönlich unglaublich viel für mich mitgenommen, sondern konnte auch nochmal ganz viel lernen und Inspiration für meine eigenen Circles mitnehmen. Gerade zu erleben, wie sicher und liebevoll ein Raum gehalten werden kann, war für mich total wertvoll.`,
                K[0].text[1] + ` […] And I not only took away an incredible amount for myself personally, but was also able to learn a lot and gather inspiration for my own circles. Experiencing how safely and lovingly a space can be held was really valuable for me.`],
         vorschau: K[0].vorschau, zeile: K[0].zeile },
-      mitVorschau(E[4], `Diese Mischung aus Wärme, Intuition und Professionalität ist etwas ganz Besonderes.`,
-        `This mix of warmth, intuition and professionalism is something very special.`),
+      M.koop,
       { text: [`Und obwohl wir mehrere Menschen in der Session waren, habe ich mich die ganze Zeit unglaublich gesehen und gehalten gefühlt.`, `And even though there were several people in the session, I felt incredibly seen and held the whole time.`], zeile: Z.bwg },
       G[0],
       { text: [`Die Art wie du den Raum hältst und leitest, hab ich vorher noch nicht erlebt. So frei und authentisch.`, `I had never experienced the way you hold and guide the space before. So free and authentic.`], zeile: [`Session · 04/2026 · gekürzt`, `Session · 04/2026 · shortened · AI-translated from German`] },
@@ -228,6 +242,7 @@
   var A = window.STIMMEN.arbeit.liste;
   window.STIMMEN.arbeit.liste = [
     A[0],
+    M.arbeit,
     mitVorschau(window.STIMMEN.gruppe.liste[0], `Vor dem Mentoring habe ich mich und meinen Körper eher als getrennt voneinander erlebt […]. Jetzt habe ich viel mehr Verständnis für mich und meinen Körper und kann ihn mit liebevollem Blick betrachten.`,
       `Before the mentoring, I experienced myself and my body as rather separate […]. Now I have much more understanding for myself and my body and can look at it with loving eyes.`),
     E[3],

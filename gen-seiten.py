@@ -123,7 +123,6 @@ FUSS = f"""<footer>
       <a href="hilfe">Hilfe</a>
       <a href="en.html">English version</a>
     </nav>
-    <p class="handschrift">Handgebaut in Landsberg am Lech. Keine Cookies, keine Tracker, Schriften liegen auf diesem Server.</p>
   </div>
 </footer>"""
 
@@ -276,7 +275,6 @@ FUSS_EN = f"""<footer>
       <a href="help">Help</a>
       <a href="./">Deutsche Fassung</a>
     </nav>
-    <p class="handschrift">Handmade in Landsberg am Lech, Germany. No cookies, no trackers, fonts served from this server.</p>
   </div>
 </footer>"""
 

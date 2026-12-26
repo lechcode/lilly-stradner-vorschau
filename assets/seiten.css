@@ -372,7 +372,7 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   :root{--g-titel:clamp(2.9rem, 4.7vw, 4.5rem); --g-h2:2.25rem; --g-h3:1.4rem; --g-text:1.125rem; --g-klein:.95rem; --a-gross:5.5rem; --spalte-text:42rem; --buehne:68rem}
   .buehne,.einladung .lese{width:min(100% - 5rem, var(--buehne))}
   .buehne > :is(.lese,.pergament,.markiert,.hinweis,.bild,.bild-reihe,.falten,.leise),
-  .einladung .lese > :is(form,nav){max-width:var(--spalte-text); margin-inline:auto}
+  .einladung .lese > form{max-width:var(--spalte-text); margin-inline:auto}
   [id]{scroll-margin-top:100px}
   .markiert,.pergament,.hinweis{padding:2rem 2.2rem}
 
@@ -458,10 +458,10 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   #nachricht-schreiben .lese{width:min(100% - 5rem, var(--spalte-text))}
 
   /* Wegweiser und Fuß */
-  .einladung .wege{max-width:none; justify-content:center; column-gap:3rem}
+  .einladung .wege{max-width:none; display:flex; flex-wrap:wrap; justify-content:center; column-gap:3rem}
+  .wege a{white-space:nowrap}
   footer .buehne{display:grid; grid-template-columns:1.2fr 1fr 1.2fr; gap:2rem 3rem; align-items:start}
   footer .buehne > * + *{margin-top:0}
-  .handschrift{grid-column:1 / -1; padding-top:1.5rem; border-top:1px solid #ffffff24}
   .kennenlernen{left:auto; right:2rem; bottom:2rem; transform:translate(0,140%)}
   .cta-zeigen .kennenlernen{transform:none}
 }
