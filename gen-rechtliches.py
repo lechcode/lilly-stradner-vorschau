@@ -197,7 +197,9 @@ SEITEN.append(dict(
       <p>Diese Website setzt <strong>keine Cookies</strong> und bindet <strong>kein Tracking</strong> ein.
         Die Schriften liegen auf demselben Server wie die Seite, beim Besuch entsteht also keine
         Verbindung zu Google oder anderen Anbietern. Verarbeitet wird nur, was Du selbst über eines der
-        Formulare schickst. Für das Kontaktformular, die Anmeldung zur Community und die Wartelisten nutze ich Dienste von Google (mehr dazu unten).</p>
+        Formulare schickst oder mir in einer Zusammenarbeit anvertraust. Für das Kontaktformular, die Anmeldung zur Community
+        und die Wartelisten nutze ich Dienste von Google, für Termine Calendly und für Gespräche WhatsApp, Zoom oder
+        Telegram (mehr dazu unten).</p>
 
       <h2>Verantwortliche</h2>
       <p>Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
@@ -206,12 +208,12 @@ SEITEN.append(dict(
       <p>Diese Seite wird bei <strong>GitHub Pages</strong> gehostet (GitHub Inc., 88 Colin P Kelly Jr
         Street, San Francisco, CA 94107, USA). Beim Abruf werden technisch notwendige Server-Logdaten
         verarbeitet: IP-Adresse, Datum und Uhrzeit, aufgerufene Datei, Browser und Betriebssystem.
-        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO — unser berechtigtes Interesse an einer sicher
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO, mein berechtigtes Interesse an einer sicher
         und zuverlässig ausgelieferten Website. Für die Übermittlung in die USA stützt sich GitHub auf
         die EU-Standardvertragsklauseln.</p>
 
       <h2>Kontaktformular</h2>
-      <p>Wenn du das Formular nutzt, werden Name, E-Mail-Adresse, Betreff und Nachricht an Lilly
+      <p>Wenn Du das Formular nutzt, werden Name, E-Mail-Adresse, Betreff und Nachricht an mich
         weitergeleitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um
         die Anbahnung einer Zusammenarbeit geht, sonst Art. 6 Abs. 1 lit. f DSGVO.</p>
       <p>Die Angaben werden über ein Google-Skript (Google Apps Script) in eine Google-Tabelle in meinem
@@ -264,8 +266,51 @@ SEITEN.append(dict(
       <p>Ich speichere Deine Angaben, bis das Angebot stattgefunden hat oder Du Dich austrägst. Eine Nachricht an
         <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> genügt.</p>
 
+      <h2>Terminbuchung über Calendly</h2>
+      <p>Die Knöpfe für den Check-in-Call führen zu <strong>Calendly</strong> (Calendly, LLC, USA). Erst wenn Du
+        darauf tippst, wird eine Verbindung zu Calendly aufgebaut. Calendly verarbeitet dann technische Daten wie
+        Deine IP-Adresse und kann eigene Cookies setzen. Wenn Du einen Termin buchst, kommen Deine Angaben aus
+        der Buchung dazu, zum Beispiel Name, E-Mail-Adresse, Telefonnummer und Termin.</p>
+      <p>Ich nutze diese Angaben, um den Termin mit Dir zu planen und durchzuführen. Rechtsgrundlage ist
+        Art. 6 Abs. 1 lit. b DSGVO. Calendly ist nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu steht in den
+        <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener">Datenschutzhinweisen von Calendly</a>.
+        Wenn Du Calendly nicht nutzen möchtest, schreib mir einfach eine E-Mail.</p>
+
+      <h2>Gespräche und Sessions über WhatsApp, Zoom und Telegram</h2>
+      <p>Der Check-in-Call läuft als WhatsApp-Anruf oder auf Wunsch über Zoom oder Telegram. Online-Sessions
+        finden über Zoom statt. Dabei verarbeitet der jeweilige Anbieter die Daten, die für das Gespräch nötig sind,
+        zum Beispiel Name, Telefonnummer oder E-Mail-Adresse, IP-Adresse, Zeitpunkt und Dauer sowie Bild und Ton.</p>
+      <ul>
+        <li><strong>WhatsApp:</strong> WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland
+          (<a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener">Datenschutz</a>)</li>
+        <li><strong>Zoom:</strong> Zoom Communications, Inc., 55 Almaden Blvd, San Jose, CA 95113, USA, zertifiziert
+          nach dem EU-US Data Privacy Framework
+          (<a href="https://www.zoom.com/en/trust/privacy/privacy-statement/" target="_blank" rel="noopener">Datenschutz</a>)</li>
+        <li><strong>Telegram:</strong> nur, wenn Du es Dir wünschst
+          (<a href="https://telegram.org/privacy" target="_blank" rel="noopener">Datenschutz</a>)</li>
+      </ul>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Daten können dabei auch außerhalb der EU verarbeitet
+        werden. <strong>Aufgezeichnet wird nur, wenn Du vorher ausdrücklich zugestimmt hast</strong> (Art. 6 Abs. 1
+        lit. a und Art. 9 Abs. 2 lit. a DSGVO). Deine Zustimmung kannst Du jederzeit für die Zukunft
+        widerrufen, dann lösche ich die Aufnahme.</p>
+
+      <h2>Wenn wir zusammenarbeiten</h2>
+      <p>In einer Begleitung oder Session verarbeite ich Deine Kontaktdaten, unsere Vereinbarung, Termine,
+        Zahlungen und das, was Du mir erzählst oder schreibst, auch in der WhatsApp-Begleitung. Rechtsgrundlage ist
+        unser Vertrag (Art. 6 Abs. 1 lit. b DSGVO), für Rechnungen und Zahlungen auch meine gesetzlichen Pflichten
+        (Art. 6 Abs. 1 lit. c DSGVO).</p>
+      <p>Dabei kann es auch um Deine Gesundheit oder andere sehr persönliche Themen gehen. Solche Angaben sind
+        freiwillig, und ich verarbeite sie nur mit Deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a
+        DSGVO). Ich gebe sie nicht weiter.</p>
+      <p>Ich lösche diese Daten, wenn ich sie für unsere Zusammenarbeit nicht mehr brauche. Rechnungen und
+        Zahlungsbelege muss ich so lange aufbewahren, wie es das Gesetz vorschreibt.</p>
+
+      <h2>Links zu Instagram und WhatsApp</h2>
+      <p>Auf dieser Website stehen einfache Links zu meinen Profilen und zur Community. Daten gehen erst dann an
+        den jeweiligen Anbieter, wenn Du darauf tippst. Dort gelten dessen Datenschutzbestimmungen.</p>
+
       <h2>Besondere Kategorien personenbezogener Daten</h2>
-      <p>Bitte schreib uns im Kontaktformular <strong>keine Gesundheitsdaten</strong> — also nichts über
+      <p>Bitte schreib mir im Kontaktformular <strong>keine Gesundheitsdaten</strong>, also nichts über
         Diagnosen, Behandlungen oder Ähnliches. Für alles Persönliche ist das vertrauliche Gespräch
         der richtige Ort, nicht das Kontaktformular.</p>
       <p>Bei der Anmeldung zur Community bestätigst Du, dass keiner der gesundheitlichen Hinweise auf Dich
@@ -275,14 +320,14 @@ SEITEN.append(dict(
 
       <h2>Deine Rechte</h2>
       <ul>
-        <li>Auskunft über die zu dir gespeicherten Daten (Art. 15 DSGVO)</li>
+        <li>Auskunft über die zu Dir gespeicherten Daten (Art. 15 DSGVO)</li>
         <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
         <li>Löschung (Art. 17 DSGVO)</li>
         <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
         <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
         <li>Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO)</li>
       </ul>
-      <p>Eine Nachricht an <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> genügt. Außerdem kannst du dich bei einer
+      <p>Eine Nachricht an <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> genügt. Außerdem kannst Du Dich bei einer
         Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO).</p>
 
       <h2>Keine automatisierte Entscheidungsfindung</h2>
@@ -299,8 +344,9 @@ SEITEN.append(dict(
       <h2>In short</h2>
       <p>This website sets <strong>no cookies</strong> and uses <strong>no tracking</strong>. The fonts
         are served from the same server as the page, so visiting it makes no connection to Google or any
-        other provider. The only data processed is what you send through one of the forms yourself. For
-        the contact form, signing up to the community and the waiting lists, I use services provided by Google (see below).</p>
+        other provider. The only data processed is what you send through one of the forms yourself or share with me when we
+        work together. I use services provided by Google for the contact form, the community sign-up and the waiting
+        lists, Calendly for appointments, and WhatsApp, Zoom or Telegram for calls (see below).</p>
 
       <h2>Controller</h2>
       <p>Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.</p>
@@ -309,11 +355,11 @@ SEITEN.append(dict(
       <p>This site is hosted on <strong>GitHub Pages</strong> (GitHub Inc., 88 Colin P Kelly Jr Street,
         San Francisco, CA 94107, USA). Technically necessary server logs are processed when the page is
         requested: IP address, date and time, file requested, browser and operating system. The legal
-        basis is Art. 6(1)(f) GDPR — our legitimate interest in delivering the site securely and
+        basis is Art. 6(1)(f) GDPR, my legitimate interest in delivering the site securely and
         reliably. GitHub relies on the EU standard contractual clauses for transfers to the USA.</p>
 
       <h2>Contact form</h2>
-      <p>If you use the form, your name, email address, subject and message are forwarded to Lilly.
+      <p>If you use the form, your name, email address, subject and message are forwarded to me.
         The legal basis is Art. 6(1)(b) GDPR where the message concerns starting to work
         together, otherwise Art. 6(1)(f) GDPR.</p>
       <p>The information is written into a Google Sheet in my Google account by a Google script (Google
@@ -365,8 +411,48 @@ SEITEN.append(dict(
       <p>I keep your information until the offer has taken place or you take yourself off the list. An email
         to <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a> is enough.</p>
 
+      <h2>Booking a call through Calendly</h2>
+      <p>The buttons for the check-in call lead to <strong>Calendly</strong> (Calendly, LLC, USA). A connection to
+        Calendly is only made once you tap one of them. Calendly then processes technical data such as your IP
+        address and may set its own cookies. If you book a call, the details from your booking are added, for example
+        your name, email address, phone number and appointment.</p>
+      <p>I use this information to plan and hold the call with you. The legal basis is Art. 6(1)(b) GDPR. Calendly
+        is certified under the EU-US Data Privacy Framework. You can read more in
+        <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener">Calendly's privacy notice</a>.
+        If you'd rather not use Calendly, just send me an email.</p>
+
+      <h2>Calls and sessions on WhatsApp, Zoom and Telegram</h2>
+      <p>The check-in call is a WhatsApp call or, if you prefer, on Zoom or Telegram. Online sessions take place on
+        Zoom. The provider processes the data needed for the call, for example your name, phone number or email
+        address, IP address, time and duration as well as picture and sound.</p>
+      <ul>
+        <li><strong>WhatsApp:</strong> WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Ireland
+          (<a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener">privacy policy</a>)</li>
+        <li><strong>Zoom:</strong> Zoom Communications, Inc., 55 Almaden Blvd, San Jose, CA 95113, USA, certified
+          under the EU-US Data Privacy Framework
+          (<a href="https://www.zoom.com/en/trust/privacy/privacy-statement/" target="_blank" rel="noopener">privacy statement</a>)</li>
+        <li><strong>Telegram:</strong> only if you would like to use it
+          (<a href="https://telegram.org/privacy" target="_blank" rel="noopener">privacy policy</a>)</li>
+      </ul>
+      <p>The legal basis is Art. 6(1)(b) GDPR. Data may also be processed outside the EU. <strong>Sessions are only
+        recorded if you have explicitly agreed beforehand</strong> (Art. 6(1)(a) and Art. 9(2)(a) GDPR). You can
+        withdraw your consent at any time with effect for the future, and I will then delete the recording.</p>
+
+      <h2>When we work together</h2>
+      <p>In a journey or session, I process your contact details, our agreement, appointments, payments and what you
+        tell or write to me, including on WhatsApp between sessions. The legal basis is our contract
+        (Art. 6(1)(b) GDPR) and, for invoices and payments, also my legal obligations (Art. 6(1)(c) GDPR).</p>
+      <p>This can include your health or other very personal topics. Sharing them is up to you, and I only process
+        this information with your explicit consent (Art. 9(2)(a) GDPR). I don't pass it on.</p>
+      <p>I delete this data once I no longer need it for our work together. I have to keep invoices and payment
+        records for as long as the law requires.</p>
+
+      <h2>Links to Instagram and WhatsApp</h2>
+      <p>This website contains simple links to my profiles and the community. Data only goes to the respective
+        provider once you tap them. Their own privacy policies apply there.</p>
+
       <h2>Special categories of personal data</h2>
-      <p>Please do <strong>not</strong> send health data through the contact form — no diagnoses,
+      <p>Please do <strong>not</strong> send health data through the contact form: no diagnoses,
         treatments or similar. A confidential conversation is the right place for anything personal, not a
         contact form.</p>
       <p>When signing up to the community, you confirm that none of the health notes apply to you or that
@@ -395,55 +481,144 @@ SEITEN.append(dict(
     titel="AGB | Lilly Stradner",
     beschreibung="Allgemeine Geschäftsbedingungen für die Begleitungen und Angebote von Lilly Stradner.",
     marke="Rechtliches", ueberschrift="Allgemeine Geschäftsbedingungen",
-    inhalt=f"""    <div class="offen"><strong>Diese Seite ist ein Gerüst, noch kein fertiges Dokument.</strong>
-      Struktur und die Punkte, auf die es ankommt, stehen. Vor der Veröffentlichung sollte eine
-      Anwältin oder ein Anwalt darüberschauen — besonders über Widerruf und Haftung. Sobald Lilly
-      digitale Inhalte wirklich verkauft, kommt eine Widerrufsbelehrung dazu.</div>
-    <div class="spalte">
+    inhalt=f"""    <div class="spalte">
+      <p style="margin-top:1rem">Stand: Dezember 2026</p>
+
       <h2>1 · Geltungsbereich</h2>
-      <p>Diese Bedingungen gelten für alle Begleitungen, Sessions, Gruppenangebote und digitalen
-        Inhalte von Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen.</p>
+      <p>Diese Bedingungen gelten für alle Begleitungen, Sessions, Gruppenangebote und Aufnahmen von mir,
+        Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.
+        Vereinbaren wir schriftlich etwas anderes, zum Beispiel per E-Mail oder WhatsApp, gilt das.</p>
 
-      <h2>2 · Was diese Arbeit ist — und was nicht</h2>
-      <p>Die Begleitung ist eine somatische Prozessbegleitung. Sie ist <strong>keine Heilbehandlung,
+      <h2>2 · Was meine Arbeit ist und was nicht</h2>
+      <p>Ich biete traumainformierte somatische Prozessbegleitung an. Das ist <strong>keine Heilbehandlung,
         keine Psychotherapie und kein Ersatz für ärztliche oder psychotherapeutische Hilfe</strong>.
-        Es wird keine Diagnose gestellt und keine Heilung versprochen.</p>
-      <p>Bei akuten psychischen Krisen, akuten Essstörungen oder behandlungsbedürftigen Erkrankungen
-        ist ärztliche oder psychotherapeutische Behandlung der richtige Weg. Lilly darf eine
-        Begleitung ablehnen oder beenden, wenn sie den Eindruck hat, dass etwas anderes gebraucht wird.</p>
+        Ich stelle keine Diagnosen und verspreche kein bestimmtes Ergebnis.</p>
+      <p>Bei akuten psychischen Krisen, akuten Essstörungen oder behandlungsbedürftigen Erkrankungen ist
+        ärztliche oder psychotherapeutische Behandlung der richtige Weg. Habe ich den Eindruck, dass Du etwas
+        anderes brauchst, darf ich eine Begleitung ablehnen oder beenden. Schon bezahlte Sessions, die
+        dann nicht mehr stattfinden, bekommst Du erstattet.</p>
 
-      <h2>3 · Zustandekommen</h2>
-      <p>Eine Zusammenarbeit kommt zustande, wenn beide Seiten sie ausdrücklich bestätigen — in der
-        Regel nach dem kostenlosen Kennenlerngespräch. Die Darstellung der Angebote auf dieser Website
-        ist noch kein bindendes Angebot.</p>
+      <h2>3 · Wie wir zusammenkommen</h2>
+      <p>Die Angebote auf dieser Website sind eine Einladung, noch kein bindendes Angebot. Der Check-in-Call und
+        die Kennenlern-Session sind kostenlos und verpflichten Dich zu nichts.</p>
+      <p>Ein Vertrag entsteht erst, wenn wir Inhalt, Dauer und Preis besprochen haben, ich Dir alles
+        schriftlich geschickt habe und Du ausdrücklich zugesagt hast.</p>
 
       <h2>4 · Preise und Zahlung</h2>
-      <p>{L('Preise, Fälligkeit und Zahlungsweise ergänzen')}</p>
+      <ul>
+        <li><strong>1:1 Begleitung, 1:1 Sessions vor Ort, Gruppenmentoring, Retreat und Kooperationen:</strong>
+          Der Preis hängt von Umfang und Dauer ab. Wir besprechen ihn persönlich, und Du bekommst ihn vor
+          Deiner Zusage schriftlich.</li>
+        <li><strong>Online Community:</strong> Die Mitgliedschaft und Deine erste Community Session sind kostenlos.
+          Jede weitere Session kostet zwischen 11 und 33 €. Den Betrag wählst Du selbst, so wie es für Dich
+          gerade passt.</li>
+      </ul>
+      <p>Bezahlt wird <strong>vor Beginn</strong>. Bei der 1:1 Begleitung können wir in Absprache Raten
+        vereinbaren. Nach § 19 UStG berechne ich keine Umsatzsteuer (Kleinunternehmerregelung).</p>
 
-      <h2>5 · Termine und Absagen</h2>
-      <p>{L('Absagefrist festlegen — üblich sind 24 oder 48 Stunden')}</p>
+      <h2>5 · Termine verschieben und absagen</h2>
+      <h3>1:1 Begleitung und 1:1 Sessions</h3>
+      <ul>
+        <li>Du kannst Termine <strong>bis 48 Stunden vorher</strong> verschieben, insgesamt höchstens
+          <strong>zweimal</strong> pro Begleitung.</li>
+        <li>Sagst Du später ab oder kommst Du nicht, gilt die Session als genommen.</li>
+        <li>Verschobene Termine holen wir spätestens <strong>2 Wochen nach dem vereinbarten Ende</strong> der
+          Begleitung nach. Danach verfallen sie.</li>
+        <li>Bei Krankheit, einem Todesfall oder höherer Gewalt gelten diese Grenzen nicht. Gib mir
+          Bescheid, sobald Du kannst, dann finden wir gemeinsam eine Lösung.</li>
+      </ul>
+      <h3>Community Sessions</h3>
+      <ul>
+        <li>Du kannst <strong>bis 24 Stunden vorher</strong> kostenlos absagen und bekommst Dein Geld zurück.
+          Danach ist das leider nicht mehr möglich.</li>
+        <li>Eine Session findet <strong>ab 4 Teilnehmerinnen</strong> statt. Sind es weniger, kann ich sie am Tag
+          vorher absagen, und Du bekommst Dein Geld zurück.</li>
+      </ul>
+      <h3>Gruppenmentoring und Retreat</h3>
+      <p>Hier bekommst Du die Bedingungen für Absagen schriftlich, bevor Du buchst.</p>
+      <h3>Wenn ich absagen muss</h3>
+      <p>Dann bekommst Du einen Ersatztermin. Passt er für Dich nicht, bekommst Du Dein Geld für
+        diese Session zurück. Von mir abgesagte Termine verfallen nicht.</p>
 
-      <h2>6 · Digitale Inhalte</h2>
-      <p>Aufnahmen und Kurse sind ausschließlich für den persönlichen Gebrauch bestimmt. Sie dürfen
-        nicht weitergegeben, öffentlich gezeigt oder vervielfältigt werden.</p>
-      <p>{L('Widerrufsbelehrung für digitale Inhalte ergänzen, sobald ein Verkauf stattfindet')}</p>
+      <h2 id="widerruf">6 · Widerrufsrecht</h2>
+      <p>Schließen wir als Verbraucherin oder Verbraucher und Anbieterin einen Vertrag aus der Ferne, zum Beispiel
+        im Call, per E-Mail oder WhatsApp, kannst Du ihn 14 Tage lang widerrufen. Hatten wir in dieser Zeit auf
+        Deinen Wunsch schon Sessions, bezahlst Du nur diese, anteilig vom Gesamtpreis. Für die folgende
+        Belehrung gibt es einen gesetzlichen Mustertext, deshalb steht dort „Sie“.</p>
+      <h3>Widerrufsbelehrung</h3>
+      <p><strong>Widerrufsrecht</strong></p>
+      <p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die
+        Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.</p>
+      <p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Lilly Stradner, c/o Impressumservice Dein-Impressum,
+        Stettiner Str. 41, 35410 Hungen, E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>) mittels einer eindeutigen Erklärung (z. B. ein mit der
+        Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren.
+        Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.</p>
+      <p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des
+        Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+      <p><strong>Folgen des Widerrufs</strong></p>
+      <p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben,
+        einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie
+        eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben),
+        unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über
+        Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe
+        Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde
+        ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte
+        berechnet.</p>
+      <p>Haben Sie verlangt, dass die Dienstleistungen während der Widerrufsfrist beginnen soll, so haben Sie uns
+        einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der
+        Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten
+        Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht.</p>
+      <h3>Wann das Widerrufsrecht endet</h3>
+      <p>Das Widerrufsrecht erlischt vorzeitig, wenn die Leistung vollständig erbracht ist, Du vorher
+        ausdrücklich zugestimmt hast, dass ich vor Ablauf der Widerrufsfrist beginne, und Du bestätigt
+        hast, dass Du davon weißt.</p>
+      <h3>Muster-Widerrufsformular</h3>
+      <p>(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es
+        zurück.)</p>
+      <ul>
+        <li>An Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen,
+          E-Mail <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>:</li>
+        <li>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der
+          folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)</li>
+        <li>Bestellt am (*)/erhalten am (*)</li>
+        <li>Name des/der Verbraucher(s)</li>
+        <li>Anschrift des/der Verbraucher(s)</li>
+        <li>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)</li>
+        <li>Datum</li>
+      </ul>
+      <p>(*) Unzutreffendes streichen.</p>
 
-      <h2>7 · Mitwirkung und Eigenverantwortung</h2>
-      <p>Die Teilnahme geschieht in eigener Verantwortung. Bitte gib vorab Bescheid, wenn gesundheitliche
-        Gründe gegen intensive Atemarbeit sprechen könnten — dazu zählen unter anderem Schwangerschaft,
-        Herz-Kreislauf-Erkrankungen, Epilepsie, Netzhautablösung, schwere psychische Erkrankungen und
-        Operationen in jüngerer Zeit. Im Zweifel bitte vorher ärztlich abklären.</p>
+      <h2>7 · Aufnahmen und Materialien</h2>
+      <p>Aufnahmen, Audiotrainings und Workbooks sind nur für Dich persönlich. Bitte gib sie nicht weiter,
+        veröffentliche und vervielfältige sie nicht. Sessions werden nur aufgezeichnet, wenn alle Beteiligten
+        vorher einverstanden sind.</p>
 
-      <h2>8 · Vertraulichkeit</h2>
-      <p>Alles, was in einer Begleitung besprochen wird, bleibt vertraulich. Das gilt für beide Seiten
-        und auch für Gruppenangebote.</p>
+      <h2>8 · Deine Verantwortung und Deine Gesundheit</h2>
+      <p>Du nimmst in eigener Verantwortung teil und kannst jederzeit eine Pause machen oder aufhören. Bitte sag
+        mir vorher Bescheid, wenn gesundheitliche Gründe gegen intensive Atemarbeit sprechen könnten. Dazu zählen
+        unter anderem Schwangerschaft, Herz-Kreislauf-Erkrankungen, Epilepsie, Netzhautablösung, schwere
+        psychische Erkrankungen und Operationen in jüngerer Zeit. Klär im Zweifel bitte vorher ärztlich ab, ob
+        Du teilnehmen kannst.</p>
 
-      <h2>9 · Haftung</h2>
-      <p>Die Haftung für leicht fahrlässige Pflichtverletzungen ist ausgeschlossen, soweit dadurch nicht
-        wesentliche Vertragspflichten, Leben, Körper oder Gesundheit betroffen sind.</p>
+      <h2>9 · Vertraulichkeit</h2>
+      <p>Was Du mir in einer Begleitung erzählst, bleibt bei mir. In Gruppen gilt für alle: Was andere
+        teilen, bleibt in der Gruppe. Gesetzliche Pflichten und Situationen, in denen jemand ernsthaft in Gefahr
+        ist, sind davon ausgenommen.</p>
 
-      <h2>10 · Schlussbestimmungen</h2>
-      <p>Es gilt deutsches Recht. Sollte eine Bestimmung unwirksam sein, bleibt der Rest wirksam.</p>
+      <h2>10 · Vorzeitiges Ende</h2>
+      <p>Eine Begleitung endet mit der vereinbarten Zeit, Du musst sie nicht kündigen. Gesetzliche
+        Kündigungsrechte bleiben für uns beide bestehen.</p>
+
+      <h2>11 · Haftung</h2>
+      <p>Bei Vorsatz und grober Fahrlässigkeit sowie bei Schäden an Leben, Körper oder Gesundheit hafte ich
+        unbeschränkt. Bei leichter Fahrlässigkeit hafte ich sonst nur, wenn ich eine wesentliche Vertragspflicht
+        verletze, und dann nur für den Schaden, der bei einem solchen Vertrag typisch und vorhersehbar ist.
+        Wesentlich sind Pflichten, auf deren Einhaltung Du vertrauen darfst, weil der Vertrag ohne sie nicht
+        sinnvoll durchgeführt werden kann. Eine zwingende gesetzliche Haftung bleibt bestehen.</p>
+
+      <h2>12 · Zum Schluss</h2>
+      <p>Es gilt deutsches Recht. Wohnst Du in einem anderen Land, behältst Du den Schutz, den Dir die zwingenden
+        Verbraucherregeln dort geben. Sollte eine Bestimmung unwirksam sein, bleibt der Rest wirksam.</p>
     </div>"""))
 
 # ── AGB EN ───────────────────────────────────────────────────────────────
@@ -452,53 +627,138 @@ SEITEN.append(dict(
     titel="Terms | Lilly Stradner",
     beschreibung="Terms and conditions for Lilly Stradner's sessions, group offerings and digital content.",
     marke="Legal", ueberschrift="Terms and conditions",
-    inhalt=f"""    <div class="offen"><strong>This page is a framework, not a finished document.</strong>
-      The structure and the points that matter are in place. A lawyer should review it before the site
-      goes live — particularly the cancellation and liability sections. A right-of-withdrawal notice
-      will be added once Lilly actually sells digital content.</div>
-    <div class="spalte">
+    inhalt=f"""    <div class="spalte">
+      <p style="margin-top:1rem">As of December 2026. This is a translation. If the two versions differ, the
+        <a href="agb.html">German version</a> applies.</p>
+
       <h2>1 · Scope</h2>
-      <p>These terms apply to all sessions, group offerings and digital content provided by
-        Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany.</p>
+      <p>These terms apply to all journeys, sessions, group offers and recordings provided by me, Lilly Stradner,
+        c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>.
+        If we agree on something else in writing, for example by email or WhatsApp, that applies.</p>
 
-      <h2>2 · What this work is — and what it is not</h2>
-      <p>This is somatic process facilitation. It is <strong>not medical treatment, not psychotherapy
-        and no substitute for medical or psychotherapeutic care</strong>. No diagnosis is made and no
-        cure is promised.</p>
-      <p>In acute psychological crises, acute eating disorders or conditions requiring treatment,
-        medical or psychotherapeutic care is the right path. Lilly may decline or end a collaboration
-        if she feels something else is needed.</p>
+      <h2>2 · What my work is and what it is not</h2>
+      <p>I offer trauma-informed somatic process facilitation. This is <strong>not medical treatment, not
+        psychotherapy and no substitute for medical or psychotherapeutic care</strong>. I don't make diagnoses
+        and I don't promise a particular result.</p>
+      <p>In acute psychological crises, acute eating disorders or conditions that need treatment, medical or
+        psychotherapeutic care is the right path. If I feel you need something else, I may decline or end our
+        work together. You get a refund for any sessions you have paid for that no longer take place.</p>
 
-      <h2>3 · Formation of contract</h2>
-      <p>A collaboration begins once both sides confirm it explicitly, usually after the free
-        introductory call. The presentation of offerings on this website is not yet a binding offer.</p>
+      <h2>3 · How we come together</h2>
+      <p>The offers on this website are an invitation, not yet a binding offer. The check-in call and the
+        first session to get to know each other come at no cost, no strings attached.</p>
+      <p>A contract only begins once we have talked through content, duration and price, I have sent you
+        everything in writing and you have explicitly said yes.</p>
 
       <h2>4 · Prices and payment</h2>
-      <p>{L('add prices, due dates and payment methods')}</p>
+      <ul>
+        <li><strong>1:1 journey, 1:1 sessions in person, group journey, retreat and collaborations:</strong>
+          The price depends on scope and duration. We talk about it personally, and you get it in writing
+          before you say yes.</li>
+        <li><strong>Online community (in German):</strong> Membership and your first community session come at
+          no cost. Every further session is between €11 and €33. You choose the amount that works for you
+          right now.</li>
+      </ul>
+      <p>Payment is due <strong>before we start</strong>. For the 1:1 journey we can agree on instalments. No VAT
+        is charged in accordance with section 19 of the German VAT Act (small-business regulation).</p>
 
-      <h2>5 · Appointments and cancellations</h2>
-      <p>{L('set a cancellation window — 24 or 48 hours is common')}</p>
+      <h2>5 · Rescheduling and cancelling</h2>
+      <h3>1:1 journey and 1:1 sessions</h3>
+      <ul>
+        <li>You can reschedule <strong>up to 48 hours before</strong> a session, no more than <strong>twice</strong>
+          in total per journey.</li>
+        <li>If you cancel later than that or don't show up, the session counts as taken.</li>
+        <li>We make up for rescheduled sessions no later than <strong>2 weeks after the agreed end</strong> of the
+          journey. After that they expire.</li>
+        <li>These limits don't apply in case of illness, a death or force majeure. Let me know as soon as you
+          can and we'll find a solution together.</li>
+      </ul>
+      <h3>Community sessions</h3>
+      <ul>
+        <li>You can cancel at no cost <strong>up to 24 hours before</strong> and get your money back. After that,
+          a refund is no longer possible.</li>
+        <li>A session takes place with <strong>4 or more participants</strong>. If there are fewer, I may cancel it
+          the day before and you get your money back.</li>
+      </ul>
+      <h3>Group journey and retreat</h3>
+      <p>You receive the cancellation terms in writing before you book.</p>
+      <h3>If I have to cancel</h3>
+      <p>You get a new date. If it doesn't work for you, you get your money back for that session.
+        Sessions I cancel don't expire.</p>
 
-      <h2>6 · Digital content</h2>
-      <p>Recordings and courses are for personal use only. They may not be shared, shown publicly or
-        reproduced.</p>
-      <p>{L('add the right-of-withdrawal notice for digital content once sales begin')}</p>
+      <h2 id="withdrawal">6 · Right of withdrawal</h2>
+      <p>If you enter into a contract with me as a consumer from a distance, for example in a call, by email or
+        on WhatsApp, you can withdraw from it for 14 days. If we already had sessions in that time at your
+        request, you only pay for those, as a share of the total price.</p>
+      <h3>Instructions on withdrawal</h3>
+      <p><strong>Right of withdrawal</strong></p>
+      <p>You have the right to withdraw from this contract within 14 days without giving any reason. The
+        withdrawal period will expire after 14 days from the day of the conclusion of the contract.</p>
+      <p>To exercise the right of withdrawal, you must inform me (Lilly Stradner, c/o Impressumservice
+        Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany, email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>) of your decision to withdraw from
+        this contract by an unequivocal statement (e.g. a letter sent by post or an email). You may use the model
+        withdrawal form below, but it is not obligatory.</p>
+      <p>To meet the withdrawal deadline, it is sufficient for you to send your communication concerning your
+        exercise of the right of withdrawal before the withdrawal period has expired.</p>
+      <p><strong>Effects of withdrawal</strong></p>
+      <p>If you withdraw from this contract, I will reimburse all payments received from you, including the costs
+        of delivery (with the exception of the supplementary costs resulting from your choice of a type of
+        delivery other than the least expensive type of standard delivery offered), without undue delay and in any
+        event not later than 14 days from the day on which I am informed about your decision to withdraw from this
+        contract. I will carry out this reimbursement using the same means of payment as you used for the initial
+        transaction, unless you have expressly agreed otherwise; in any event, you will not incur any fees as a
+        result of this reimbursement.</p>
+      <p>If you requested to begin the performance of services during the withdrawal period, you shall pay me an
+        amount which is in proportion to what has been provided until you have communicated your withdrawal from
+        this contract, in comparison with the full coverage of the contract.</p>
+      <h3>When the right of withdrawal ends</h3>
+      <p>The right of withdrawal ends early once the service has been fully provided, if you had expressly agreed
+        beforehand that I start before the withdrawal period is over and confirmed that you know
+        about this.</p>
+      <h3>Model withdrawal form</h3>
+      <p>(Complete and return this form only if you wish to withdraw from the contract.)</p>
+      <ul>
+        <li>To Lilly Stradner, c/o Impressumservice Dein-Impressum, Stettiner Str. 41, 35410 Hungen, Germany,
+          email <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a>:</li>
+        <li>I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract of sale of the following
+          goods (*)/for the provision of the following service (*)</li>
+        <li>Ordered on (*)/received on (*)</li>
+        <li>Name of consumer(s)</li>
+        <li>Address of consumer(s)</li>
+        <li>Signature of consumer(s) (only if this form is notified on paper)</li>
+        <li>Date</li>
+      </ul>
+      <p>(*) Delete as appropriate.</p>
 
-      <h2>7 · Your own responsibility</h2>
-      <p>Participation is at your own responsibility. Please tell Lilly in advance if there may be
-        health reasons against intensive breathwork — these include pregnancy, cardiovascular
-        conditions, epilepsy, retinal detachment, severe psychiatric conditions and recent surgery.
-        When in doubt, please check with a doctor first.</p>
+      <h2>7 · Recordings and materials</h2>
+      <p>Recordings, audio trainings and workbooks are for you personally. Please don't pass them on, publish or
+        copy them. Sessions are only recorded if everyone involved has agreed beforehand.</p>
 
-      <h2>8 · Confidentiality</h2>
-      <p>Everything discussed stays confidential. This applies to both sides and to group settings.</p>
+      <h2>8 · Your responsibility and your health</h2>
+      <p>You take part at your own responsibility and can pause or stop at any time. Please tell me beforehand if
+        there may be health reasons against intensive breathwork. These include pregnancy, cardiovascular
+        conditions, epilepsy, retinal detachment, severe psychiatric conditions and recent surgery. When in doubt,
+        please check with a doctor first.</p>
 
-      <h2>9 · Liability</h2>
-      <p>Liability for slightly negligent breaches of duty is excluded, unless material contractual
-        obligations, life, body or health are affected.</p>
+      <h2>9 · Confidentiality</h2>
+      <p>What you share with me in our work together stays with me. In groups, this goes for everyone: what
+        others share stays in the group. Legal obligations and situations in which someone is in serious danger
+        are exempt from this.</p>
 
-      <h2>10 · Final provisions</h2>
-      <p>German law applies. Should any provision be invalid, the remainder stays in force.</p>
+      <h2>10 · Ending early</h2>
+      <p>A journey ends after the agreed time, you don't need to cancel it. Statutory rights to terminate remain
+        in place for both of us.</p>
+
+      <h2>11 · Liability</h2>
+      <p>I am fully liable for intent and gross negligence and for harm to life, body or health. In
+        cases of slight negligence, I am otherwise only liable if I breach an essential contractual obligation, and
+        then only for damage that is typical and foreseeable for this kind of contract. Essential obligations are
+        those you may rely on because the contract could not be properly carried out without them. Mandatory
+        statutory liability remains unaffected.</p>
+
+      <h2>12 · Final provisions</h2>
+      <p>German law applies. If you live in another country, you keep the protection given to you by the mandatory
+        consumer rules there. Should any provision be invalid, the rest stays in force.</p>
     </div>"""))
 
 # ── 404 ──────────────────────────────────────────────────────────────────
@@ -508,7 +768,7 @@ SEITEN.append(dict(
     beschreibung="Diese Seite gibt es nicht (mehr). Zurück zur Startseite von Lilly Stradner.",
     marke="Fehler 404", ueberschrift="Hier ist nichts.",
     inhalt="""    <div class="spalte" style="margin-inline:auto">
-      <p>Die Seite, die du suchst, gibt es nicht — oder nicht mehr.
+      <p>Die Seite, die Du suchst, gibt es nicht oder nicht mehr.
         Vielleicht ein Tippfehler in der Adresse?</p>
       <p><a class="zurueck" href="index.html">Zur Startseite</a></p>
     </div>"""))
