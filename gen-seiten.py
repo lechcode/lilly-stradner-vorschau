@@ -12,7 +12,8 @@ direkt bearbeitet. Nur was zwischen <!--baustein:name--> und
     einladung      die 3 Schritte als Einladung am Seitenende
     einladung-anfrage   Einladung am Seitenende (Nachricht schreiben)
     essen          Aufklappfeld „Essen und Körper“
-    unternav       kleines Menü der weiteren Angebote
+    ende           Abschluss der Seiten mit eigenem Anfrage-Knopf
+    unterwegs      wo Lilly gerade ist (Gruppen, 1:1 vor Ort, Kooperationen)
 
 Nach jeder Änderung hier:   python3 gen-seiten.py
 """
@@ -33,15 +34,18 @@ SEITEN = {
     "weitere-angebote.html": "#begleitung",
     "gruppenmentoring.html": "#gruppen",
     "online-community.html": "#community",
-    "offline-und-kooperationen.html": "#offline",
+    "gruppen-sessions.html": "#gruppenangebote",
+    "1-zu-1-vor-ort.html": "#offline-1zu1",
+    "retreat.html": "#retreat",
+    "kooperationen.html": "#offline",
     "kontakt.html": "#kontakt",
     "hilfe.html": "#hilfe",
 }
 
 HAUPT = [("ueber-mich", "Über mich"), ("meine-arbeit", "Meine Arbeit"), ("1-zu-1-angebot", "1:1-Begleitung")]
 NEBEN = [("weitere-angebote", "Weitere Angebote &amp; Kooperationen"), ("kontakt", "Kontakt")]
-UNTER = [("gruppenmentoring", "Gruppenmentoring"), ("online-community", "Online-Community"),
-         ("offline-und-kooperationen", "Offline &amp; Kooperationen")]
+# Jedes weitere Angebot hat eine eigene Seite (Lilly 27.12.2026)
+ANGEBOTE = ("gruppenmentoring", "online-community", "gruppen-sessions", "1-zu-1-vor-ort", "retreat", "kooperationen")
 
 
 def link(ziel, text, seite):
@@ -54,6 +58,9 @@ def kopf(datei):
     # Der schwebende Knopf führt zu den 3 Schritten, dort sitzt der Calendly-Knopf
     eigene = s in ("index", "ueber-mich", "meine-arbeit", "1-zu-1-angebot", "kontakt")
     schritte = "#kennenlernen" if eigene else "1-zu-1-angebot#kennenlernen"
+    # Der Kennenlern-Knopf gehört nur zur langen 1:1-Begleitung, nicht zu den weiteren Angeboten (Lilly 27.12.2026)
+    schwebt = "" if s == "weitere-angebote" or s in ANGEBOTE else \
+        f'<a class="kennenlernen" href="{schritte}">Unverbindlich kennenlernen</a>\n    '
     haupt = "\n".join(f"    <li>{link(z, t, s)}</li>" for z, t in HAUPT)
     neben = "\n".join(f'    <li class="neben">{link(z, t, s)}</li>' for z, t in NEBEN)
     return f"""<a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -68,8 +75,7 @@ def kopf(datei):
     <span><b>Lilly Stradner</b><i>Spirit of Body and Breath</i></span>
   </a>
   <div class="kopf-rechts">
-    <a class="kennenlernen" href="{schritte}">Unverbindlich kennenlernen</a>
-    <nav class="sprache" aria-label="Sprache wählen">
+    {schwebt}<nav class="sprache" aria-label="Sprache wählen">
       <a href="{'./' if s == 'index' else s}" aria-current="true" hreflang="de">DE</a>
       <a href="en.html{SEITEN[datei]}" hreflang="en">EN</a>
     </nav>
@@ -124,7 +130,7 @@ EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
   <div class="lese">
     <h2>Lass uns kennenlernen</h2>
     {KENNENLERNEN}
-    <p class="klein">Du hast erst mal eine konkrete Frage? <a href="kontakt#nachricht-schreiben">Schreib mir eine Nachricht</a>.</p>
+    <p class="klein">Du hast erst mal eine konkrete Frage?<br><a href="kontakt#nachricht-schreiben">Schreib mir eine Nachricht</a>.</p>
     {THERAPIE}
   </div>
 </section>"""
@@ -137,6 +143,18 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
     <p>Mehr über <a href="meine-arbeit">meine Arbeit</a> und <a href="ueber-mich">über mich</a>.</p>
   </div>
 </section>"""
+
+ZURUECK = '<p class="zurueck"><a href="weitere-angebote">← Alle Angebote</a></p>'
+
+# Für Seiten, die schon einen eigenen Anfrage-Knopf haben
+ENDE = f"""<section class="einladung">
+  <div class="lese">
+    <p>Du kennst mich noch nicht?<br>Hier erfährst Du mehr über <a href="meine-arbeit">meine Arbeit</a> und <a href="ueber-mich">über mich</a>.</p>
+    {ZURUECK}
+  </div>
+</section>"""
+
+UNTERWEGS = """<p>Im Sommer bin ich meist in <strong>Deutschland</strong> (Raum Köln, Bielefeld, Berlin) und an verschiedenen Orten in <strong>Europa</strong>, im Winter in Asien, vor allem in <strong>Indien</strong>. Wo ich gerade bin, siehst Du auf meinem englischen Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
 
 ESSEN = """<details class="falte" id="essen">
         <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper&nbsp;hast</summary>
@@ -157,12 +175,14 @@ ESSEN = """<details class="falte" id="essen">
 
 def bausteine(datei):
     s = datei[:-5]
-    unter = "\n".join("  " + link(z, t, s) for z, t in UNTER)
+    anfrage = EINLADUNG_ANFRAGE
+    if s in ANGEBOTE:
+        anfrage = anfrage.replace("  </div>\n</section>", f"    {ZURUECK}\n  </div>\n</section>")
     return {
         "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN + "\n    " + THERAPIE,
-        "einladung": EINLADUNG, "einladung-anfrage": EINLADUNG_ANFRAGE,
+        "einladung": EINLADUNG, "einladung-anfrage": anfrage,
         "essen": ESSEN,
-        "unternav": f'<nav class="unternav" aria-label="Weitere Angebote">\n{unter}\n</nav>',
+        "ende": ENDE, "unterwegs": UNTERWEGS,
     }
 
 

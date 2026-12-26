@@ -219,6 +219,7 @@ a[href^="tel:"]{white-space:nowrap}
 .bilderreihe img{width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:6px}
 .bilderreihe span{display:block; hyphens:manual; margin-top:calc(var(--a-klein) - .15em); text-align:center; font-size:clamp(.66rem, 2.6vw, .875rem); line-height:1.3; color:var(--tinte-2)}
 .bild img,.weg-bild img{width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:var(--rund)}
+.bild.hoch img{aspect-ratio:4/5; max-width:28rem; margin-inline:auto}  /* Hochformat, wenn der ganze Mensch zu sehen sein soll */
 .bild-reihe{display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem}
 .bild-reihe img{width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--rund)}
 
@@ -279,9 +280,8 @@ a[href^="tel:"]{white-space:nowrap}
 .einladung.links{text-align:left}
 
 /* ── Kleines Menü der weiteren Angebote ── */
-.unternav{display:flex; flex-wrap:wrap; gap:.3rem 1.4rem; padding-bottom:.9rem; border-bottom:1px solid var(--linie); font-size:var(--g-klein)}
-.unternav a{display:inline-flex; align-items:center; min-height:44px}
-main .unternav a[aria-current]{color:var(--tinte) !important; text-decoration:none !important}
+/* Weg zurück zur Übersicht, am Ende jeder Angebotsseite */
+.zurueck a{display:inline-flex; align-items:center; min-height:44px}
 
 /* ── Formular ── */
 form .feld + .feld,form .knopf{margin-top:var(--a-mittel)}

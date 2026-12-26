@@ -9,8 +9,8 @@
   var ALT = {
     'ueber-mich':'ueber-mich', arbeit:'meine-arbeit', methode:'meine-arbeit#methode', nerds:'meine-arbeit#nerds',
     essen:'meine-arbeit#essen', begleitung:'1-zu-1-angebot', einszueins:'1-zu-1-angebot', gruppen:'gruppenmentoring',
-    community:'online-community', offline:'offline-und-kooperationen', gruppenangebote:'offline-und-kooperationen#gruppen-sessions',
-    'offline-1zu1':'offline-und-kooperationen#offline-1zu1', retreat:'offline-und-kooperationen#retreat', kontakt:'kontakt', hilfe:'hilfe'
+    community:'online-community', offline:'weitere-angebote', gruppenangebote:'gruppen-sessions',
+    'offline-1zu1':'1-zu-1-vor-ort', retreat:'retreat', kontakt:'kontakt', hilfe:'hilfe'
   };
   if ($('.hero')){
     var alt = ALT[location.hash.slice(1)];
