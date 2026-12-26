@@ -187,6 +187,12 @@
     ]
   };
 
+  /* Online-Community (27.12., Lilly): gleiches Karussell wie überall, neun kurze Stimmen, damit die Punkte in eine Zeile passen */
+  window.STIMMEN.community = {
+    titel: LAUFBAND.titel, fuss: LAUFBAND.fuss,
+    liste: [0, 1, 3, 5, 6, 7, 8, 10, 11].map(function(i){ return LAUFBAND.liste[i]; })
+  };
+
   /* Meine Arbeit (26.12., Lilly): Stimmen, die zeigen, was sich im Körper bewegt. */
   var A = window.STIMMEN.arbeit.liste;
   window.STIMMEN.arbeit.liste = [
