@@ -4,132 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js')</script>
-
-<!-- ENTFERNEN, sobald Impressum + Datenschutz vollstaendig sind und Lilly freigegeben hat -->
-
 <title>Lilly Stradner | Traumainformierte somatische Prozessbegleitung &amp; Breathwork</title>
 <meta name="description" content="Lilly Stradner, traumainformierte somatische Prozessbegleitung. Für eine gesunde, liebevolle Beziehung zu Dir selbst und Deinem Körper. Mit somatischer Arbeit und Breathwork, online und vor Ort. Unverbindlicher Check-in-Call.">
 <link rel="canonical" href="https://lillystradner.de/">
-<link rel="alternate" hreflang="de" href="https://lillystradner.de/">
-<link rel="alternate" hreflang="en" href="https://lillystradner.de/en.html">
-<link rel="alternate" hreflang="x-default" href="https://lillystradner.de/">
-
-<meta property="og:title" content="Lilly Stradner · Spirit of Body and Breath">
+<meta property="og:title" content="Lilly Stradner | Traumainformierte somatische Prozessbegleitung &amp; Breathwork">
 <meta property="og:description" content="Lilly Stradner, traumainformierte somatische Prozessbegleitung. Für eine gesunde, liebevolle Beziehung zu Dir selbst und Deinem Körper. Mit somatischer Arbeit und Breathwork, online und vor Ort. Unverbindlicher Check-in-Call.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<!-- Vorschau-URL, NICHT die spaetere Kundendomain -->
 <meta property="og:url" content="https://lillystradner.de/">
 <meta property="og:image" content="https://lillystradner.de/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#F7F0E6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23792427'/%3E%3Cpath d='M16 7a9 9 0 1 0 9 9 7 7 0 1 1-7-7' fill='none' stroke='%23F7F0E6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
-<!-- Hero-Diptychon vorladen: beide Bilder sind LCP-Kandidaten. -->
-<link rel="preload" as="image" type="image/webp"
-      imagesrcset="assets/img/frueher-440.webp 440w, assets/img/frueher-880.webp 880w"
-      imagesizes="(min-width:900px) 260px, 42vw">
-<link rel="preload" as="image" href="assets/img/heute-neu.jpg" type="image/jpeg">
+<link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/frueher-440.webp 440w, assets/img/frueher-880.webp 880w" imagesizes="42vw">
 <link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
-<!-- ?v=… bei jeder Gestaltungs-Aenderung hochzaehlen, damit Browser die neue Fassung laden (30.11.) -->
-<link rel="stylesheet" href="assets/fonts.css?v=2026-12-05b">
-<link rel="stylesheet" href="assets/tokens.css?v=2026-12-05b">
-<link rel="stylesheet" href="assets/site.css?v=2026-12-05b">
+<!-- ?v=… bei jeder Änderung an CSS oder JS auf ALLEN Seiten hochzählen -->
+<link rel="stylesheet" href="assets/fonts.css?v=2026-12-26d">
+<link rel="stylesheet" href="assets/tokens.css?v=2026-12-26d">
+<link rel="stylesheet" href="assets/seiten.css?v=2026-12-26d">
 </head>
 <body>
-
+<!--baustein:kopf-->
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-
-<!-- Glut-Linie: wandert beim Scrollen mit. Rein dekorativ. -->
 <div class="glutlinie" aria-hidden="true"><span></span></div>
-
-<!-- ══ Kopfleiste ══ Sprache immer sichtbar, nie hinter einem Aufklapper -->
 <header class="kopf">
   <button class="menue-knopf" id="menue" aria-expanded="false" aria-controls="nav">
-    <svg viewBox="0 0 15 11" aria-hidden="true">
-      <line class="b1" x1="0" y1="1" x2="15" y2="1"/>
-      <line class="b2" x1="0" y1="5.5" x2="15" y2="5.5"/>
-      <line class="b3" x1="0" y1="10" x2="15" y2="10"/>
-    </svg>
+    <svg viewBox="0 0 15 11" aria-hidden="true"><line class="b1" x1="0" y1="1" x2="15" y2="1"/><line class="b2" x1="0" y1="5.5" x2="15" y2="5.5"/><line class="b3" x1="0" y1="10" x2="15" y2="10"/></svg>
     <span>Menü</span>
   </button>
-
-  <!-- Brandzeichen (19.11.): mittig in der Leiste, fuehrt zum Seitenanfang.
-       Ersetzt das Siegel, das vorher im Hero stand. -->
-  <div class="kopf-mitte">
-  <a class="kopf-marke" href="#">
-    <img src="assets/img/siegel-120.webp" width="40" height="41" fetchpriority="high"
-         srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="(min-width:1024px) 44px, 34px"
-         alt="Spirit of Body and Breath Logo">
-    <span>
-      <b>Lilly Stradner</b>
-      <i>Spirit of Body and Breath</i>
-    </span>
+  <a class="kopf-marke" href="./">
+    <img src="assets/img/siegel-120.webp" width="40" height="41" srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="34px" alt="">
+    <span><b>Lilly Stradner</b><i>Spirit of Body and Breath</i></span>
   </a>
-  </div>
-
   <div class="kopf-rechts">
-
-  <!-- Runde 2: Lilly will den Kennenlerncall „wirklich ohne Hürde" — deshalb
-       dauerhaft erreichbar. Ab 1024px in der Kopfleiste, darunter schwebt er
-       unten am Rand, sobald der Hero verlassen ist (site.js). -->
-  <a class="kennenlernen" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>
-
-  <nav class="sprache" aria-label="Sprache wählen">
-    <a href="index.html" aria-current="true" hreflang="de">
-      <svg class="flagge" viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="1" y="0" fill="#000"/><rect width="5" height="1" y="1" fill="#D00"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg>
-      DE
-    </a>
-    <a href="en.html" hreflang="en">
-      <svg class="flagge" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="s"><path d="M0 0v30h60V0z"/></clipPath><g clip-path="url(#s)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg>
-      EN
-    </a>
-  </nav>
+    <a class="kennenlernen" href="#kennenlernen">Unverbindlich kennenlernen</a>
+    <nav class="sprache" aria-label="Sprache wählen">
+      <a href="./" aria-current="true" hreflang="de">DE</a>
+      <a href="en.html" hreflang="en">EN</a>
+    </nav>
   </div>
 </header>
-
-<!-- ══ Seitenreiter (ab 900px) ══ -->
-<nav class="rail" aria-label="Kapitel">
-  <a href="#ueber-mich"  data-titel="Über mich"><span class="sr">Über mich</span></a>
-  <a href="#arbeit"      data-titel="Meine Arbeit"><span class="sr">Meine Arbeit</span></a>
-  <a href="#begleitung"  data-titel="Online-Angebote"><span class="sr">Online-Angebote</span></a>
-  <a href="#community"   data-titel="Online-Community"><span class="sr">Online-Community</span></a>
-  <a href="#offline"     data-titel="Offline &amp; Kooperationen"><span class="sr">Offline &amp; Kooperationen</span></a>
-  <a href="#kontakt"     data-titel="Kontakt"><span class="sr">Kontakt</span></a>
-</nav>
-
-<!-- ══ Ausklapp-Navigation ══ Punkte exakt nach Lillys PDF (Runde 2) -->
-<div class="nav" id="nav" data-offen="false">
+<nav class="nav" id="nav" data-offen="false" aria-label="Hauptmenü">
   <ol>
-    <li><a href="#ueber-mich"><span>01</span> Über mich und meine Geschichte</a></li>
-    <li><a href="#arbeit"><span>02</span> Meine Arbeit</a></li>
-    <li class="unter"><a href="#essen" data-aufklappen><span>2a</span> Thema Essen und Körper</a></li>
-    <li><a href="#begleitung"><span>03</span> Online-Angebote</a></li>
-    <li class="unter"><a href="#einszueins"><span>3a</span> 1:1-Begleitung</a></li>
-    <li class="unter"><a href="#gruppen"><span>3b</span> Gruppenmentoring</a></li>
-    <li class="unter"><a href="#community"><span>3c</span> Community</a></li>
-    <li><a href="#offline"><span>04</span> Offline-Angebote</a></li>
-    <li class="unter"><a href="#gruppenangebote"><span>4a</span> Gruppenangebote &amp; Kooperationen</a></li>
-    <li class="unter"><a href="#offline-1zu1"><span>4b</span> 1:1-Sessions</a></li>
-    <li class="unter"><a href="#retreat"><span>4c</span> Retreat</a></li>
-    <li><a href="#kontakt"><span>05</span> Kontakt &amp; Check-in-Call</a></li>
-    <li class="unter"><a href="#hilfe"><span>06</span> Akuthilfe</a></li>
+    <li><a href="ueber-mich">Über mich</a></li>
+    <li><a href="meine-arbeit">Meine Arbeit</a></li>
+    <li><a href="1-zu-1-angebot">1:1-Begleitung</a></li>
+    <li class="neben"><a href="weitere-angebote">Weitere Angebote &amp; Kooperationen</a></li>
+    <li class="neben"><a href="kontakt">Kontakt</a></li>
   </ol>
-</div>
+</nav>
+<!--/baustein:kopf-->
 
 <main id="inhalt">
-
-<!-- ══════════ HERO ══════════
-     Reihenfolge nach Lillys PDF (Runde 2):
-     Bilder → „Transformation ist möglich." → Grundlage → Zeile →
-     ihr neuer Text → Einladung zum Runterscrollen.
-     Das Siegel mit „Spirit of…" steht seit 19.11. oben in der Kopfleiste. -->
 <section class="hero">
-  <!-- 19.11. (Lilly, Runde 4): alle Teile direkt im Raster, in der Handy-
-       Reihenfolge. Desktop: links Text (ca. 60 %), rechts die Fotos, senkrecht
-       mittig. Handy: Ueberschrift, Grundlage, Fotos, Zitat, Absatz, Zeile, Knoepfe. -->
-  <div class="buehne hero-gitter">
+  <div class="buehne">
     <h1>Transformation ist möglich.</h1>
+    <p class="unterzeile">Ich begleite Menschen mit tiefen Wunden in ein erfülltes Leben jenseits von&nbsp;Idealen.</p>
     <div class="dipt">
       <figure>
         <picture>
@@ -140,7 +71,6 @@
                width="440" height="616" fetchpriority="high"
              alt="Lilly vor zehn Jahren in einer Höhle: weißes Shirt, Haare hochgesteckt, vorsichtiges Lächeln.">
         </picture>
-        <!-- Jahreszahl aus den Aufnahmedaten der Dateien — Lilly bestaetigen lassen -->
         <figcaption>Ich, ungefähr bei einer 2</figcaption>
       </figure>
       <figure>
@@ -152,1142 +82,94 @@
         <figcaption>Ich heute: meist zwischen einer 9&nbsp;und&nbsp;10</figcaption>
       </figure>
     </div>
-
-    <!-- 03.12. (Lilly): Skala direkt auf der Startseite. Desktop: neben den Fotos, Handy: unter den Fotos -->
-    <!-- Großer Website-Check: interaktive Skala. Die Zahl wird nirgends gespeichert oder gesendet. -->
-    <!--nur-de-->
+    <!-- Regler: Die Zahl wird nirgends gespeichert oder gesendet. -->
     <div class="skala" id="skala" role="group" aria-labelledby="skala-frage">
-      <p class="skala-frage" id="skala-frage">Sag mal ehrlich: Wie sehr magst Du Dich gerade selbst?</p>
-      <p class="skala-legende" id="skala-legende">0 = gar nicht · 10 = zu 100&nbsp;%</p>
+      <h2 id="skala-frage">Sag mal ehrlich: Wie sehr magst Du Dich gerade&nbsp;selbst?</h2>
+      <output class="skala-zahl" for="skala-wert" aria-hidden="true">5</output>
       <div class="skala-regler">
         <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
-        <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
+        <span class="skala-pfeile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></span>
       </div>
-      <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">Das ist meine Zahl</button><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5a1.5 1.5 0 0 1 3 0V10l.9-.2a1.5 1.5 0 0 1 1.6.7l.2.4.6-.2a1.5 1.5 0 0 1 1.8.9l.1.3.5-.1a1.5 1.5 0 0 1 1.8 1.2l.5 3.4a6 6 0 0 1-1.4 4.8L17 22H9.6l-4.3-5.4a1.5 1.5 0 0 1 2.2-2l1.5 1.4V2.5z"/></svg></p>
+      <p class="skala-legende" id="skala-legende"><span>0 = gar nicht</span><span>10 = zu 100&nbsp;%</span></p>
       <div class="skala-antwort" aria-live="polite">
-        <!-- 04.12. (Lilly): vier Stufen. 0–3 tief, 4–6 mitte, 7–8 gut, 9–10 hoch -->
-        <div data-bereich="hoch" hidden><p>Wow, ich feier Dich! Und falls es morgen mal eine 6 ist: Auch das darf sein. Wir fühlen uns nicht jeden Tag gleich.</p></div>
-        <div data-bereich="gut" hidden><p>Schön, da ist schon ganz viel da. Und vielleicht spürst Du trotzdem: Irgendwas sitzt da noch. Oft sind die letzten Schritte die feinsten. Dafür musst Du nicht noch mehr verstehen. Dein Körper darf es&nbsp;erfahren.</p><p class="skala-call"><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Lass uns kennenlernen</a></p></div>
-        <div data-bereich="mitte" hidden><p>Danke für Deine Ehrlichkeit. Vielleicht kennst Du das: Nach außen funktionierst Du, und innen ist da trotzdem diese Stimme, die nie ganz zufrieden mit Dir ist. An manchen Tagen ist sie leiser, an anderen lauter. Du bist damit nicht falsch. Es gibt Gründe dafür, und die dürfen wir uns&nbsp;anschauen.</p><p class="skala-call"><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Lass uns kennenlernen</a></p></div>
-        <div data-bereich="tief" hidden><p>Danke, dass Du so ehrlich bist. Das braucht Mut. Wenn Du Dich gerade kaum magst, bist Du damit nicht allein, und es ist nicht Deine Schuld. Ich war selbst lange bei einer&nbsp;2.</p><p class="skala-call"><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Lass uns kennenlernen</a></p><p class="skala-hilfe">Wenn es Dir gerade richtig schwer geht: Hier findest Du sofort <a href="#hilfe">Hilfe und Anlaufstellen</a>.</p></div>
+        <p data-bereich="start">Zieh den Punkt auf Deine&nbsp;Zahl.</p>
+        <!-- PLATZHALTER: Lilly schreibt diese vier Texte selbst, bis dahin steht ein Punkt (Lilly 26.12.). -->
+        <p data-bereich="tief" data-platzhalter hidden>.</p>
+        <p data-bereich="mitte" data-platzhalter hidden>.</p>
+        <p data-bereich="gut" data-platzhalter hidden>.</p>
+        <p data-bereich="hoch" data-platzhalter hidden>.</p>
       </div>
     </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="skala" id="skala" role="group" aria-labelledby="skala-frage">
-      <p class="skala-frage" id="skala-frage">Be honest: how much do you like yourself right now?</p>
-      <p class="skala-legende" id="skala-legende">0 = not at all · 10 = 100&nbsp;%</p>
-      <div class="skala-regler">
-        <input type="range" min="0" max="10" step="1" value="5" id="skala-wert" aria-labelledby="skala-frage" aria-describedby="skala-legende">
-        <div class="skala-zahlen" aria-hidden="true"><button type="button" class="skala-zahl" data-zahl="0" tabindex="-1">0</button><button type="button" class="skala-zahl" data-zahl="1" tabindex="-1">1</button><button type="button" class="skala-zahl" data-zahl="2" tabindex="-1">2</button><button type="button" class="skala-zahl" data-zahl="3" tabindex="-1">3</button><button type="button" class="skala-zahl" data-zahl="4" tabindex="-1">4</button><button type="button" class="skala-zahl" data-zahl="5" tabindex="-1">5</button><button type="button" class="skala-zahl" data-zahl="6" tabindex="-1">6</button><button type="button" class="skala-zahl" data-zahl="7" tabindex="-1">7</button><button type="button" class="skala-zahl" data-zahl="8" tabindex="-1">8</button><button type="button" class="skala-zahl" data-zahl="9" tabindex="-1">9</button><button type="button" class="skala-zahl" data-zahl="10" tabindex="-1">10</button></div>
-      </div>
-      <p class="skala-aktion"><output class="skala-anzeige" for="skala-wert" aria-hidden="true">5</output><button class="knopf skala-knopf" type="button">That’s my number</button><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5a1.5 1.5 0 0 1 3 0V10l.9-.2a1.5 1.5 0 0 1 1.6.7l.2.4.6-.2a1.5 1.5 0 0 1 1.8.9l.1.3.5-.1a1.5 1.5 0 0 1 1.8 1.2l.5 3.4a6 6 0 0 1-1.4 4.8L17 22H9.6l-4.3-5.4a1.5 1.5 0 0 1 2.2-2l1.5 1.4V2.5z"/></svg></p>
-      <div class="skala-antwort" aria-live="polite">
-        <div data-bereich="hoch" hidden><p>Wow, I celebrate you! And if it’s a 6 tomorrow: that’s okay too. We don’t feel the same every day.</p></div>
-        <div data-bereich="gut" hidden><p>Beautiful, there’s already so much there. And maybe you still feel it: something is still sitting there. Often the last steps are the most subtle ones. You don’t need to understand even more. Your body gets to experience&nbsp;it.</p><p class="skala-call"><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a></p></div>
-        <div data-bereich="mitte" hidden><p>Thank you for your honesty. Maybe you know this: on the outside you function, and on the inside there’s still this voice that’s never quite happy with you. Some days it’s quieter, some days louder. There’s nothing wrong with you. There are reasons for it, and we can look at them&nbsp;together.</p><p class="skala-call"><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a></p></div>
-        <div data-bereich="tief" hidden><p>Thank you for being so honest. That takes courage. If you can barely like yourself right now, you’re not alone, and it’s not your fault. I was at a 2 for a long time&nbsp;myself.</p><p class="skala-call"><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a></p><p class="skala-hilfe">If things feel really hard right now: here you can find <a href="#hilfe">help and support</a> straight away.</p></div>
-      </div>
+  </div>
+</section>
+<section class="wegweiser">
+  <div class="buehne">
+    <div class="lese reveal">
+      <h2>Jahrelang habe ich mich und meinen Körper gehasst. Heute weiß ich: Wir waren nie das wirkliche&nbsp;Problem.</h2>
+      <p>Online- und später Offline-Räume haben mich genau da rausgeholt. Deshalb ist es heute meine Mission, Dich ebenso <strong>zurück zu Dir</strong> zu begleiten: in eine tiefe, liebevolle Verbindung mit Dir und Deinem Körper, in der Du Dich <strong>sicher fühlst und Dir vertraust</strong>. Denn das ist das Fundament, von dem aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
+      <p><strong>Du musst nichts Schlimmes erlebt haben, um hier richtig zu&nbsp;sein.</strong> „Nicht schlimm genug“ gibt es bei mir&nbsp;nicht.</p>
+      <p class="klein">Traumainformierte somatische Prozessbegleitung &amp;&nbsp;Breathwork</p>
     </div>
-    nur-en-->
-
-    <p class="kern">Jahrelang habe ich mich und meinen Körper gehasst. Heute weiß ich:<br> <em>Wir waren nie das wirkliche Problem.</em></p>
-    <p class="hero-absatz">Online- und später Offline-Räume haben mich genau da rausgeholt. Deshalb ist es heute meine Mission, Dich ebenso <strong>zurück zu Dir</strong> zu begleiten: in eine tiefe, liebevolle Verbindung mit Dir und Deinem Körper, in der Du Dich <strong>sicher fühlst und Dir vertraust</strong>. Denn das ist das Fundament, von dem aus alles andere wachsen kann.&nbsp;<span aria-hidden="true">🌱</span></p>
-
-    <!-- Runde 2: ohne Strich davor, „&" statt Punkt, am Handy in EINER Zeile. -->
-    <p class="zeile">Traumainformierte somatische Prozessbegleitung &amp; Breathwork</p>
-
-    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (start) -->
-    <div class="stimmen-band reveal eff-hoch" data-ort="start">
+    <h2 class="reveal">Schau Dich gern&nbsp;um.</h2>
+    <ul class="kacheln reveal">
+      <li><a class="kachel" href="ueber-mich"><img src="assets/img/fenster-meer-700.jpg" alt="" loading="lazy" decoding="async"><span><b>Über mich</b><span>Von tiefem Selbsthass zu echter Selbstannahme.</span></span></a></li>
+      <li><a class="kachel" href="meine-arbeit"><img src="assets/img/fenster-arbeit-700.jpg" style="object-position:60% 18%" alt="" loading="lazy" decoding="async"><span><b>Meine Arbeit</b><span>Vom Verstand in den Körper. In die Verkörperung.</span></span></a></li>
+      <li><a class="kachel" href="1-zu-1-angebot"><img src="assets/img/online-580.webp" alt="" loading="lazy" decoding="async"><span><b>1:1-Begleitung</b><span>Für Dich, wenn Du es ernst meinst mit Dir.</span></span></a></li>
+    </ul>
+    <p class="leise"><a href="weitere-angebote">Weitere Angebote &amp; Kooperationen</a></p>
+  </div>
+</section>
+<section class="nur-stimmen">
+  <div class="buehne">
+    <div class="stimmen-band reveal eff-hoch" data-cta-ab data-ort="start">
       <img class="stimmen-bild" style="object-position:50% 40%" src="assets/img/session-saal-hoch-1320.webp" srcset="assets/img/session-saal-hoch-700.webp 700w, assets/img/session-saal-hoch-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
       <div class="stimmen" data-stimmen="start" data-auto></div>
     </div>
-    <div class="hero-wege">
-      <a class="weiter-runter" href="#ueber-mich" aria-label="Weiter zu Über mich"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
   </div>
 </section>
-
-
-
-<!-- ══════════ 01 · ÜBER MICH ══════════
-     Text 1:1 aus Lillys PDF (Runde 2). -->
-<section id="ueber-mich" class="hat-fenster boden-rosa">
-  <div class="fenster" data-fenster>
-    <img class="fenster-bild" src="assets/img/fenster-meer-1100.jpg" srcset="assets/img/fenster-meer-700.jpg 700w, assets/img/fenster-meer-1100.jpg 1100w" sizes="100vw" style="object-position:50% 22%" loading="lazy" decoding="async" alt="Lilly sitzt bei Sonnenuntergang im Meer und hält das Gesicht ins Licht.">
-    <div class="fenster-inhalt">
-    <div class="kapitel-kopf reveal"><p class="marke">01 · Über mich und meine Geschichte</p></div>
-    <div class="kapitel-kopf reveal"><h2>Von tiefem Selbsthass zu echter Selbstannahme.</h2></div>
-    </div>
-  </div>
-  <div class="buehne">
-    <!-- W12: Trigger-Hinweis vor der Geschichte. -->
-    <div class="hinweis reveal">
-      <strong>Kurz vorweg:</strong> In diesem Kapitel spreche ich offen über Essstörung, Suizidgedanken und sexuelle Gewalt. Wenn Dir das gerade zu nah geht, springe hier gern direkt zu <a href="#arbeit">meiner Arbeit</a>.
-      <!--nur-de-->
-      Und wenn es Dir gerade akut schlecht geht, findest Du <a href="#hilfe">hier Hilfe und Anlaufstellen</a>.
-      <!--/nur-de-->
-      <!--nur-en
-      And if you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.
-      nur-en-->
-    </div>
-
-    <p class="einstieg-satz reveal">Stell Dir vor, Du wächst in einer augenscheinlich „ganz normalen Familie“ auf.</p>
-
-    <div class="lese reveal">
-      <p>Haus, Garten, Schule, Urlaub.<br>Doch trotzdem <strong>hasst Du Dich selbst abgrundtief</strong>, seitdem Du denken kannst.<br>Du kannst nicht anders, als ständig zu essen, <strong>schämst Dich für Deinen Körper</strong> und verstehst einfach nicht, warum Du so viel schlimmer bist als alle anderen.</p>
-
-      <p class="satz-gross">The story of my life.</p>
-
-      <p>Trotz einer eigentlich schönen Kindheit hat schon immer „irgendetwas mit mir nicht gestimmt“. Fressanfälle. Mein Gewicht. Die Angst, aufzufallen. Depressive Phasen und Zeiten, in denen ich mir selbst weh tue und nicht mehr leben will. Drogen, emotionale Abhängigkeiten und der Zwang, mich selbst immer weiter zu optimieren.<br>Das alles <strong>unter dem Deckmantel einer Essstörung</strong>, für die ich mich selbst verurteile.</p>
-    </div>
-
-    <figure class="pergament schmal reveal">
-      <blockquote>„Wenn ich es endlich hinkriegen würde, diszipliniert und dünn zu sein, dann wäre alles gut.“</blockquote>
-    </figure>
-
-    <div class="lese reveal">
-      <p><strong>Eine der größten Lügen</strong>, die uns unsere Gesellschaft erzählt und die auch ich mir lange erzählt habe:<br><span class="rot-satz">Ich habe über 50 kg abgenommen und war trotzdem nicht glücklich.</span></p>
-      <p class="markiert">Heute weiß ich: Ob Betäubung, Kontrolle, Rückzug oder Ablenkung, egal, zu welcher Überlebensstrategie wir greifen, es sind <strong>intelligente Mechanismen unseres Systems</strong>, die uns helfen zu überleben.</p>
-    </div>
-
-    <!-- Runde 2: Bilderreihe. Vier Phasen, gleiches Format, auch am Handy in
-         EINER Zeile (Lillys ausdruecklicher Wunsch). Nicht auf 2x2 umbrechen. -->
-    <figure class="bilderreihe reveal">
-      <ol>
-        <li>
-          <picture>
-            <source type="image/webp" srcset="assets/img/reihe-1-200.webp 200w, assets/img/reihe-1-400.webp 400w" sizes="(min-width:760px) 150px, 22vw">
-            <img src="assets/img/reihe-1-200.jpg" srcset="assets/img/reihe-1-200.jpg 200w, assets/img/reihe-1-400.jpg 400w" sizes="(min-width:760px) 150px, 22vw" width="200" height="250" loading="lazy" decoding="async" alt="Lilly mit grünen Haarspitzen, ein Weinglas und eine Zigarette in der Hand.">
-          </picture>
-          <span>Fressanfälle, Alkohol &amp; Zigaretten</span>
-        </li>
-        <li>
-          <picture>
-            <source type="image/webp" srcset="assets/img/reihe-2-200.webp 200w, assets/img/reihe-2-400.webp 400w" sizes="(min-width:760px) 150px, 22vw">
-            <img src="assets/img/reihe-2-200.jpg" srcset="assets/img/reihe-2-200.jpg 200w, assets/img/reihe-2-400.jpg 400w" sizes="(min-width:760px) 150px, 22vw" width="200" height="250" loading="lazy" decoding="async" alt="Lilly in Lederjacke, Augen geschlossen, Zunge herausgestreckt, eine Zigarette zwischen den Fingern.">
-          </picture>
-          <span>Drogen &amp; Depression</span>
-        </li>
-        <li>
-          <picture>
-            <source type="image/webp" srcset="assets/img/reihe-3-200.webp 200w, assets/img/reihe-3-400.webp 400w" sizes="(min-width:760px) 150px, 22vw">
-            <img src="assets/img/reihe-3-200.jpg" srcset="assets/img/reihe-3-200.jpg 200w, assets/img/reihe-3-400.jpg 400w" sizes="(min-width:760px) 150px, 22vw" width="200" height="250" loading="lazy" decoding="async" alt="Spiegel-Selfie: Lilly sehr schlank in schwarzem Mantel und Stiefeln.">
-          </picture>
-          <span>Hungern, Sport &amp; Karriere</span>
-        </li>
-        <li>
-          <picture>
-            <source type="image/webp" srcset="assets/img/reihe-4-200.webp 200w, assets/img/reihe-4-400.webp 400w" sizes="(min-width:760px) 150px, 22vw">
-            <img src="assets/img/reihe-4-200.jpg" srcset="assets/img/reihe-4-200.jpg 200w, assets/img/reihe-4-400.jpg 400w" sizes="(min-width:760px) 150px, 22vw" width="200" height="250" loading="lazy" decoding="async" alt="Lilly im Krankenhausbett, mit Zugang an der Hand.">
-          </picture>
-          <span>Hautstraffung &amp; Selbstoptimierung</span>
-        </li>
-      </ol>
-    </figure>
-
-    <div class="lese reveal">
-      <p>All das bedeutet nicht, dass mit uns etwas nicht stimmt, sondern dass wir <strong>hinschauen dürfen</strong>, was dahinter eigentlich unsere Aufmerksamkeit braucht.</p>
-
-      <p>Das muss ich allerdings erst schmerzhaft lernen.<br><strong>Mein Kartenhaus bricht in sich zusammen</strong>, als mein Papa, die einzig wirklich sichere Person in meinem Leben, viel zu früh aus dem Nichts stirbt. †</p>
-
-      <p>Doch gleichzeitig bricht in diesem schlimmsten Schmerz auch etwas auf.<br>Tief unter dieser Trauer beginnt ein Anteil zu rufen: <strong>„Hier steckt noch mehr dahinter.“</strong><br>Zunächst ganz leise, doch ich folge ihm.</p>
-
-      <p><strong>Ich beginne, mich selbst kennenzulernen</strong>, zu spüren. Reisen, Coachings, Energiearbeit, eine Yogaausbildung, mein erstes Praktikum im Coaching-Bereich.</p>
-
-      <p>Vieles ändert sich zum Positiven. Schnell sogar.<br>Doch gleichzeitig spüre ich: Irgendetwas sitzt da noch. <strong>Ich nehme mich immer noch nicht ganz an.</strong></p>
-    </div>
-
-    <figure class="pergament schmal reveal">
-      <blockquote>„Ich weiß, ich bin gut genug, nur warum fühle ich es nicht?!“</blockquote>
-    </figure>
-
-    <div class="lese reveal">
-      <p>Deshalb entscheide ich mich für eine Ausbildung zur traumainformierten Embodiment-Coachin.<br>Und tatsächlich: Nach fünf Wochen täglicher Körperarbeit mit mir selbst offenbart sich mir <strong>das letzte große Puzzleteil</strong>.</p>
-
-      <!-- HIER: Dieser Absatz laesst sich in einem Stueck entfernen oder vertiefen.
-           Wie tief Lillys Geschichte oeffentlich steht, entscheidet sie selbst. -->
-      <p><strong>Nach über 20 Jahren erinnere ich mich daran, dass ein Mann mich im Alter von fünf Jahren vergewaltigt hat.</strong></p>
-
-      <p>Zunächst Schock, Zweifel, Unsicherheit.<br>Und dennoch die tiefe Gewissheit: <strong>Jetzt macht auf einmal alles Sinn.</strong></p>
-
-      <p>Ich nehme mich der Aufgabe an, suche mir erneut Unterstützung, lerne, darüber zu sprechen, mich zu zeigen und zu fühlen, was da ist, ohne wegzulaufen.</p>
-
-      <p>Schritt für Schritt. Und heute weiß ich, auch in schwierigen Zeiten, tief in mir: <strong class="glut-text">Ich darf liebevoll zu mir selbst bleiben.</strong> Ich habe einen tief verankerten Selbstwert und bin dankbar für meinen Körper. Denn seit ich weiß, was mir passiert ist, weiß ich mit jeder Zelle: Alles, was mein Körper getan hat und heute tut, hat einen Grund. Und es ist okay.</p>
-      <p>Seitdem gestalte ich mein Leben aus dieser gesunden Beziehung zu mir und meinem Körper heraus und kann manchmal kaum glauben, wie viel Fülle dadurch entsteht.</p>
-
-      <p>Außerdem habe ich verstanden, dass mir die Vergewaltigung vor allem eins genommen hat: <strong>echte Verbindung</strong>.<br>Wahrhaftig gesehen und gefühlt zu werden, war für mein System lebensgefährlich geworden. Ich hatte eine Mauer gebaut, um Menschen immer auf sicherem Abstand zu halten. Ich war nie wirklich ich selbst.</p>
-
-      <p>Dieser Kernangst stelle ich mich in meinem Breathwork Teacher Training vor Ort und lerne:</p>
-    </div>
-
-    <!-- 03.12. (Lilly): „Gesehen werden …" auf dem Foto, auf dem sie sich selbst im Spiegel sieht -->
-    <div class="fenster fenster-karte fenster-dunkel randlos" data-fenster>
-      <img class="fenster-bild" src="assets/img/gesehen-1100.jpg" srcset="assets/img/gesehen-700.jpg 700w, assets/img/gesehen-1100.jpg 1100w" sizes="(min-width:900px) 60rem, 100vw" style="object-position:50% 28%" loading="lazy" decoding="async" alt="Lilly sitzt mit Schmuck und Blumen auf einem roten Tuch, hinter ihr sitzen zwei Frauen mit unkenntlich gemachten Gesichtern.">
-      <div class="fenster-inhalt">
-        <p class="satz-gross">Gesehen werden kann heute sicher sein.</p>
-      </div>
-    </div>
-
-    <div class="lese reveal">
-
-      <p><strong>Das verändert mein Leben komplett.</strong> Mit der Kraft des Atems gehe ich noch tiefer, durch generationale Traumata und Schichten, die älter sind als meine eigene Geschichte.</p>
-      <p>Heute glaube ich fest daran, dass in unseren tiefsten Schmerzen oft auch unsere größten Geschenke liegen. Und dass genau das <strong>der Sinn des Lebens</strong> ist: uns selbst zu erforschen, uns weiterzuentwickeln, die Schichten unserer Prägungen abzulegen und die Essenz unserer Seele auf diesen Planeten zu bringen.</p>
-      <p>Daraus ist meine Mission entstanden: auch Dich zurück in Deine eigene Wahrheit zu begleiten.</p>
-
-      <p>Du siehst, neben verschiedenen Ausbildungen prägt mich vor allem meine eigene Erfahrung.<br>Und genau darum geht es auch in meiner Arbeit: Vor allem begleite ich Dich und halte <strong>Raum für Deine eigene Selbsterfahrung</strong> und Dein Erforschen.</p>
-    </div>
-
-    <!-- Runde 2: „Pfeil nach unten nebenher neben dem folgenden Textabschnitt" -->
-    <div class="weiter weiter-ohne-pfeil reveal">
-      <div class="weiter-text">
-        <p><strong>Und damit vorab eins klar ist:</strong> <strong>Du musst nichts Schlimmes erlebt haben, um hier richtig zu sein.</strong> Es reicht, wenn Du mit etwas unzufrieden bist und es verändern willst.</p>
-        <p>„Nicht schlimm genug“ gibt es bei mir nicht, bzw. das schauen wir uns dann liebevoll in der gemeinsamen Arbeit an. Du hast es immer verdient, Dein Leben erfüllt zu leben. ;)</p>
-      </div>
-    </div>
-    <p class="abschnitt-pfeil"><a class="weiter-runter" href="#arbeit" aria-label="Weiter zu Meine Arbeit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-  </div>
-</section>
-
-
-<!-- ══════════ 02 · MEINE ARBEIT ══════════ -->
-<section id="arbeit" class="hat-fenster boden-creme">
-  <div class="fenster" data-fenster>
-    <img class="fenster-bild" src="assets/img/fenster-see-1100.jpg" srcset="assets/img/fenster-see-700.jpg 700w, assets/img/fenster-see-1100.jpg 1100w" sizes="100vw" style="object-position:50% 60%" loading="lazy" decoding="async" alt="Lilly steht barfuß in einem grünen See zwischen Bäumen.">
-    <div class="fenster-inhalt">
-    <div class="kapitel-kopf reveal"><p class="marke">02 · Meine Arbeit</p>
-      <h2>Vom Verstand in den Körper.<br>In die Verkörperung.</h2>
-    </div>
-    </div>
-  </div>
-  <div class="buehne">
-    <div class="arbeit-auftakt">
-      <!-- Runde 2: das Modell einmal klein vorweg — nicht klickbar, nur das Bild.
-           Das grosse, interaktive steht weiter unten bei #methode. -->
-      <figure class="methode-mini reveal" aria-hidden="true">
-        <svg viewBox="30 30 540 510">
-          <!-- Eigene Masken: Verweise auf die Masken des grossen Modells
-               weiter unten rendert Chrome schwarz. -->
-          <defs>
-          <clipPath id="mini-vk1"><circle cx="215" cy="210" r="165"/></clipPath>
-          <clipPath id="mini-vk2"><circle cx="385" cy="210" r="165"/></clipPath>
-          <mask id="mini-vm1"><rect x="30" y="30" width="540" height="510" fill="#000"/><circle cx="215" cy="210" r="165" fill="#fff"/><circle cx="385" cy="210" r="165" fill="#000"/><circle cx="300" cy="357" r="165" fill="#000"/></mask>
-          <mask id="mini-vm2"><rect x="30" y="30" width="540" height="510" fill="#000"/><circle cx="385" cy="210" r="165" fill="#fff"/><circle cx="215" cy="210" r="165" fill="#000"/><circle cx="300" cy="357" r="165" fill="#000"/></mask>
-          <mask id="mini-vm3"><rect x="30" y="30" width="540" height="510" fill="#000"/><circle cx="300" cy="357" r="165" fill="#fff"/><circle cx="215" cy="210" r="165" fill="#000"/><circle cx="385" cy="210" r="165" fill="#000"/></mask>
-          <mask id="mini-vm12"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#mini-vk1)"><circle cx="385" cy="210" r="165" fill="#fff"/></g><circle cx="300" cy="357" r="165" fill="#000"/></mask>
-          <mask id="mini-vm13"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#mini-vk1)"><circle cx="300" cy="357" r="165" fill="#fff"/></g><circle cx="385" cy="210" r="165" fill="#000"/></mask>
-          <mask id="mini-vm23"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#mini-vk2)"><circle cx="300" cy="357" r="165" fill="#fff"/></g><circle cx="215" cy="210" r="165" fill="#000"/></mask>
-          <mask id="mini-vm123"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#mini-vk1)"><g clip-path="url(#mini-vk2)"><circle cx="300" cy="357" r="165" fill="#fff"/></g></g></mask>
-          </defs>
-          <g class="lichter">
-            <rect data-feld="1"   x="30" y="30" width="540" height="510" mask="url(#mini-vm1)"/>
-            <rect data-feld="2"   x="30" y="30" width="540" height="510" mask="url(#mini-vm2)"/>
-            <rect data-feld="3"   x="30" y="30" width="540" height="510" mask="url(#mini-vm3)"/>
-            <rect data-feld="12"  x="30" y="30" width="540" height="510" mask="url(#mini-vm12)"/>
-            <rect data-feld="13"  x="30" y="30" width="540" height="510" mask="url(#mini-vm13)"/>
-            <rect data-feld="23"  x="30" y="30" width="540" height="510" mask="url(#mini-vm23)"/>
-            <rect data-feld="123" x="30" y="30" width="540" height="510" mask="url(#mini-vm123)"/>
-          </g>
-          <circle class="rand r1" cx="215" cy="210" r="165"/>
-          <circle class="rand r2" cx="385" cy="210" r="165"/>
-          <circle class="rand r3" cx="300" cy="357" r="165"/>
-        </svg>
-        <figcaption><span class="mini-vor">Meine Methode:</span> Spirit of Body and Breath</figcaption>
-        <ul class="legende">
-          <li class="l1">Körper &amp; Nervensystem</li>
-          <li class="l2">Somatische Aufarbeitung</li>
-          <li class="l3">Systembewusstsein</li>
-        </ul>
-      </figure>
-      <div class="lese reveal">
-        <!-- Großer Website-Check: neuer Einstieg (Spiegel-Foto folgt später) -->
-        <!--nur-de-->
-        <p class="szene">Vielleicht schaust Du morgens beim Zähneputzen lieber schnell am Spiegel vorbei. Oder greifst vor dem Kleiderschrank am Ende doch wieder zum weiten&nbsp;Oberteil.</p>
-        <p class="szene">Und jetzt stell Dir vor: Du schaust Dir selbst im Spiegel tief in die Augen.&nbsp;Gänsehaut.<br>Du siehst <strong>Kraft und Vertrauen</strong>. Du siehst Dich&nbsp;selbst.<br>Du spürst ein wohlig warmes Gefühl im Bauch und eine angenehm kribbelnde Energie im&nbsp;Brustraum.<br>Wie <strong>sicher</strong> Du Dich fühlst. Wie sehr Du <strong>Dich selbst magst</strong>.<br>Du nimmst Dich selbst in den Arm, bist <strong>dankbar für Deinen Körper</strong> und dafür, diese menschliche Erfahrung machen zu&nbsp;dürfen.</p>
-        <p class="szene">Und nein, das heißt nicht, dass nie wieder etwas hochkommt. Es passiert trotzdem etwas, das Dich früher komplett aus der Bahn geworfen hätte. Aber Du merkst: Halt, stopp. Das ist gerade eine Spirale, in die ich reinrutsche. Und sie ist nicht wahr. Es gibt Gründe dafür, und die darf ich mir anschauen. Aber <strong>ich bin nicht das Problem. Ich kann mich halten.</strong></p>
-        <p class="szene">Ohne dass Du dafür irgendetwas im Außen&nbsp;brauchst.</p>
-        <!--/nur-de-->
-        <!--nur-en
-        <p class="szene">Maybe in the morning, brushing your teeth, you’d rather walk past the mirror quickly. Or in front of your wardrobe you end up reaching for the baggy top&nbsp;again.</p>
-        <p class="szene">And now imagine: you look deep into your own eyes in the mirror.&nbsp;Goosebumps.<br>You see <strong>strength and trust</strong>. You see&nbsp;yourself.<br>You feel a cosy warmth in your belly and a pleasant, tingling energy in your&nbsp;chest.<br>How <strong>safe</strong> you feel. How much you <strong>like yourself</strong>.<br>You wrap your arms around yourself, <strong>grateful for your body</strong> and for being allowed to have this human&nbsp;experience.</p>
-        <p class="szene">And no, that doesn’t mean nothing ever comes up again. Something still happens that would have completely thrown you off before. But you notice: wait, stop. This is a spiral I’m slipping into. And it isn’t true. There are reasons for it, and I’m allowed to look at them. But <strong>I am not the problem. I can hold myself.</strong></p>
-        <p class="szene">Without needing anything outside of&nbsp;yourself.</p>
-        nur-en-->
-
-        <!-- 30.11. (Lilly): Platzhalter für die Sprachnachricht vorerst entfernt. -->
-      </div>
-
-    </div>
-    <!--nur-de-->
-    <div class="andock">
-      <p class="andock-frage">Du weißt schon, dass Du Dich auf den Weg machen willst?</p>
-      <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="andock">
-      <p class="andock-frage">Already know you’re ready to start?</p>
-      <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a>
-    </div>
-    nur-en-->
-
-    <div class="lese reveal">
-      <p class="gross">Genau das ist das Ziel meiner Arbeit.</p>
-
-      <h3>Wie machen wir das?</h3>
-      <p>Meine Arbeit ist <strong>kein klassisches Coaching, sondern eine Prozessbegleitung</strong>. Das bedeutet, in unseren gemeinsamen Räumen geht es darum, <strong>Referenzerfahrungen für Dein System</strong> zu kreieren, durch die Du lernst, dass heute neue Wege möglich sind.<br>Diese neuen Wege gilt es dann in realistischen Schritten auch im Alltag zu üben und umzusetzen, sodass Du Dir Stück für Stück eine neue Realität schaffen kannst.</p>
-      <p class="markiert">Alles darf da sein und gefühlt werden, sodass es sich integrieren kann und seine unterbewusste Macht verliert.</p>
-      <p><strong>Du bist genau richtig, wie Du bist</strong>, und von dort aus erforschen wir gemeinsam, was es braucht, um das auch zu fühlen und zu verkörpern. Ich halte Dir den Raum, teile mein Wissen und meine Erfahrung, wir begegnen uns <strong>auf Augenhöhe</strong>.</p>
-      <p>Ich arbeite <strong>traumainformiert</strong> und gerade im 1:1 sehr individuell. Wir schauen, was Du in Deiner Lebensrealität brauchst.<br>Und damit wir eine Richtung haben, habe ich <strong>meine eigene Methode entwickelt</strong>, „Spirit of Body and Breath“:</p>
-    </div>
-
-    <!-- ── Die Methode: interaktives Modell (Runde 2) ──────────────────
-         Drei Kreise in Lillys Markenfarben. Im Bild stehen NUR die
-         Ueberschriften; ein Klick auf ein Feld zeigt die Erklaerung
-         daneben. Ohne JS stehen alle sieben Texte als Liste da.
-         Welches Feld getroffen wurde, rechnet site.js aus der Geometrie
-         aus — Masken zaehlen beim Klicken nicht mit. -->
-    <div class="methode reveal" id="methode">
-      <h3 class="methode-titel">Spirit of Body and Breath</h3>
-      <div class="methode-gitter">
-        <div class="venn-spalte">
-        <p class="methode-hinweis"><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2.5a1.5 1.5 0 0 1 3 0V10l.9-.2a1.5 1.5 0 0 1 1.6.7l.2.4.6-.2a1.5 1.5 0 0 1 1.8.9l.1.3.5-.1a1.5 1.5 0 0 1 1.8 1.2l.5 3.4a6 6 0 0 1-1.4 4.8L17 22H9.6l-4.3-5.4a1.5 1.5 0 0 1 2.2-2l1.5 1.4V2.5z"/></svg><span>Tippe auf ein Feld, um zu erfahren, worum es darin geht.</span></p>
-        <svg class="venn" viewBox="30 30 540 510" role="group" aria-label="Modell Spirit of Body and Breath: drei sich überlappende Kreise">
-          <defs>
-            <clipPath id="vk1"><circle cx="215" cy="210" r="165"/></clipPath>
-            <clipPath id="vk2"><circle cx="385" cy="210" r="165"/></clipPath>
-            <mask id="vm1"><rect x="30" y="30" width="540" height="510" fill="#000"/><circle cx="215" cy="210" r="165" fill="#fff"/><circle cx="385" cy="210" r="165" fill="#000"/><circle cx="300" cy="357" r="165" fill="#000"/></mask>
-            <mask id="vm2"><rect x="30" y="30" width="540" height="510" fill="#000"/><circle cx="385" cy="210" r="165" fill="#fff"/><circle cx="215" cy="210" r="165" fill="#000"/><circle cx="300" cy="357" r="165" fill="#000"/></mask>
-            <mask id="vm3"><rect x="30" y="30" width="540" height="510" fill="#000"/><circle cx="300" cy="357" r="165" fill="#fff"/><circle cx="215" cy="210" r="165" fill="#000"/><circle cx="385" cy="210" r="165" fill="#000"/></mask>
-            <mask id="vm12"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#vk1)"><circle cx="385" cy="210" r="165" fill="#fff"/></g><circle cx="300" cy="357" r="165" fill="#000"/></mask>
-            <mask id="vm13"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#vk1)"><circle cx="300" cy="357" r="165" fill="#fff"/></g><circle cx="385" cy="210" r="165" fill="#000"/></mask>
-            <mask id="vm23"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#vk2)"><circle cx="300" cy="357" r="165" fill="#fff"/></g><circle cx="215" cy="210" r="165" fill="#000"/></mask>
-            <mask id="vm123"><rect x="30" y="30" width="540" height="510" fill="#000"/><g clip-path="url(#vk1)"><g clip-path="url(#vk2)"><circle cx="300" cy="357" r="165" fill="#fff"/></g></g></mask>
-          </defs>
-
-          <circle class="k k1" cx="215" cy="210" r="165"/>
-          <circle class="k k2" cx="385" cy="210" r="165"/>
-          <circle class="k k3" cx="300" cy="357" r="165"/>
-
-          <g class="lichter" aria-hidden="true">
-            <rect data-feld="1"   x="30" y="30" width="540" height="510" mask="url(#vm1)"/>
-            <rect data-feld="2"   x="30" y="30" width="540" height="510" mask="url(#vm2)"/>
-            <rect data-feld="3"   x="30" y="30" width="540" height="510" mask="url(#vm3)"/>
-            <rect data-feld="12"  x="30" y="30" width="540" height="510" mask="url(#vm12)"/>
-            <rect data-feld="13"  x="30" y="30" width="540" height="510" mask="url(#vm13)"/>
-            <rect data-feld="23"  x="30" y="30" width="540" height="510" mask="url(#vm23)"/>
-            <rect data-feld="123" x="30" y="30" width="540" height="510" mask="url(#vm123)"/>
-          </g>
-          <circle class="rand r1" cx="215" cy="210" r="165"/>
-          <circle class="rand r2" cx="385" cy="210" r="165"/>
-          <circle class="rand r3" cx="300" cy="357" r="165"/>
-
-          <g class="felder">
-            <g class="feld haupt" data-feld="1" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="140" y="175"><tspan x="140" dy="0">Körper &amp;</tspan><tspan x="140" dy="1.2em">Nervensystem</tspan></text></g>
-            <g class="feld haupt" data-feld="2" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="460" y="175"><tspan x="460" dy="0">Somatische</tspan><tspan x="460" dy="1.2em">Aufarbeitung</tspan></text></g>
-            <g class="feld haupt" data-feld="3" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="432"><tspan x="300" dy="0">System-</tspan><tspan x="300" dy="1.2em">bewusstsein</tspan></text></g>
-            <g class="feld" data-feld="12" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="142"><tspan x="300" dy="0">Frieden mit</tspan><tspan x="300" dy="1.25em">Deiner Geschichte</tspan></text></g>
-            <g class="feld" data-feld="13" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="200" y="322"><tspan x="200" dy="0">Du in unserer</tspan><tspan x="200" dy="1.25em">heutigen Welt</tspan></text></g>
-            <g class="feld" data-feld="23" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="400" y="322"><tspan x="400" dy="0">Deine</tspan><tspan x="400" dy="1.25em">Aufgabe hier</tspan></text></g>
-            <g class="feld mitte" data-feld="123" tabindex="0" role="button" aria-controls="methode-text" aria-pressed="false"><text x="300" y="255"><tspan x="300" dy="0">Sicherheit &amp;</tspan><tspan x="300" dy="1.25em">Selbstwert</tspan></text></g>
-          </g>
-        </svg>
-        </div>
-
-        <div class="methode-text" id="methode-text" aria-live="polite">
-          <p class="methode-leer">Wähle ein Feld im Modell.</p>
-          <div class="feld-text" data-feld="1">
-            <p class="feld-nr">1</p>
-            <h4>Körper &amp; Nervensystem</h4>
-            <p>Das Fundament besteht darin, überhaupt erstmal <strong>wieder eine Verbindung zu Deinem Körper aufzubauen</strong>, und wenn Du einen Zyklus hast, auch zu ihm. Du lernst ihn wieder zu spüren und zuzuhören. Außerdem geht es darum, <strong>Dein Nervensystem zu verstehen</strong>. Du lernst zu erkennen, wo Du mit Deinem Nervensystem gerade stehst, und Dich darin zu navigieren. Dabei geht es nicht darum, immer ruhig zu sein. Regulation heißt, flexibel zu sein und Dir zu geben, was Du gerade wirklich brauchst. Dadurch brauchen wir es mit der Zeit immer weniger, zu ungesunden Mechanismen zu greifen. Wir lernen, unseren Körper anzunehmen, mit all seinen Wegen, uns zu schützen.</p>
-          </div>
-          <div class="feld-text" data-feld="12">
-            <p class="feld-nr">1 + 2</p>
-            <h4>Frieden mit Deiner Geschichte</h4>
-            <p>Durch die Rückverbindung zu Deinem Körper und die somatische Aufarbeitung Deiner Geschichte kannst Du ein tiefes Vertrauen aufbauen, dass Du Dich halten und navigieren kannst. <strong>Nichts von dem, was Dir passiert ist, ist Deine Schuld.</strong> Und doch übernimmst Du heute die Verantwortung dafür und lernst daraus. Du würdigst, was Du erlebt hast und welchen Schmerz es Dir bereitet hat, und lässt Dich gleichzeitig nicht mehr davon definieren.</p>
-          </div>
-          <div class="feld-text" data-feld="2">
-            <p class="feld-nr">2</p>
-            <h4>Somatische Aufarbeitung</h4>
-            <p>Hier schauen wir uns <strong>Deine Geschichte und Themen</strong> an. Deine Verletzungen und Prägungen aus der Kindheit, Deine heutigen Trigger, Bindungsmuster &amp; Co. Wir lernen, alles zu spüren, zu halten und zu integrieren, sodass es seine unterbewusste Macht verliert. Besonders gern arbeite ich mit somatischer Anteilearbeit, Arbeit mit dem inneren Kind und Schattenarbeit, genauso wie mit dem verbundenen Atem. Dazu gehört die Arbeit mit unterdrückten Emotionen, Energien, Deiner Stimme, Chakren und vielem mehr. Immer entsprechend Deiner Wünsche und Bedürfnisse.</p>
-          </div>
-          <div class="feld-text" data-feld="23">
-            <p class="feld-nr">2 + 3</p>
-            <h4>Deine Aufgabe hier</h4>
-            <p>Durch die somatische Aufarbeitung und das Systembewusstsein kannst Du eine tiefe Verbindung zu Deinem Warum aufbauen. Denn in den Erfahrungen und Schmerzen, die wir als Menschen in unserer heutigen Welt machen, liegen oft auch <strong>Leidenschaft und Potenzial</strong>. Wenn wir anschauen, was uns geprägt hat und was es uns geschenkt hat, finden wir oft zu dem, wer wir wirklich sind und warum wir hier sind.</p>
-          </div>
-          <div class="feld-text" data-feld="3">
-            <p class="feld-nr">3</p>
-            <h4>Systembewusstsein</h4>
-            <p>Wir sind eben nicht einfach nur wir, sondern Wesen, die ihr Leben lang in Systemen geprägt werden. Familiensysteme, Schulsysteme, Arbeitskontexte, gesellschaftliche Systeme wie Kapitalismus, Patriarchat, Neokolonialismus, Klassismus, soziale Normen, Medien, Politik und viele mehr. All diese wirken tagtäglich auf uns und werden das auch weiterhin tun. Wie sehr, sieht man zum Beispiel daran, wie wenig Platz unser Zyklus in einer Welt hat, die von uns erwartet, jeden Tag gleich zu funktionieren. Nur wenn wir lernen, all dies zu erkennen, sind wir dem <strong>nicht mehr machtlos ausgeliefert</strong>.</p>
-          </div>
-          <div class="feld-text" data-feld="13">
-            <p class="feld-nr">1 + 3</p>
-            <h4>Du in unserer heutigen Welt</h4>
-            <p>Durch die Rückverbindung zu Deinem Körper und das Systembewusstsein verändert sich, wie Du Dich in unserer heutigen Welt bewegst: Anstatt im Funktionieren und im Überlebensmodus festzustecken, lernst Du, <strong>Dich und Deinen Körper in den Systemen, die Dich prägen, zu halten und zu navigieren</strong>. Wir leben nicht im luftleeren Raum, sondern dürfen lernen, mit der Welt um uns herum umzugehen.</p>
-          </div>
-          <div class="feld-text" data-feld="123">
-            <p class="feld-nr">1 + 2 + 3</p>
-            <h4>Sicherheit &amp; Selbstwert</h4>
-            <p>Das Ziel: Du in Deiner <strong>unantastbaren Verbindung zu Dir</strong>. Auch wenn nicht immer alles Friede, Freude, Eierkuchen sein wird: Du weißt, Du kannst Dich liebevoll halten und begleiten. Du liebst Dich, fühlst Dich sicher in Dir und baust Dir von hier aus Dein ganz eigenes Leben. Im Frieden mit Dir selbst.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="lese reveal">
-      <p>Oft wissen wir schon so viel. Doch <strong>Transformation geschieht, wenn wir lernen, es wirklich im Hier und Jetzt zu leben.</strong><br>Unseren wundervollen Kopf nehmen wir natürlich trotzdem mit, genauso wie alles, was sich jenseits von Worten zeigt, wenn Du dafür offen bist.</p>
-    </div>
-
-    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (arbeit) -->
-    <div class="stimmen-band reveal eff-hoch" data-ort="arbeit">
-      <img class="stimmen-bild" src="assets/img/atem-1160.jpg" srcset="assets/img/atem-580.jpg 580w, assets/img/atem-1160.jpg 1160w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-      <div class="stimmen" data-stimmen="arbeit"></div>
-    </div>
-    <!-- Lillys Text vom 19.11. Bleibt zugeklappt, wer mag, klickt drauf. -->
-    <div class="falten reveal" id="nerds">
-      <details class="falte">
-        <summary><b>Für die Nerds</b> Somatische Arbeit &amp; Breathwork erklärt</summary>
-        <div class="inhalt nerds-text">
-          <p class="einladung">Mehr als alles andere lade ich dazu ein, diese Arbeit einfach mal auszuprobieren, denn sie will <em>erfahren</em> werden, nicht verstanden. Aber für die, die mehr wissen wollen, hier die Essenz:</p>
-
-          <h4>Somatische Arbeit</h4>
-          <p><b>Soma</b> kommt aus dem Griechischen und bedeutet Körper. Somatische Arbeit ist <strong>Arbeit mit und über den Körper</strong>. Dein Körper kommuniziert 24/7 mit Dir, und diese Verbindung dürfen wir wieder aufbauen.</p>
-          <p>Genauso prüft Dein Nervensystem ständig, ob Du sicher bist. Man nennt das <b>Neurozeption</b>. Sie läuft schneller, als Du denken kannst, und ist geprägt von allem, was Du erlebt hast, und bewertet nicht objektiv.<br>Daraus entstehen Muster, die wie von einer unbewussten Festplatte abgespielt werden. Darum kannst Du etwas wissen und trotzdem anders handeln oder fühlen. Deine unbewusste Festplatte hat die Führung.</p>
-          <p class="betont">Das ist kein Fehler, sondern <strong>Körperintelligenz</strong>: Jedes Muster hatte einmal einen guten Grund, Dein Überleben. Dein Körper hält Dich sicher.</p>
-          <p>Heute lernen Dein Körper und Dein Nervensystem nicht über mehr Argumente, sondern <strong>über neue Erfahrungen</strong>. Genau hier setzen wir an. Über Empfindungen, Fühlen, Bewegung, Atem und Stimme schaffen wir <strong>neue Erfahrungen von Sicherheit</strong>, die Dein System nach und nach abspeichert.</p>
-          <p>Möglich macht das die <b>Neuroplastizität</b>, die Fähigkeit des Nervensystems, sich durch Erfahrung zu verändern. Du kannst es Dir vorstellen, als würden wir Deine Festplatte updaten. Durch Wiederholung, in Deinem Tempo, und mit Strategien für Deinen Alltag. Wir trainieren die Kapazität Deines Nervensystems wie einen Muskel, damit Du halten und integrieren kannst, was Du früher unterdrücken oder verdrängen musstest. So darf Dein Körper Stück für Stück lernen, dass er sicher ist, mit allem, was ist.</p>
-
-          <h4>Conscious Connected Breathwork</h4>
-          <p>Hier atmest Du verbunden, <strong>ohne Pause zwischen Ein- und Ausatmen</strong>: durch die Nase ein, tief in den Bauch, hoch in die Brust und durch den Mund wieder aus. Wie eine Welle, in einem fließenden Kreis.<br>Klingt simpel, ist es auch, zugleich aber äußerst kraftvoll.</p>
-          <p>Unsere Atemmuster spiegeln die Prägungen unseres Nervensystems. <b>Wir begrenzen uns, indem wir unseren Atem begrenzen.</b> Darf der Atem wieder frei fließen, kommt auch in Bewegung, was lange festgehalten wurde.</p>
-          <p>In der Atemarbeit beschreibt man, dass sich dabei der Zustand verändert: vom alltäglichen Denken (Beta-Wellen) hin zu tieferen Zuständen (Alpha und Theta), in denen der Zugang zu Gefühlen, Bildern und Erinnerungen leichter wird.</p>
-          <p>Der Atem ist eine der wenigen Körperfunktionen, die von allein laufen und die wir gleichzeitig bewusst lenken können. <strong>Eine Brücke zwischen Bewusstem und Unbewusstem</strong>, zwischen Körper, Geist und Seele. In vielen Traditionen gilt er als der älteste Lehrer, den es gibt: <em>the Spirit of the Breath</em>.</p>
-          <p class="hinweis">Diese Form der Atemarbeit passt nicht in jede Lebensphase, zum Beispiel nicht in der Schwangerschaft oder bei bestimmten Herz-Kreislauf-Themen. Mögliche Kontraindikationen klären wir vorher gemeinsam ab.</p>
-
-          <h4>Warum beides zusammen?</h4>
-          <p><strong>Die somatische Arbeit baut das Fundament</strong>, die Sicherheit im Körper. <strong>Der Atem öffnet die Tür</strong> zu dem, was darunter liegt.</p>
-          <p class="schluss">Die Intelligenz des Körpers und die Kraft des Atems: <b>Spirit of Body and Breath.</b></p>
-        </div>
-      </details>
-    </div>
-
-    <!-- 20.11. (Lilly): „Woher ich komme" heisst jetzt „Mein Weg". Das Foto ist
-         vorerst raus (neues Bild folgt), der Text nimmt die Breite ein.
-         Darunter „Lass uns kennenlernen" statt des alten Kennenlern-Knopfs. -->
-    <figure class="weg-bild randlos reveal"><img src="assets/img/weg-yoga-783.jpg" srcset="assets/img/weg-yoga-783.jpg 783w" sizes="(min-width:900px) 40rem, 90vw" loading="lazy" style="object-position:50% 45%" decoding="async" alt="Lilly in einer Yogahaltung in einem hellen Raum vor großen Fenstern."></figure>
-    <div class="werdegang reveal" id="werdegang">
-      <div class="lese">
-        <h3>Mein Weg</h3>
-        <p class="weg-einleitung">Seit Anfang 2024 begleite ich Menschen und halte Räume. Das hat mich auf meinem Weg zu dieser Arbeit geprägt:</p>
-        <ul class="weg-liste">
-          <li><b>Coachings und Kurse für meine eigene Entwicklung</b><span>Lernen, vor allem über Erfahrung. Denn jeder Weg beginnt bei uns selbst.</span></li>
-          <li><b>Studium Internationale Beziehungen, Hochschule Rhein-Waal</b><span>Ein tiefes Verständnis dafür, wie sehr uns die Systeme prägen, in denen wir leben.</span></li>
-          <li><b>Reisen in andere Länder und Kulturen</b><span>Die Erfahrung, dass Leben auch ganz anders gehen kann, als wir es im Westen gewohnt sind.</span></li>
-          <li><b>Praktikum als Coachin und Beraterin bei Soul Food, Jackie Freitag</b><span>Erste Erfahrungen als Begleitung, selbst begleitet und im Team.</span></li>
-          <li><b>200 Stunden Multi-Style Yoga und Yin Yoga, Bhagsu Yoga Institute, Indien</b><span>Der Beginn meiner tiefen Reise in den Körper.</span></li>
-          <li><b>Reiki Grad 1, 2a und 2b, Bhagsu Yoga Institute, Indien</b><span>Die energetische und spirituelle Ebene.</span></li>
-          <li class="betont"><b>Ausbildung zur traumainformierten Embodiment-Coachin, Soma Akademie (online)</b><span>Ganzheitliche somatische Arbeit, fundiertes Wissen über das Nervensystem und das Halten von Online-Räumen.</span></li>
-          <li class="betont"><b>Conscious Connected Breathwork Facilitator, Evolution of Breath (300 Stunden, vor Ort in Indien)</b><span>Räume, Sessions und Begleitungen vor Ort halten. Die Kraft des Atems.</span></li>
-        </ul>
-        <p class="weg-schluss">Durch all das ist meine Arbeit heute kein typisches Coaching, sondern eine Reise zurück zu Dir.</p>
-      </div>
-    </div>
-
-    <!-- 02.12. (Lilly): neuer Abschluss von „Meine Arbeit“ mit Essens-Aufklappfeld (#essen, auch im Menü) -->
-    <!--nur-de-->
-    <div class="arbeit-schluss lese reveal">
-      <p>Wenn das für Dich spannend klingt, schau Dir gern meine <a href="#einszueins">1:1-Begleitung</a> an und buch Dir einen Check-in-Call.</p>
-      <p>Du hast ein Thema mit Deinem Essverhalten und Deinem Körper? Dann lies gern hier weiter.</p>
-    </div>
-    <div class="falten reveal" id="essen">
-      <details class="falte">
-        <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper hast</summary>
-        <div class="inhalt essen-text">
-          <p>Das Wichtigste zuerst: Wenn Du mit Deinem Körper und Deinem Essverhalten kämpfst, ist das <strong>niemals Deine Schuld</strong>. Du bist nicht schwach. Und mit Dir ist nichts falsch!</p>
-          <p>Ob Du Dich beim Essen einschränkst, mehr isst, als Dir guttut, oder erbrichst: <strong>Das Essen und Dein Körper sind nie das eigentliche Problem.</strong> Sie sind Ausdruck von etwas, das darunter liegt. Genau das dürfen wir uns anschauen und transformieren.</p>
-          <p>Und genau das machen wir auch in meiner 1:1-Begleitung, mit meiner Methode Spirit of Body and Breath.</p>
-          <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen <strong>ist nicht das Ziel meiner Arbeit</strong>.</p>
-          <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
-          <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren. <strong>Es darf dauern.</strong></p>
-          <p><b>Meine Devise: Annahme vor Abnahme.</b></p>
-          <p>Ich weiß, wie unmöglich das klingen mag. Doch genau darum geht es: <strong>Dein Wert hängt nicht an Deinem Gewicht.</strong> Er ist unantastbar.</p>
-          <p>Wenn wir verstehen, warum unser Körper das Gewicht trägt, können wir aufhören, gegen ihn zu kämpfen. Und wir können aus dem Spiel aussteigen, das uns das System eintrichtert: dass wir überhaupt irgendwelchen Idealen entsprechen müssen. Dann darf <strong>Veränderung aus Liebe</strong> entstehen statt aus Hass.</p>
-          <p>Ziel meiner Arbeit ist es immer, <strong>einen liebevollen Umgang mit Dir selbst</strong> zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
-          <p class="klein">Wenn Du gerade mitten in einer akuten Essstörung steckst, ist ärztliche oder therapeutische Begleitung der erste wichtige Schritt. Meine Arbeit ersetzt keine Therapie und keinen Arztbesuch, kann aber gut zusätzlich oder im Anschluss funktionieren. Sprich mich im Check-in-Call gern darauf an, dann schauen wir gemeinsam darauf. Wenn es Dir gerade akut schlecht geht, findest Du <a href="#hilfe">hier Hilfe und Anlaufstellen</a>.</p>
-          <p>Wenn dieser Ansatz für Dich stimmig klingt, schau Dir meine <a href="#einszueins">1:1-Begleitung</a> an und lass uns kennenlernen!</p>
-        </div>
-      </details>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="arbeit-schluss lese reveal">
-      <p>If this sounds exciting to you, have a look at my <a href="#einszueins">1:1 journey</a> and book a check-in call.</p>
-      <p>Do you struggle with food and your body? Then read on here.</p>
-    </div>
-    <div class="falten reveal" id="essen">
-      <details class="falte">
-        <summary>If you struggle with food and your body</summary>
-        <div class="inhalt essen-text">
-          <p>First things first: if you’re struggling with your body and your eating, it is <strong>never your fault</strong>. You are not weak. And there is nothing wrong with you!</p>
-          <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: <strong>food and your body are never the real problem.</strong> They are an expression of something underneath. And that’s exactly what we can look at and transform.</p>
-          <p>That’s what we do in my 1:1 journey, with my method Spirit of Body and Breath.</p>
-          <p>At the same time, let me be really clear: getting rid of food or losing weight as fast as possible <strong>is not the goal of my work</strong>.</p>
-          <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. <strong>This is your nervous system protecting you.</strong></p>
-          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first. <strong>It’s allowed to take time.</strong></p>
-          <p><b>My motto: acceptance before weight loss.</b></p>
-          <p>I know how impossible that might sound. But that’s exactly the point: <strong>your worth doesn’t depend on your weight.</strong> It is untouchable.</p>
-          <p>When we understand why our body carries the weight, we can stop fighting against it. And we can step out of the game the system drills into us: that we have to live up to any ideals at all. Then <strong>change can come from love</strong> instead of hate.</p>
-          <p>The goal of my work is always to develop <strong>a loving relationship with yourself</strong>, and to learn to navigate towards your goals step by step, from a healthy intention.</p>
-          <p class="klein">If you’re in the middle of an acute eating disorder right now, medical or therapeutic support is the first important step. My work doesn’t replace therapy or a doctor, but it can work well alongside or afterwards. Feel free to bring it up in our check-in call and we’ll look at it together. If you’re in a really bad place right now, you’ll find <a href="#hilfe">help and resources here</a>.</p>
-          <p>If this approach feels right to you, have a look at my <a href="#einszueins">1:1 journey</a> and let’s get to know each other!</p>
-        </div>
-      </details>
-    </div>
-    nur-en-->
-  </div>
-</section>
-
-
-<!-- ══════════ 03 · ONLINE-BEGLEITUNGEN ══════════
-     Runde 2: Bordeaux-Boden — Lilly will mehr Rot statt Schwarz. -->
-<section id="begleitung" class="hat-fenster boden-glut">
-  <div class="fenster fenster-dunkel" data-fenster>
-    <img class="fenster-bild" src="assets/img/online-arbeitsplatz-1400.jpg" srcset="assets/img/online-arbeitsplatz-700.jpg 700w, assets/img/online-arbeitsplatz-1400.jpg 1400w" sizes="100vw" style="object-position:46% 45%" loading="lazy" decoding="async" alt="Ein Tisch mit aufgeklapptem Laptop und ein Stuhl vor einer offenen Balkontür, draußen Felder und Berge.">
-    <div class="fenster-inhalt">
-    <div class="kapitel-kopf reveal">
-      <p class="marke">03 · Online-Angebote</p>
-      <!--nur-de-->
-      <p class="einstieg-gross"><strong>Für Dich, wenn Du es ernst meinst mit Dir.</strong> Meine Begleitungen gehen über einen längeren Zeitraum, weil echte Veränderung Zeit braucht. Es darf dauern. Und wenn Du erst mal reinschnuppern magst: Die <a href="#community">Community</a> ist kostenlos und unverbindlich.</p>
-      <!--/nur-de-->
-      <!--nur-en
-      <p class="einstieg-gross"><strong>For you, if you’re serious about yourself.</strong> My journeys run over a longer period, because real change takes time. It’s allowed to take time.</p>
-      nur-en-->
-    </div>
-    </div>
-  </div>
-  <div class="buehne">
-    <div class="box box-1zu1">
-    <div class="paar gedreht" id="einszueins">
-      <div class="reveal">
-        <p class="marke">03a · 1:1&#8209;Prozessbegleitung</p>
-        <!--nur-de-->
-        <p>In meiner 1:1-Begleitung bin ich <strong>am nächsten an Dir dran</strong>. Gemeinsam schauen wir intensiv auf Deine Themen und gehen Schritt für Schritt in Deine Transformation. Meine Methode Spirit of Body and Breath gibt den Rahmen, alles andere passt sich <strong>ganz individuell an Dich</strong> und Deine Bedürfnisse an.</p>
-        <p class="liste-titel"><strong>Im Überblick</strong></p>
-        <ul class="punkte">
-          <li><strong>3 oder 5 Monate</strong></li>
-          <li><strong>Regelmäßige Sessions</strong> über Zoom</li>
-          <li>Darunter eine ausführliche <strong>Analyse-Session</strong>: Anhand Deiner Geschichte erstellen wir Deine Innere Landkarte, einen Überblick über Deine Muster und Zusammenhänge.</li>
-          <li><strong>WhatsApp-Begleitung</strong> zwischen den Sessions</li>
-          <li><strong>Weiterführende Materialien</strong>: Audios, Videos, Worksheets, auf Wunsch auch zur Zyklusarbeit</li>
-          <li>Während der Begleitung <strong>kostenloser Zugang</strong> zu allen Sessions der <strong>Online-Community</strong></li>
-        </ul>
-        <div class="andock">
-          <p class="andock-frage">Du weißt schon, dass Du Dich auf den Weg machen willst?</p>
-          <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Unverbindlich kennenlernen</a>
-        </div>
-        <!--/nur-de-->
-        <!--nur-en
-        <p>In my 1:1 journey I’m <strong>closest to you</strong>. Together we take a deep look at your themes and move step by step into your transformation. My method Spirit of Body and Breath provides the frame, everything else is <strong>tailored to you</strong> and your needs.</p>
-        <p class="liste-titel"><strong>At a glance</strong></p>
-        <ul class="punkte">
-          <li><strong>3 or 5 months</strong></li>
-          <li><strong>Regular sessions</strong> via Zoom</li>
-          <li>Including an in-depth <strong>analysis session</strong>: based on your story, we create your Inner Map, an overview of your patterns and how they connect.</li>
-          <li><strong>WhatsApp support</strong> between sessions</li>
-          <li><strong>Additional materials</strong>: audios, videos, worksheets, on request also for cycle work</li>
-          <li>During the journey: <strong>free access</strong> to all sessions of my <strong>online community</strong> (currently in German)</li>
-        </ul>
-        <div class="andock">
-          <p class="andock-frage">Already know you’re ready to start?</p>
-          <a class="knopf knopf-call andock-knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Let’s get to know each other</a>
-        </div>
-        nur-en-->
-      </div>
-
-      <figure class="bild reveal">
-        <picture>
-          <source type="image/webp" srcset="assets/img/online-580.webp 580w, assets/img/online-1160.webp 1160w" sizes="(min-width:820px) 46vw, 90vw">
-          <img src="assets/img/online-580.jpg"
-               srcset="assets/img/online-580.jpg 580w, assets/img/online-1160.jpg 1160w"
-               sizes="(min-width:820px) 46vw, 90vw"
-               width="580" height="387" loading="lazy" decoding="async"
-             alt="Laptop mit laufender Online-Session, daneben eine brennende Kerze.">
-        </picture>
-      </figure>
-    </div>
-
-    <!--nur-de-->
-    <div class="einszueins-mehr lese reveal">
-      <p class="liste-titel"><strong>Vielleicht erkennst Du Dich hier wieder:</strong></p>
-      <ul class="punkte">
-        <li>Du hast eine <strong>sehr laute innere Kritikerin</strong>, die Dir sagt, dass Du nie genug bist und nie etwas richtig machst.</li>
-        <li>Du bist <strong>ständig gestresst</strong> und hast das Gefühl, nur zu funktionieren und zu überleben.</li>
-        <li><strong>Du lehnst Deinen Körper ab</strong>, schaust im Spiegel lieber weg und fühlst Dich <strong>unwohl mit Deinem Essverhalten</strong>.</li>
-        <li><strong>Du machst es allen recht</strong> und bist Dir selbst am wenigsten wichtig.</li>
-        <li>Du bist <strong>schnell überfordert oder getriggert</strong>, oder Du hast das Gefühl, <strong>Dich gar nicht zu spüren</strong>. Abends läuft Netflix oder Du scrollst, damit es nicht so still ist.</li>
-        <li>Du bist <strong>müde und antriebslos</strong> und hast das Gefühl, Dein Leben gar nicht so richtig zu leben.</li>
-        <li>Du hast das Gefühl, <strong>gar nicht so richtig Du selbst</strong> zu sein.</li>
-        <li>Du hast <strong>schon einiges verstanden</strong>, aber <strong>die Umsetzung klappt nicht</strong>. Du weißt es, aber Du fühlst es nicht.</li>
-        <li>Du hast <strong>schon viel ausprobiert</strong>, Bücher, Podcasts, vielleicht Therapie. Und trotzdem sitzt da noch etwas.</li>
-      </ul>
-      <p>Und mal ganz ehrlich: <strong>Wie viel kostet es Dich, gemein zu Dir selbst zu sein?</strong> An Energie, an Zeit, an Abenden, an denen Du Dich eigentlich hättest genießen können?</p>
-      <div class="fenster fenster-karte fenster-dunkel foto-text randlos" data-fenster>
-        <img class="fenster-bild" src="assets/img/gefuehl-kerze-1047.jpg" srcset="assets/img/gefuehl-kerze-700.jpg 700w, assets/img/gefuehl-kerze-1047.jpg 1047w" sizes="(min-width:900px) 52rem, 100vw" style="object-position:50% 50%" loading="lazy" decoding="async" alt="Lilly lächelt mit geschlossenen Augen an einem Tisch mit brennender Kerze vor bunten Fenstern, aus ihrer Hand steigt Rauch auf.">
-        <div class="fenster-inhalt">
-          <h4 class="zwischen">Wie es sich anfühlen kann</h4>
-          <p>Vielleicht sagst Du im nächsten Meeting einfach, was Du denkst. Oder Nein zu der Aufgabe, für die eigentlich keine Zeit ist. Vielleicht stellst Du Dich beim Gruppenfoto nicht mehr nach hinten. Vielleicht ist ein Abend allein zuhause plötzlich nicht mehr leer, sondern schön. Vielleicht kommt nach einem schwierigen Telefonat noch die alte Spirale. Und Du merkst sie, hältst Dich und gehst hindurch.</p>
-          <p><strong>Nicht, weil Du eine bessere Version von jemand anderem wirst. Sondern weil Du endlich bei Dir ankommst.</strong></p>
-        </div>
-      </div>
-      <p>Wenn Du Dich in einem, mehreren oder ganz anderen Punkten wiedererkennst und wirklich etwas verändern willst, <strong>dann ist meine Begleitung für Dich</strong>. Und vor allem:<br><strong>wenn Du wirklich bereit bist hinzuschauen.</strong></p>
-      <p>Ich arbeite mit Menschen, die endlich ehrlich zu sich sein wollen, die bereit sind zu spüren, auch wenn es unangenehm wird, und die das Ganze wirklich umsetzen und verkörpern wollen. Natürlich immer im eigenen Tempo: Ich führe Dich mit Klarheit durch den Prozess, und Du bestimmst, wie schnell und wie tief wir gehen.</p>
-      <p class="liste-titel"><strong>Diese Begleitung ist nicht für Dich, wenn Du</strong></p>
-      <ul class="punkte">
-        <li>Dich berieseln lassen möchtest</li>
-        <li>nach einem Quick Fix suchst</li>
-        <li>im Kopf bleiben willst, ohne umzusetzen</li>
-        <li>gerettet werden willst</li>
-        <li>vor allem möglichst schnell abnehmen willst</li>
-        <li>Dich gerade akut sehr instabil fühlst. Dann ist therapeutische oder ärztliche Begleitung der erste wichtige Schritt, und meine Arbeit kann später gut dazukommen.</li>
-      </ul>
-      <p class="gross">Mein Anspruch an mich selbst ist es, mit Dir einen <strong>Raum zu schaffen, in dem Du Dich wirklich gesehen fühlst</strong> und in dem ausnahmslos alles da sein darf. Genau hier beginnt oft schon ein großer Teil der Transformation.</p>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="einszueins-mehr lese reveal">
-      <p class="liste-titel"><strong>Maybe you recognise yourself here:</strong></p>
-      <ul class="punkte">
-        <li>You have a <strong>very loud inner critic</strong> telling you you’re never enough and never get anything right.</li>
-        <li>You’re <strong>constantly stressed</strong> and feel like you’re just functioning and surviving.</li>
-        <li><strong>You reject your body</strong>, would rather look away from the mirror and feel <strong>uncomfortable with your eating</strong>.</li>
-        <li><strong>You please everyone</strong> and put yourself last.</li>
-        <li>You get <strong>overwhelmed or triggered quickly</strong>, or you feel like you <strong>can’t feel yourself at all</strong>. In the evening Netflix is on or you scroll, so it isn’t so quiet.</li>
-        <li>You’re <strong>tired and unmotivated</strong> and feel like you’re not really living your life.</li>
-        <li>You feel like you’re <strong>not really yourself</strong>.</li>
-        <li>You’ve <strong>already understood a lot</strong>, but <strong>putting it into practice doesn’t work</strong>. You know it, but you don’t feel it.</li>
-        <li>You’ve <strong>already tried a lot</strong>: books, podcasts, maybe therapy. And still something is stuck.</li>
-      </ul>
-      <p>And let’s be honest: <strong>how much does it cost you to be mean to yourself?</strong> In energy, in time, in evenings you could actually have enjoyed?</p>
-      <div class="fenster fenster-karte fenster-dunkel foto-text randlos" data-fenster>
-        <img class="fenster-bild" src="assets/img/gefuehl-kerze-1047.jpg" srcset="assets/img/gefuehl-kerze-700.jpg 700w, assets/img/gefuehl-kerze-1047.jpg 1047w" sizes="(min-width:900px) 52rem, 100vw" style="object-position:50% 50%" loading="lazy" decoding="async" alt="Lilly smiling with her eyes closed at a table with a burning candle in front of colourful windows, smoke rising from her hand.">
-        <div class="fenster-inhalt">
-          <h4 class="zwischen">How it can feel</h4>
-          <p>Maybe in the next meeting you simply say what you think. Or no to the task there’s actually no time for. Maybe you no longer stand at the back in the group photo. Maybe an evening alone at home suddenly isn’t empty anymore, but lovely. Maybe after a difficult phone call the old spiral still comes. And you notice it, hold yourself and move through it.</p>
-          <p><strong>Not because you become a better version of someone else. But because you finally arrive at yourself.</strong></p>
-        </div>
-      </div>
-      <p>If you recognise yourself in one, several or completely different points and truly want to change something, <strong>this journey is for you</strong>. And above all:<br><strong>if you’re truly ready to look.</strong></p>
-      <p>I work with people who finally want to be honest with themselves, who are ready to feel even when it gets uncomfortable, and who really want to put it into practice and embody it. Always at your own pace, of course: I guide you through the process with clarity, and you decide how fast and how deep we go.</p>
-      <p class="liste-titel"><strong>This journey is not for you if you</strong></p>
-      <ul class="punkte">
-        <li>just want to be passively inspired</li>
-        <li>are looking for a quick fix</li>
-        <li>want to stay in your head without putting things into practice</li>
-        <li>want to be rescued</li>
-        <li>mainly want to lose weight as fast as possible</li>
-        <li>are feeling acutely very unstable right now. Then therapeutic or medical support is the first important step, and my work can come in well later on.</li>
-      </ul>
-      <p class="gross">What I ask of myself is to <strong>create a space with you where you feel truly seen</strong> and where absolutely everything is allowed to be there. This is often where a big part of the transformation begins.</p>
-    </div>
-    nur-en-->
-
-    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (einszueins) -->
-    <div class="stimmen-band reveal eff-hoch" data-ort="einszueins">
-      <img class="stimmen-bild" src="assets/img/fenster-kerze-1100.jpg" srcset="assets/img/fenster-kerze-700.jpg 700w, assets/img/fenster-kerze-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-      <div class="stimmen" data-stimmen="einszueins"></div>
-    </div>
-    <!-- Kennenlern-Ablauf (Baustein, siehe gen-en.py) -->
-    <div class="kennenlernen-block karte reveal">
-      <!--baustein:kennenlernen-->
-      <h3>Lass uns kennenlernen</h3>
-      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
+<!--baustein:einladung-->
+<section class="einladung links" id="kennenlernen">
+  <div class="lese">
+    <h2>Lass uns kennenlernen</h2>
+    <p>Wenn Du neugierig geworden bist, starten wir ganz&nbsp;entspannt:</p>
       <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Check-in-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
+        <li><span class="schritt-nr" aria-hidden="true">1</span><h3>Kurzer Check-in-Call (10 bis 20 Minuten)</h3><p>Kostenlos und unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner&nbsp;Vibe-Check.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><h3>Kostenlose Kennenlern-Session (ca. 1 Stunde)</h3><p>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im&nbsp;Körper.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><h3>Gemeinsame Entscheidung</h3><p>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne&nbsp;Druck.</p></li>
       </ol>
-      <p class="schritte-zusatz">Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
-      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-      <!--/baustein:kennenlernen-->
-    </div>
-    </div>
-
-
-
-    <!--nur-de-->
-    <!-- 03b · Gruppenmentoring (02.12.: steht jetzt vor der Community, am Ende von 03).
-         Auf Englisch steht die Kurzfassung (nur-en), die bleibt unverändert. -->
-    <div class="gruppe-teaser reveal" id="gruppen">
-      <p class="marke">03b · Gruppenmentoring</p>
-      <figure class="teaser-bild"><img src="assets/img/gruppe-zoom-1100.jpg" srcset="assets/img/gruppe-zoom-600.jpg 600w, assets/img/gruppe-zoom-1100.jpg 1100w" sizes="(min-width:900px) 40rem, 90vw" loading="lazy" decoding="async" alt="Laptop mit einer Online-Gruppensession, viele Teilnehmende in kleinen Kacheln."></figure>
-      <h3>Gruppenmentoring „Verkörpert Unperfekt“ 2.0</h3>
-      <p><strong>Für Dich, wenn Du nicht länger allein an Dir arbeiten willst.</strong> Eine tiefe Reise für Frauen, die endlich mehr sie selbst sein wollen. In Verbindung, mit Frauen, vor denen Du keine Maske mehr brauchst.</p>
-      <p>Von der Wurzel bis nach oben, hin zu <strong>innerer Sicherheit, Selbstwert und Verkörperung</strong>. Unperfekt, dafür echt. Mit somatischer Arbeit, Breathwork, Schwesternschaft und vielem mehr.</p>
-      <p class="liste-titel"><strong>Im Überblick</strong></p>
-      <ul class="community-liste">
-        <li>13 Wochen</li>
-        <li>Intime Kleingruppe</li>
-        <li>Wöchentliche Live-Sessions mit somatischer Arbeit und Breathwork (die Praxis wird aufgezeichnet, die Austauschrunden bleiben privat)</li>
-        <li>Wöchentliche Inhalte, Impulse und Übungen</li>
-        <li>WhatsApp-Gruppe für Austausch und Verbindung</li>
-        <li>Optional: 1:1-Upgrade</li>
-      </ul>
-    <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (gruppe) -->
-    <div class="stimmen-band reveal eff-hoch" data-ort="gruppe">
-      <img class="stimmen-bild" src="assets/img/fenster-zuhause-1100.jpg" srcset="assets/img/fenster-zuhause-700.jpg 700w, assets/img/fenster-zuhause-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-      <div class="stimmen" data-stimmen="gruppe"></div>
-    </div>
-      <p>Wann die nächste Runde startet, steht noch nicht fest. Trag Dich auf die Warteliste ein, dann erfährst Du es als Erste. Und wenn Du magst, gestaltest Du mit. Ich freu mich sehr auf Dich!</p>
-      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="warteliste-gruppenmentoring.html">Warteliste
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a></p>
-      <p class="flinta">Offen für alle Frauen und FLINTA*.</p>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="gruppe-teaser reveal" id="gruppen">
-      <p class="marke">03b · Group journey</p>
-      <figure class="teaser-bild"><img src="assets/img/gruppe-zoom-1100.jpg" srcset="assets/img/gruppe-zoom-600.jpg 600w, assets/img/gruppe-zoom-1100.jpg 1100w" sizes="(min-width:900px) 40rem, 90vw" loading="lazy" decoding="async" alt="Laptop mit einer Online-Gruppensession, viele Teilnehmende in kleinen Kacheln."></figure>
-      <h3>Verkörpert Unperfekt</h3>
-      <p class="teaser-unterzeile">My online group journey (embodied, imperfect). So far only in German.</p>
-      <p>13 weeks online in a small, intimate group. Step by step through the body, from the roots upwards, with somatic work and breathwork. Every week there are impulses and practices for your everyday life, a live session and a group to share with.<br>
-        <span class="teaser-betont">You don’t have to walk this path alone. Safety grows in connection.</span></p>
-      <div class="stimmen-band reveal eff-hoch" data-ort="gruppe">
-        <img class="stimmen-bild" src="assets/img/fenster-zuhause-1100.jpg" srcset="assets/img/fenster-zuhause-700.jpg 700w, assets/img/fenster-zuhause-1100.jpg 1100w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-        <div class="stimmen" data-stimmen="gruppe"></div>
-      </div>
-      <p>Right now this journey only exists in German. If you feel drawn to it, join the waitlist. As soon as there is an English round, you will be part of it from the very beginning and the first to hear about it.</p>
-      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="english-offers.html?auswahl=i-gruppe">Join the waitlist
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a></p>
-    </div>
-    nur-en-->
+      <p>Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach&nbsp;Bescheid.</p>
+      <p><a class="knopf" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren</a></p>
+    <p class="klein">Du hast erst mal eine konkrete Frage? <a href="kontakt#nachricht-schreiben">Schreib mir eine Nachricht</a>.</p>
   </div>
 </section>
-
-
-<!-- ══════════ 03b · ONLINE-COMMUNITY + 03c · GRUPPENMENTORING ══════════
-     20.11. (Lilly): Community vor dem Gruppenmentoring. Beides gibt es bisher
-     nur auf Deutsch; die englische Seite zeigt je eine Kurzfassung (nur-en). -->
-<section id="community" class="hat-fenster boden-creme">
-  <div class="fenster" data-fenster>
-    <img class="fenster-bild" src="assets/img/umarmung-1114.jpg" srcset="assets/img/umarmung-580.jpg 580w, assets/img/umarmung-1114.jpg 1114w" sizes="100vw" style="object-position:50% 35%" loading="lazy" decoding="async" alt="Lilly umarmt eine andere Person, beide mit geschlossenen Augen.">
-    <div class="fenster-inhalt">
-    <div class="kapitel-kopf reveal"><p class="marke">03c · Online-Community</p>
-      <!--nur-de-->
-      <h2>Transformation geschieht nicht allein.</h2>
-      <!--/nur-de-->
-    </div>
-    </div>
-  </div>
-  <div class="buehne">
-    <!--nur-de-->
-    <div class="paar gedreht einzeln">
-      <div class="reveal">
-        <p class="plakette">Kostenlos und unverbindlich</p>
-        <!-- 01.12. (Lilly): neuer Community-Text, gleicher Text oben auf community.html -->
-        <p>Ich dachte nie, dass ich irgendwo <strong>dazugehören</strong> könnte. Jahrelang war ich <strong>super einsam</strong>. Und gleichzeitig habe ich mir eingeredet: So bin ich halt, alleine geht’s mir besser.</p>
-        <p><strong>Online-Räume mit anderen Frauen</strong> haben mir das Gegenteil gezeigt. Am Anfang mit panischer Angst, dann Stück für Stück. Heute weiß ich: <strong>Gemeinschaft und Verbindung sind so kraftvoll und so wundervoll. Wir sind nicht hier, um es alleine zu machen.</strong></p>
-        <p>Deshalb lade ich Dich von Herzen ein, Teil unserer Online-Community unter Schwestern zu werden. Egal, wo Du gerade stehst, ob ganz am Anfang Deines Weges oder schon erfahren mit Somatics und Breathwork: <strong>Du bist willkommen, genau so, wie Du bist.</strong></p>
-        <p>Aus der Gemütlichkeit und Sicherheit unseres Zuhauses begegnen wir uns und gehen gemeinsam in die Arbeit mit Körper und Atem. (Und wer weiß, was daraus offline entsteht. 😉)</p>
-      </div>
-    </div>
-    <!-- 01.12. (Lilly): Bild bleibt oben neben dem Text, die Aufzählung läuft darunter in voller Breite -->
-    <div class="community-weiter reveal">
-      <p class="liste-titel"><strong>So läuft’s:</strong></p>
-          <ul class="community-liste">
-            <li><strong>Regelmäßige Sessions</strong> über Zoom (Somatics, Breathwork und mehr) zu verschiedenen Themen. Wenn Du magst, gestaltest Du mit.</li>
-            <li>Die Community ist <strong>kostenlos</strong>. Du zahlst nur für Sessions, zu denen Du Dich anmeldest.</li>
-            <li>Deine erste Session ist auf Spendenbasis. So kannst Du die Arbeit ganz entspannt ausprobieren. Wenn Du mir danach etwas geben möchtest, gerne. Wenn nicht, völlig okay.</li>
-            <li><strong>Kein Spam:</strong> Du landest zuerst im Ankündigungskanal, in dem nur ich schreibe. Ob Du den anderen Gruppen beitrittst, entscheidest Du.</li>
-            <li>Du kannst jederzeit <strong>austreten</strong>.</li>
-          </ul>
-          <!-- Laufband: Texte in assets/stimmen-daten.js (laufband) -->
-          <div class="stimmen-band laufband-rahmen reveal eff-hoch">
-            <img class="stimmen-bild" src="assets/img/session-natur-1320.webp" srcset="assets/img/session-natur-700.webp 700w, assets/img/session-natur-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-            <div class="laufband" data-stimmen="laufband"></div>
-          </div>
-          <p class="flinta">Offen für alle Frauen und FLINTA*. Du bist ein Mann und interessierst Dich für meine Arbeit? Meld Dich gern direkt bei mir.</p>
-          <p class="vorfreude">Wir freuen uns auf DICH!</p>
-          <p><a class="knopf" href="community.html">Hier beitreten
-            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a></p>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="nur-deutsch-teaser reveal">
-      <p class="plakette">Free and without obligation</p>
-      <h3>My online community</h3>
-      <p class="teaser-unterzeile">So far only in German.</p>
-      <p>A free space on WhatsApp where we meet and stay with the work together. Depending on interest, online breathwork and somatics sessions with optional sharings grow out of it, and you can help shape it from the very beginning.</p>
-      <div class="stimmen-band laufband-rahmen reveal eff-hoch">
-        <img class="stimmen-bild" src="assets/img/session-natur-1320.webp" srcset="assets/img/session-natur-700.webp 700w, assets/img/session-natur-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-        <div class="laufband" data-stimmen="laufband"></div>
-      </div>
-      <p>Right now the community only exists in German. If this speaks to you, put your name on the list. As soon as there is an English version, you will be there from the start and the first to know.</p>
-      <p class="teaser-knopf"><a class="knopf knopf-warteliste" href="english-offers.html?auswahl=i-community">Put me on the list
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a></p>
-    </div>
-    nur-en-->
-
-  </div>
-</section>
-
-
-<!-- ══════════ 04 · OFFLINE & KOOPERATIONEN ══════════ -->
-<section id="offline" class="hat-fenster boden-glut">
-  <div class="fenster" data-fenster>
-    <img class="fenster-bild" src="assets/img/fenster-festival-1100.jpg" srcset="assets/img/fenster-festival-700.jpg 700w, assets/img/fenster-festival-1100.jpg 1100w" sizes="100vw" style="object-position:50% 40%" loading="lazy" decoding="async" alt="Lilly steht in einem großen Festivalzelt vor vielen Menschen, die auf Matten liegen.">
-    <div class="fenster-inhalt">
-    <!--nur-de-->
-    <div class="kapitel-kopf reveal">
-      <p class="marke">04 · Offline-Angebote &amp; Kooperationen</p>
-      <h2 class="lang">Gemeinsam in einem Raum.</h2>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="kapitel-kopf reveal">
-      <p class="marke">04 · In person &amp; collaborations</p>
-      <h2 class="lang">Together in one room.</h2>
-    </div>
-    nur-en-->
-    </div>
-  </div>
-  <div class="buehne">
-    <!-- 01.12. (Lilly): neu gegliedert in 4a Gruppenangebote & Kooperationen,
-         4b 1:1-Sessions, 4c Retreat. Deutsch und Englisch stehen hier getrennt
-         (nur-de / nur-en), weil das Retreat auf Englisch nur als Interessenhinweis erscheint. -->
-    <!--nur-de-->
-    <div class="paar einzeln">
-      <div class="reveal">
-        <p>Im selben Raum zu sitzen, gemeinsam zu atmen, uns zu spüren und wirklich zu begegnen: Das hat eine ganz eigene Kraft. Die Kraft von Co-Regulation, Begegnung und Verbindung in Präsenz.</p>
-        <p>Ich bin viel unterwegs und halte Räume für Gruppen, Events oder im 1:1. Im Sommer bin ich meist in Deutschland (Raum Köln, Bielefeld, Berlin) und an verschiedenen Orten in Europa, im Winter in Asien, vor allem in Indien.</p>
-        <p>Ich folge gern Einladungen und bin immer offen für Anfragen, Kooperationen und Kokreationen.</p>
-        <p>Wo ich gerade bin und welche Sessions anstehen, siehst Du auf meinem englischen Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>
-      </div>
-    </div>
-
-    <div class="offline-teil reveal" id="gruppenangebote">
-      <p class="marke">04a · Gruppenangebote &amp; Kooperationen</p>
-        <figure class="box-bild breit"><img src="assets/img/gruppe-shala-1400.jpg" srcset="assets/img/gruppe-shala-700.jpg 700w, assets/img/gruppe-shala-1400.jpg 1400w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Viele Menschen sitzen auf Matten in einer großen, hellen Halle."></figure>
-      <div class="lese">
-        <p>Diese Sessions und Workshops halte ich für Gruppen.</p>
-        <ul class="formate">
-          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu kommen.</p><p class="format-text">Über verschiedene Übungen tauchen wir in den Körper ein und erforschen, was gesehen werden will. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu sein.</p><p class="format-text">In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt kommen.</p></details></li>
-          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper zuzulassen?</p><p class="format-text">Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p class="format-text">Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem Weg.</p><p class="format-text">Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu entwickeln.</p><p class="format-text flinta">Offen für alle Frauen und FLINTA*.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Somatische Sessions</span><span class="format-dauer">~1 bis 1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Schattenarbeit, Anteilearbeit, Arbeit mit dem inneren Kind und mehr.</p><p class="format-text">Hier geben wir dem Raum, was wir sonst oft weghaben wollen. Nicht nur im Kopf, sondern mit dem ganzen Körper: fühlen, bewegen, erleben. Die Einladung, alles da sein zu lassen und neue Referenzerfahrungen für unser System zu machen.</p><p class="format-text">Mögliche Themen: Schatten, Anteile, inneres Kind, bestimmte Emotionen, Systeme und vieles mehr.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Verbundene Atemreisen</span><span class="format-dauer">~1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Conscious Connected Breathwork.</p><p class="format-text">Nach der nötigen Theorie geht es direkt in die verbundene Atemreise. Mit Atemhalten, Tönen und Berührung (wenn Du das möchtest) kannst Du tief mit Dir selbst in Kontakt kommen. Alles darf da sein.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Workshops: Nervensystem, innere Sicherheit und Selbstwert</span><span class="format-dauer">~1 bis 1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Nervensystemregulation ist in aller Munde. Aber was bedeutet es eigentlich, reguliert zu sein? Nicht, immer ruhig zu sein. Sondern flexibel zu sein und der Situation angemessen zu reagieren.</p><p class="format-text">Wie wir das erkennen, uns selbst begleiten und mehr Kapazität aufbauen, darum geht es in diesem Workshop. Verstehen und direkt im Körper erfahren. Denn ein chronisch dysreguliertes Nervensystem ist oft genau das, was uns von innerer Sicherheit und einem unantastbaren Selbstwert abhält.</p><p class="format-text">Und ja … es gibt auch ein paar „Regulationswerkzeuge“.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Somatisches Yin Yoga</span><span class="format-dauer">~1,5 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Das perfekte Gegenstück zu den eher aktivierenden somatischen und Atem-Sessions. Yin Yoga ist eine Praxis der Hingabe, des Loslassens und der Ruhe: Sitzende und liegende Asanas werden mehrere Minuten gehalten, und jede Anspannung darf gehen. Klingt entspannt, ist aber manchmal gar nicht so leicht.</p><p class="format-text">Ich verbinde das mit Übungen zur Körperwahrnehmung und, je nach Thema, mit einer angeleiteten Meditation, um noch tiefer in den Körper einzutauchen.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Frauenkreise</span><span class="format-dauer">~1 bis 2 Std.</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Räume nur für Frauen können so unglaublich nährend sein. Ich liebe es, wenn wir als Frauen zusammenkommen, uns sehen, halten und zelebrieren. Das ist pure Magie.</p><p class="format-text">Ich halte Frauenkreise zu ganz unterschiedlichen Themen und mit verschiedensten Übungen. Ein Raum, in dem jede genau so sein darf, wie sie in diesem Moment ist. Ohne Verurteilung, ohne Performance, ohne Konkurrenz.</p><p class="format-text flinta">Offen für alle Frauen und FLINTA*.</p></details></li>
-        </ul>
-        <p>Alle meine Sessions und Workshops haben einen zeremoniellen Charakter, lassen sich individuell anpassen und finden auf Deutsch oder Englisch statt.</p>
-        <details class="format ethik"><summary><span class="format-name">Meine Ethik</span><span class="format-pfeil" aria-hidden="true"></span></summary>
-          <ul class="ethik-liste">
-            <li>Alle meine Sessions sind traumainformiert gehalten.</li>
-            <li>Wir kommen zu Beginn immer erst gemeinsam an und bauen eine Verbindung zu unseren Ressourcen auf.</li>
-            <li>Du kannst jederzeit aussteigen und auf Deinen Körper hören.</li>
-            <li>Vor Atemreisen und intensiven somatischen Sessions kläre ich mögliche Kontraindikationen ab.</li>
-            <li>Alles darf da sein, alles ist eine Einladung. Alles kann, nichts muss.</li>
-            <li>Manchmal ist die Erfahrung, die wir gerade brauchen, dass gar nichts passiert. Und das ist genauso wertvoll wie ein intensiver Release.</li>
-            <li>Ab einer bestimmten Gruppengröße hält eine geeignete Person den Raum mit.</li>
-            <li>Zum Ende ist immer Zeit für Integration und, je nach Rahmen, für ein optionales Sharing.</li>
-            <li>Nach den Sessions bin ich bei Bedarf weiter für die Teilnehmenden da, vor Ort oder online.</li>
-            <li>Ich filme niemals ohne Absprache und Zustimmung, und niemals in Nahaufnahme von intimen und verletzlichen Momenten.</li>
-          </ul>
-        </details>
-        <p><a class="knopf" href="#kontakt" data-thema="Gruppensession / Kooperation">Anfragen
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a></p>
-        <!-- 05.12. (Lilly): Stimmen aus Sessions, sichtbar unter dem Anfrage-Knopf, laufen von selbst. Texte in assets/stimmen-daten.js (sessions) -->
-        <div class="stimmen-band reveal eff-hoch" data-ort="sessions">
-          <img class="stimmen-bild" src="assets/img/session-pavillon-1320.webp" srcset="assets/img/session-pavillon-700.webp 700w, assets/img/session-pavillon-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="sessions" data-auto></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="offline-teil reveal" id="offline-1zu1">
-      <p class="marke">04b · 1:1-Sessions</p>
-      <div class="lese">
-        <figure class="box-bild seite"><img src="assets/img/einzel-offline-1000.jpg" srcset="assets/img/einzel-offline-500.jpg 500w, assets/img/einzel-offline-1000.jpg 1000w" sizes="(min-width:900px) 20rem, 90vw" loading="lazy" decoding="async" alt="Lilly begleitet eine Person, die auf einer Matte liegt, mit ihren Händen."></figure>
-        <p>Als Einzelsession, im Paket mit mehreren Sessions oder als Teil einer längeren Online-Begleitung.</p>
-        <p>Mit meiner Methode Spirit of Body and Breath als Rahmen halte ich Dir in Präsenz einen <strong>kraftvollen, sicheren Raum</strong>. Hier kannst Du Dir, Deinem Körper und Deinen Themen tief begegnen.</p>
-        <p>Vor Ort kann ich Dich auch über <strong>Berührung und körperliche Unterstützung</strong> in Deinem Prozess begleiten, natürlich immer nur mit Deinem Einverständnis. Sowohl mit der somatischen als auch mit der Atemarbeit können wir offline richtig viel bewegen.</p>
-        <p>Dabei bleibst Du <strong>immer in Kontrolle</strong> und entscheidest über Grenzen und Tempo.</p>
-        <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (vorort) -->
-        <div class="stimmen-band reveal eff-hoch" data-ort="vorort">
-          <img class="stimmen-bild" src="assets/img/session-lichter-1320.webp" srcset="assets/img/session-lichter-700.webp 700w, assets/img/session-lichter-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="vorort"></div>
-        </div>
-        <p>Wenn Du Interesse hast, schick mir einfach eine Anfrage. Dann schauen wir gemeinsam, wann, wie und wo wir das möglich machen.</p>
-        <p><a class="knopf" href="#kontakt" data-thema="1:1-Session">Anfrage
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a></p>
-      </div>
-    </div>
-
-    <div class="offline-teil reveal" id="retreat">
-      <p class="marke">04c · Retreat</p>
-      <div class="lese">
-        <div class="bild-reihe">
-          <figure class="reihe-bild"><img src="assets/img/retreat-kerzen-800.jpg" srcset="assets/img/retreat-kerzen-400.jpg 400w, assets/img/retreat-kerzen-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Füße im Kreis um eine Mitte aus Kerzen am Boden."></figure>
-          <figure class="reihe-bild"><img src="assets/img/retreat-kakao-800.jpg" srcset="assets/img/retreat-kakao-400.jpg 400w, assets/img/retreat-kakao-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Hände halten Tassen mit Kakao im Kreis, in lila Licht."></figure>
-          <figure class="reihe-bild"><img src="assets/img/retreat-altar-800.jpg" srcset="assets/img/retreat-altar-400.jpg 400w, assets/img/retreat-altar-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Ein Altar aus orangen und roten Blüten mit einer Kerze in der Mitte."></figure>
-        </div>
-        <p class="plakette">In Planung</p>
-        <p>Yeiiii, <strong>ich plane mein erstes Retreat!</strong> Das wird magisch. Eine Reise zurück zu Dir. Ein Raum für <strong>tiefe Selbsterfahrung, echte Verbindung und Schwesternschaft</strong>.</p>
-        <p>Ort und Zeitraum stehen noch nicht fest. Trag Dich auf die Warteliste ein, dann erfährst Du es als Erste. Und wenn Du magst, gestaltest Du mit.</p>
-        <!-- Stimmen: Texte und Titel in assets/stimmen-daten.js (retreat) -->
-        <div class="stimmen-band reveal eff-hoch" data-ort="retreat">
-          <img class="stimmen-bild" src="assets/img/session-berge-1320.webp" srcset="assets/img/session-berge-700.webp 700w, assets/img/session-berge-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="retreat"></div>
-        </div>
-        <p>Ich freu mich riesig auf Dich!</p>
-        <p><a class="knopf" href="warteliste-retreat.html">Warteliste
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a></p>
-        <p class="flinta">Offen für alle Frauen und FLINTA*.</p>
-      </div>
-    </div>
-    <!--/nur-de-->
-    <!--nur-en
-    <div class="paar einzeln">
-      <div class="reveal">
-        <p>Sitting in the same room, breathing together, feeling ourselves and really meeting each other: that has a power all of its own. The power of co-regulation, connection and meeting each other in presence.</p>
-        <p>I travel a lot and hold spaces for groups, events or 1:1. In summer I’m mostly in Germany (around Cologne, Bielefeld, Berlin) and in different places across Europe, in winter in Asia, mostly in India.</p>
-        <p>I love following invitations and I’m always open to requests, collaborations and co-creations.</p>
-        <p>You can see where I am right now and which sessions are coming up on my Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>
-      </div>
-    </div>
-
-    <div class="offline-teil reveal" id="gruppenangebote">
-      <p class="marke">04a · Group offerings &amp; collaborations</p>
-        <figure class="box-bild breit"><img src="assets/img/gruppe-shala-1400.jpg" srcset="assets/img/gruppe-shala-700.jpg 700w, assets/img/gruppe-shala-1400.jpg 1400w" sizes="(min-width:900px) 52rem, 90vw" loading="lazy" decoding="async" alt="Viele Menschen sitzen auf Matten in einer großen, hellen Halle."></figure>
-      <div class="lese">
-        <p>These are the sessions and workshops I hold for groups.</p>
-        <ul class="formate">
-          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Spirit of Body and Breath Session</span><span class="format-dauer">~2 to 2.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">My heart piece. A deep journey of somatic work and breath, to meet yourself more deeply and come into connection with the group.</p><p class="format-text">Through different exercises we dive into the body and explore what wants to be seen. No right, no wrong, just the permission to feel, experience, express and be.</p><p class="format-text">In the breath journey we surrender to the connected breath. With breath holds, sound and touch (if you want it), you can come into deep contact with yourself.</p></details></li>
-          <li><details class="format"><summary><span class="format-name"><span class="format-label">Signature:</span> Female Rage Session<span class="format-hinweis">Content note: sexual violence</span></span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Everyone is talking about female empowerment and the patriarchy. But what does it mean to truly allow your rage, our collective rage at this system of oppression, in your body?</p><p class="format-text">It means power, expansion and newly released energy for everything you want to do and be. It means breaking patterns that are thousands of years old and have been passed down through generations.</p><p class="format-text">Having been raped by a man as a child, I know what it means to be an angry woman in the patriarchy. And I also know what it’s like to be cut off from that rage for 20 years, to have frightening outbursts and above all to be paralysed by guilt, shame and self-hatred. Finding access to my own rage and to our collective rage was probably the biggest breakthrough on my path.</p><p class="format-text">This process can be intense. That’s exactly what this space is for: a safe container to connect with this rage and everything that comes with it, among sisters, and to build a healthy relationship with it.</p><p class="format-text flinta">Open to all women and FLINTA*.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Somatic sessions</span><span class="format-dauer">~1 to 1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Shadow work, parts work, inner child work and more.</p><p class="format-text">Here we give space to what we usually want to push away. Not just in our heads, but with our whole body: feeling, moving, experiencing. An invitation to let everything be there and to create new reference experiences for our system.</p><p class="format-text">Possible themes: shadows, parts, the inner child, specific emotions, systems and much more.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Connected breath journeys</span><span class="format-dauer">~1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Conscious Connected Breathwork.</p><p class="format-text">After the theory you need, we go straight into the connected breath journey. With breath holds, sound and touch (if you’d like), you can come into deep contact with yourself. Everything is allowed to be there.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Workshops: nervous system, inner safety and self-worth</span><span class="format-dauer">~1 to 1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Nervous system regulation is everywhere right now. But what does it actually mean to be regulated? Not being calm all the time. But being flexible and responding in a way that fits the situation.</p><p class="format-text">How we recognise this, support ourselves and build more capacity is what this workshop is about. Understanding it and experiencing it directly in the body. Because a chronically dysregulated nervous system is often exactly what keeps us from inner safety and an unshakeable sense of self-worth.</p><p class="format-text">And yes … there are a few “regulation tools” too.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Somatic Yin Yoga</span><span class="format-dauer">~1.5 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">The perfect counterpart to the more activating somatic and breath sessions. Yin Yoga is a practice of surrender, letting go and stillness: seated and lying asanas are held for several minutes, and every bit of tension is allowed to go. Sounds relaxing, but sometimes it’s not that easy at all.</p><p class="format-text">I combine it with body awareness exercises and, depending on the theme, a guided meditation to dive even deeper into the body.</p></details></li>
-          <li><details class="format"><summary><span class="format-name">Women’s circles</span><span class="format-dauer">~1 to 2 hrs</span><span class="format-pfeil" aria-hidden="true"></span></summary><p class="format-text">Spaces just for women* can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure magic.</p><p class="format-text">I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no competition.</p><p class="format-text flinta">Open to all women and FLINTA*.</p></details></li>
-        </ul>
-        <p>All my sessions and workshops have a ceremonial character, can be <strong>tailored to you</strong> and are held in German or English.</p>
-        <details class="format ethik"><summary><span class="format-name">My ethics</span><span class="format-pfeil" aria-hidden="true"></span></summary>
-          <ul class="ethik-liste">
-            <li>All my sessions are held in a <strong>trauma-informed</strong> way.</li>
-            <li>We always begin by arriving together and connecting with our resources.</li>
-            <li>You can step out at any time and listen to your body.</li>
-            <li>Before breath journeys and intense somatic sessions, I check for possible contraindications.</li>
-            <li>Everything is allowed to be there, everything is an invitation. Everything can, nothing has to.</li>
-            <li>Sometimes the experience we need right now is that nothing happens at all. And that’s just as valuable as an intense release.</li>
-            <li>From a certain group size, a suitable person holds the space with me.</li>
-            <li>At the end there’s always time for integration and, depending on the setting, an optional sharing.</li>
-            <li>After the sessions I’m still there for participants if needed, in person or online.</li>
-            <li>I never film without agreement and consent, and never close up during intimate and vulnerable moments.</li>
-          </ul>
-        </details>
-        <p><a class="knopf" href="#kontakt" data-thema="Group session / collaboration">Get in touch
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a></p>
-        <div class="stimmen-band reveal eff-hoch" data-ort="sessions">
-          <img class="stimmen-bild" src="assets/img/session-pavillon-1320.webp" srcset="assets/img/session-pavillon-700.webp 700w, assets/img/session-pavillon-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="sessions" data-auto></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="offline-teil reveal" id="offline-1zu1">
-      <p class="marke">04b · 1:1 sessions</p>
-      <div class="lese">
-        <figure class="box-bild seite"><img src="assets/img/einzel-offline-1000.jpg" srcset="assets/img/einzel-offline-500.jpg 500w, assets/img/einzel-offline-1000.jpg 1000w" sizes="(min-width:900px) 20rem, 90vw" loading="lazy" decoding="async" alt="Lilly begleitet eine Person, die auf einer Matte liegt, mit ihren Händen."></figure>
-        <p>As a single session, a package of several sessions, or as part of a longer online journey.</p>
-        <p>With my method Spirit of Body and Breath as the frame, I hold a <strong>powerful, safe space</strong> for you in person, where you can meet yourself, your body and your themes deeply.</p>
-        <p>In person I can also support your process through <strong>touch and physical guidance</strong>, of course only ever with your consent. With both somatic work and breathwork, we can move so much in person.</p>
-        <p>You <strong>always stay in control</strong> and decide on boundaries and pace.</p>
-        <div class="stimmen-band reveal eff-hoch" data-ort="vorort">
-          <img class="stimmen-bild" src="assets/img/session-lichter-1320.webp" srcset="assets/img/session-lichter-700.webp 700w, assets/img/session-lichter-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="vorort"></div>
-        </div>
-        <p>If you’re interested, just send me a request and we’ll figure out together when, how and where we can make it happen.</p>
-        <p><a class="knopf" href="#kontakt" data-thema="1:1 session">Request
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a></p>
-      </div>
-    </div>
-
-    <div class="offline-teil reveal" id="retreat">
-      <p class="marke">04c · Retreat</p>
-      <div class="lese">
-        <div class="bild-reihe">
-          <figure class="reihe-bild"><img src="assets/img/retreat-kerzen-800.jpg" srcset="assets/img/retreat-kerzen-400.jpg 400w, assets/img/retreat-kerzen-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Füße im Kreis um eine Mitte aus Kerzen am Boden."></figure>
-          <figure class="reihe-bild"><img src="assets/img/retreat-kakao-800.jpg" srcset="assets/img/retreat-kakao-400.jpg 400w, assets/img/retreat-kakao-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Hände halten Tassen mit Kakao im Kreis, in lila Licht."></figure>
-          <figure class="reihe-bild"><img src="assets/img/retreat-altar-800.jpg" srcset="assets/img/retreat-altar-400.jpg 400w, assets/img/retreat-altar-800.jpg 800w" sizes="(min-width:900px) 16rem, 30vw" loading="lazy" decoding="async" alt="Ein Altar aus orangen und roten Blüten mit einer Kerze in der Mitte."></figure>
-        </div>
-        <p class="plakette">In planning, in German for now</p>
-        <p>Connecting in person and really feeling each other in presence is something else entirely. That is why I am planning to host a retreat.</p>
-        <p>For me, a retreat is not just wellness. Of course there is time to relax, slow down, feel and simply be. And at the same time we do the work together, in connection. A space we hold together in person is incredibly powerful.</p>
-        <p>So far the retreat is planned in German. Maybe there will be an English one too. If you would love to join an English retreat, let me know. You will be the first to hear about it and can help decide on time and place.</p>
-        <div class="stimmen-band reveal eff-hoch" data-ort="retreat">
-          <img class="stimmen-bild" src="assets/img/session-berge-1320.webp" srcset="assets/img/session-berge-700.webp 700w, assets/img/session-berge-1320.webp 1320w" sizes="(min-width:1024px) 54rem, 100vw" alt="" loading="lazy" decoding="async">
-          <div class="stimmen" data-stimmen="retreat"></div>
-        </div>
-        <p><a class="knopf" href="english-offers.html?auswahl=i-retreat">I am interested
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a></p>
-      </div>
-    </div>
-    nur-en-->
-  </div>
-</section>
-
-
-
-
-<!-- ══════════ KONTAKT ══════════ -->
-<section id="kontakt" class="hat-fenster boden-rosa">
-  <div class="fenster" data-fenster>
-    <img class="fenster-bild" src="assets/img/fenster-portal-1100.jpg" srcset="assets/img/fenster-portal-700.jpg 700w, assets/img/fenster-portal-1100.jpg 1100w" sizes="100vw" style="object-position:50% 66%" loading="lazy" decoding="async" alt="Ein steinerner Torbogen, durch den die Sonne scheint.">
-    <div class="fenster-inhalt">
-    <div class="kapitel-kopf reveal">
-      <p class="marke">05 · Kontakt &amp; Check-in-Call</p>
-      <h2>Bist Du bereit, durchs Portal zu gehen?</h2>
-      <p class="fenster-satz kontakt-begleitung">Du interessierst Dich für eine <strong>langfristige Begleitung</strong>? Dann buch Dir hier gern einen ersten <strong>Check-in-Call</strong>.</p>
-    </div>
-    </div>
-  </div>
-  <div class="buehne">
-    <!-- Großer Website-Check: zuerst Check-in-Call, dann Anfragen -->
-    <div class="kennenlernen-block karte reveal">
-      <!--baustein:kennenlernen-->
-      <h3>Lass uns kennenlernen</h3>
-      <p>Wenn Du neugierig geworden bist, starten wir ganz entspannt:</p>
-      <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><b>Kurzer Check-in-Call (10 bis 20 Minuten)</b><span>Unverbindlich. Wo stehst Du, wo willst Du hin, und passt es grundsätzlich? Ein kleiner Vibe-Check.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">2</span><b>Kostenlose Kennenlern-Session</b><span>Wenn es sich für uns beide stimmig anfühlt und Du offen für eine längere Begleitung bist, schauen wir in einem zweiten Termin genauer hin. Und Du erlebst meine Arbeit direkt im Körper.</span></li>
-        <li><span class="schritt-nr" aria-hidden="true">3</span><b>Gemeinsame Entscheidung</b><span>Danach entscheiden wir gemeinsam, ob wir den Weg zusammen gehen. Ohne Druck.</span></li>
-      </ol>
-      <p class="schritte-zusatz">Du musst nichts vorbereiten und Dich nicht sofort entscheiden. Du darfst einfach kommen, wie Du bist. Ich rufe Dich per WhatsApp an. Wenn Dir Zoom oder Telegram lieber ist, sag mir einfach Bescheid.</p>
-      <p><a class="knopf knopf-call" href="https://calendly.com/lillystradner/check-in-call" target="_blank" rel="noopener" data-calendly>Check-in-Call vereinbaren <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
-      <!--/baustein:kennenlernen-->
-    </div>
-
-    <p class="lese reveal kontakt-einleitung">Für Anfragen zu <strong>Offline-Sessions</strong>, <strong>Kooperationen</strong> und alle anderen <strong>Fragen</strong> kannst Du mir hier direkt eine Nachricht schicken.</p>
-
-    <form id="form" class="reveal" novalidate>
-      <div class="feld">
-        <label for="name">Wie heißt Du?</label>
-        <input id="name" name="name" type="text" autocomplete="name" required>
-      </div>
-      <div class="feld">
-        <label for="email">Deine E-Mail-Adresse</label>
-        <input id="email" name="email" type="email" autocomplete="email" required>
-      </div>
-      <div class="feld">
-        <label for="thema">Worum geht es?</label>
-        <input id="thema" name="thema" type="text" placeholder="Offline-Session, Kooperation, sonstige Frage …">
-      </div>
-      <div class="feld">
-        <label for="nachricht">Magst Du kurz sagen, was Dich herführt? <span class="freiwillig">freiwillig</span></label>
-        <textarea id="nachricht" name="message" placeholder="Ein Satz reicht. Oder lass es leer, wir sprechen ja."></textarea>
-      </div>
-      <label class="honig" aria-hidden="true">
-        Bitte leer lassen <input type="text" name="botcheck" tabindex="-1" autocomplete="off">
-      </label>
-      <button class="knopf" type="submit">
-        Abschicken
-        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <p class="meldung" id="meldung" role="status" aria-live="polite"></p>
-    </form>
-
-    <p class="zweitweg kontakt-mail reveal">Lieber direkt per E-Mail? <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a></p>
-  </div>
-</section>
-
-<!-- ══════════ HILFE ══════════
-     Ruhig und eigenstaendig, aber sichtbar — nicht im Kleingedruckten. -->
-<section class="hilfe-kapitel" id="hilfe">
-  <div class="buehne">
-    <div class="hilfe reveal">
-      <!--nur-de-->
-      <h3>Wenn es gerade akut ist</h3>
-      <p>Meine Arbeit ersetzt keine Psychotherapie und keine ärztliche Behandlung. Wenn es Dir gerade sehr schlecht geht, wende Dich bitte an Menschen, die rund um die Uhr für Dich da sind:</p>
-      <ul>
-        <li><b>Telefonseelsorge:</b> <a href="tel:08001110111">0800 111 0 111</a> und <a href="tel:08001110222">0800 111 0 222</a>, kostenlos, Tag und Nacht</li>
-        <li><b>Bundesweites Info-Telefon Depression:</b> <a href="tel:08003344533">0800 33 44 533</a></li>
-        <li><b>Essstörungen:</b> Beratung der BZgA, <a href="tel:022189920411">0221 89 20 411</a></li>
-        <li>Im Notfall: <b>112</b> oder die nächste psychiatrische Klinik</li>
-        <li>Du bist nicht in Deutschland? Auf <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> findest Du kostenlose, vertrauliche Hilfsangebote in Deinem Land.</li>
-      </ul>
-      <!--/nur-de-->
-      <!--nur-en
-      <h3>If you need immediate help</h3>
-      <p>My work replaces neither psychotherapy nor medical treatment. If you’re in a really bad place right now, please turn to people who are there for you around the clock:</p>
-      <ul>
-        <li>For contacts in Germany: <a href="index.html#hilfe">click here</a></li>
-        <li>Outside Germany: On <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find A Helpline</a> you’ll find free, confidential helplines in your country, also for eating and body image.</li>
-        <li>In an emergency: call your local emergency number (for example 112 in the EU and India, 911 in the US) or go to the nearest hospital.</li>
-      </ul>
-      nur-en-->
-    </div>
-  </div>
-</section>
-
+<!--/baustein:einladung-->
 </main>
 
-
-<!-- ══════════ FUSS ══════════
-     W10: Siegel + Wortmarke in Lillys Bordeaux, ganz unten.
-     Der Pergamentstreifen ist die Loesung fuer Konflikt A —
-     Rot auf Dunkel waere unlesbar (1,9:1), Rot auf Pergament
-     liegt bei 8,5:1. Nicht auf dunklen Grund umstellen. -->
+<!--baustein:fuss-->
 <footer>
   <div class="buehne">
     <div class="fuss-marke">
-      <img src="assets/img/siegel-120.webp" width="46" height="47" alt=""
-           srcset="assets/img/siegel-120.webp 120w, assets/img/siegel-240.webp 240w" sizes="46px">
-      <span>
-        <b>Lilly Stradner</b>
-        <i>Spirit of Body and Breath</i>
-      </span>
+      <img src="assets/img/siegel-120.webp" width="46" height="47" alt="" loading="lazy">
+      <span><b>Lilly Stradner</b><i>Spirit of Body and Breath</i></span>
     </div>
-
-    <div class="fuss-reihen">
-      <nav class="fuss-links" aria-label="Rechtliches">
-        <a href="impressum.html">Impressum</a>
-        <a href="agb.html">AGB</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="en.html">English version</a>
-      </nav>
-
-      <!-- 01.12. (Lilly): beide Instagram-Konten verlinkt. Podcast vorerst raus,
-           kommt wieder, wenn er aktuell ist. Links ohne Tracking-Anhang. -->
-      <div class="sozial">
-        <a class="sozial-link" href="https://www.instagram.com/echt.lilly/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.2a1.6 1.6 0 1 1-1.6-1.6 1.6 1.6 0 0 1 1.6 1.6z"/></svg>
-          Instagram DE <span>@echt.lilly</span>
-        </a>
-        <a class="sozial-link" href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.2a1.6 1.6 0 1 1-1.6-1.6 1.6 1.6 0 0 1 1.6 1.6z"/></svg>
-          Instagram EN <span>@thewitchylilly</span>
-        </a>
-      </div>
+    <div class="sozial">
+      <a href="https://www.instagram.com/echt.lilly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg> @echt.lilly (Deutsch)</a>
+      <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg> @thewitchylilly (Englisch)</a>
     </div>
-
-    <p class="handschrift">Handgebaut in Landsberg am Lech. Keine Cookies, keine Tracker,
-      Schriften liegen auf diesem Server.</p>
+    <nav class="fuss-links" aria-label="Rechtliches">
+      <a href="impressum.html">Impressum</a>
+      <a href="agb.html">AGB</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="hilfe">Hilfe</a>
+      <a href="en.html">English version</a>
+    </nav>
+    <p class="handschrift">Handgebaut in Landsberg am Lech. Keine Cookies, keine Tracker, Schriften liegen auf diesem&nbsp;Server.</p>
   </div>
 </footer>
-
-<script src="assets/stimmen-daten.js?v=2026-12-05b" defer></script>
-<script src="assets/effekte.js?v=2026-12-05b" defer></script>
-<script src="assets/stimmen.js?v=2026-12-05b" defer></script>
-<script src="assets/site.js?v=2026-12-05b" defer></script>
+<!--/baustein:fuss-->
+<script src="assets/stimmen-daten.js?v=2026-12-26d" defer></script>
+<script src="assets/effekte.js?v=2026-12-26d" defer></script>
+<script src="assets/stimmen.js?v=2026-12-26d" defer></script>
+<script src="assets/seiten.js?v=2026-12-26d" defer></script>
 </body>
 </html>

@@ -10,4 +10,28 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://lillystradner.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lillystradner.de/en.html"/>
   </url>
+  <url>
+    <loc>https://lillystradner.de/ueber-mich</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/meine-arbeit</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/1-zu-1-angebot</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/weitere-angebote</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/gruppenmentoring</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/online-community</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/offline-und-kooperationen</loc>
+  </url>
+  <url>
+    <loc>https://lillystradner.de/kontakt</loc>
+  </url>
 </urlset>

@@ -1,0 +1,153 @@
+/* Verhalten der deutschen Seiten (26.12.2026). en.html nutzt noch site.js. */
+(function(){
+  'use strict';
+  var ruhig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(s){ return document.querySelector(s); }
+  function alle(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
+
+  /* ── Alte Links (…/#arbeit usw.) auf die neuen Unterseiten führen ── */
+  var ALT = {
+    'ueber-mich':'ueber-mich', arbeit:'meine-arbeit', methode:'meine-arbeit#methode', nerds:'meine-arbeit#nerds',
+    essen:'meine-arbeit#essen', begleitung:'1-zu-1-angebot', einszueins:'1-zu-1-angebot', gruppen:'gruppenmentoring',
+    community:'online-community', offline:'offline-und-kooperationen', gruppenangebote:'offline-und-kooperationen#gruppen-sessions',
+    'offline-1zu1':'offline-und-kooperationen#offline-1zu1', retreat:'offline-und-kooperationen#retreat', kontakt:'kontakt', hilfe:'hilfe'
+  };
+  if ($('.hero')){
+    var alt = ALT[location.hash.slice(1)];
+    if (alt) location.replace(alt);
+  }
+
+  /* ── Menü ── */
+  var knopf = $('#menue'), nav = $('#nav');
+  function navSetzen(offen, tastatur){
+    nav.dataset.offen = offen;
+    knopf.setAttribute('aria-expanded', offen);
+    document.body.style.overflow = offen ? 'hidden' : '';
+    document.documentElement.classList.toggle('nav-offen', offen);
+    alle('main, footer').forEach(function(el){ el.inert = offen; });
+    if (offen && tastatur) setTimeout(function(){ nav.querySelector('a').focus(); }, 60);
+  }
+  knopf.addEventListener('click', function(e){ navSetzen(nav.dataset.offen !== 'true', e.detail === 0); });
+  alle('.kopf a, .nav a').forEach(function(a){ a.addEventListener('click', function(){ navSetzen(false); }); });
+  document.addEventListener('keydown', function(e){
+    if (nav.dataset.offen !== 'true') return;
+    if (e.key === 'Escape'){ navSetzen(false); knopf.focus(); }
+    if (e.key === 'Tab'){
+      var p = alle('.kopf a, .kopf button, .nav a').filter(function(el){
+        var c = getComputedStyle(el); return el.getClientRects().length && c.visibility !== 'hidden' && c.opacity !== '0';
+      });
+      if (e.shiftKey && document.activeElement === p[0]){ e.preventDefault(); p[p.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === p[p.length - 1]){ e.preventDefault(); p[0].focus(); }
+    }
+  });
+  window.addEventListener('pageshow', function(e){ if (e.persisted) navSetzen(false); });
+
+  /* ── Einblenden. Prüft zusätzlich zum Observer selbst, damit nie etwas unsichtbar bleibt. ── */
+  var teile = alle('.reveal');
+  function zeigen(el){ el.classList.add('da'); }
+  function einblenden(){
+    var grenze = window.innerHeight * .94;
+    teile = teile.filter(function(t){
+      if (ruhig || t.getBoundingClientRect().top < grenze){ zeigen(t); return false; }
+      return true;
+    });
+  }
+  window.addEventListener('beforeprint', function(){ alle('.reveal').forEach(zeigen); });
+
+  /* ── Lesefortschritt, schwebender Knopf, Foto-Fenster ── */
+  var linie = $('.glutlinie'), ab = $('[data-cta-ab]') || $('.fenster'), fenster = alle('[data-fenster]');
+  function beimScrollen(){
+    var h = window.innerHeight, weg = document.documentElement.scrollHeight - h;
+    linie.style.setProperty('--fortschritt', weg > 0 ? Math.min(1, window.scrollY / weg).toFixed(4) : 0);
+    var imBild = alle('.einladung, footer').some(function(el){ var r = el.getBoundingClientRect(); return r.top < h && r.bottom > 0; });
+    document.body.classList.toggle('cta-zeigen', !!ab && ab.getBoundingClientRect().bottom < h * .35 && !imBild);
+    if (!ruhig) fenster.forEach(function(f){
+      var r = f.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > h + 100) return;
+      f.querySelector('.fenster-bild').style.transform = 'translate3d(0,' + ((r.top + r.height / 2 - h / 2) / (h + r.height) * -22).toFixed(2) + '%,0)';
+    });
+    einblenden();
+  }
+  ['scroll', 'resize', 'pageshow', 'load'].forEach(function(ev){ window.addEventListener(ev, beimScrollen, { passive: true }); });
+  beimScrollen();
+
+  /* ── Aufklappfeld über einen Link öffnen ── */
+  function aufklappen(){
+    var ziel = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (ziel && ziel.matches('details')) ziel.open = true;
+  }
+  window.addEventListener('hashchange', aufklappen);
+  aufklappen();
+
+  /* ── Regler 0 bis 10 ── */
+  var skala = $('#skala');
+  if (skala){
+    var regler = $('#skala-wert'), zahl = skala.querySelector('.skala-zahl');
+    var antworten = skala.querySelectorAll('[data-bereich]');
+    var setzen = function(){
+      zahl.textContent = regler.value;
+      skala.style.setProperty('--wert', regler.value / 10);
+    };
+    var antwortZeigen = function(){
+      var w = +regler.value, b = w >= 9 ? 'hoch' : w >= 7 ? 'gut' : w >= 4 ? 'mitte' : 'tief';
+      antworten.forEach(function(a){ a.hidden = a.dataset.bereich !== b; });
+    };
+    ['pointerdown', 'keydown'].forEach(function(ev){ regler.addEventListener(ev, function(){ skala.classList.add('beruehrt'); }); });
+    regler.addEventListener('input', function(){ skala.classList.add('beruehrt'); setzen(); });
+    regler.addEventListener('change', antwortZeigen);
+    regler.addEventListener('pointerup', antwortZeigen);   /* auch wer die 5 bestätigt, bekommt eine Antwort */
+    regler.value = 5; setzen();
+  }
+
+  /* ── Methode: Welches Feld getroffen wurde, wird aus den Kreisen berechnet ── */
+  var venn = $('.venn');
+  if (venn){
+    var KREISE = [[215,210],[385,210],[300,357]], box = $('#methode-text');
+    var lichter = venn.querySelectorAll('.lichter rect'), felder = venn.querySelectorAll('.feld'), texte = box.querySelectorAll('.feld-text');
+    var feldAn = function(e){
+      var m = venn.getScreenCTM(); if (!m) return '';
+      var p = venn.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; p = p.matrixTransform(m.inverse());
+      return KREISE.map(function(k, i){ return Math.hypot(p.x - k[0], p.y - k[1]) <= 165 ? i + 1 : ''; }).join('');
+    };
+    var markieren = function(k, id){ lichter.forEach(function(r){ r.classList.toggle(k, r.dataset.feld === id); }); };
+    var waehlen = function(id, scrollen){
+      if (!id) return;
+      markieren('aktiv', id);
+      felder.forEach(function(f){ f.setAttribute('aria-pressed', f.dataset.feld === id); });
+      texte.forEach(function(t){ t.classList.toggle('zeigen', t.dataset.feld === id); });
+      box.classList.add('gewaehlt');
+      if (scrollen && box.getBoundingClientRect().top > window.innerHeight * .7)
+        box.scrollIntoView({ behavior: ruhig ? 'auto' : 'smooth', block: 'center' });
+    };
+    waehlen('1');
+    venn.addEventListener('click', function(e){ waehlen(feldAn(e), true); });
+    venn.addEventListener('pointermove', function(e){ if (e.pointerType === 'mouse') markieren('hover', feldAn(e)); });
+    venn.addEventListener('pointerleave', function(){ markieren('hover', ''); });
+    felder.forEach(function(f){
+      f.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); waehlen(f.dataset.feld); } });
+    });
+  }
+
+  /* ── Kontaktformular ──
+     SCHARF erst auf true stellen, wenn Lechcode den Empfänger eingerichtet hat
+     (siehe Anleitung in site.js). Solange false, wird NICHTS verschickt. */
+  var SCHARF = false, form = $('#form');
+  if (form){
+    var meldung = $('#meldung'), thema = new URLSearchParams(location.search).get('thema');
+    if (thema) form.thema.value = thema;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if (form.botcheck.value) return;
+      if (!form.checkValidity()){ meldung.textContent = 'Mir fehlen noch Dein Name oder Deine E-Mail-Adresse.'; return; }
+      if (!SCHARF){ meldung.textContent = 'Das Formular ist noch nicht aktiv. Schreib mir gern direkt per E-Mail.'; return; }
+      meldung.textContent = 'Einen Moment …';
+      fetch('https://lechcode-api.nameless-waterfall-55e5.workers.dev/contact', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ site: 'lilly-stradner', name: form.name.value, email: form.email.value, thema: form.thema.value, message: form.message.value })
+      }).then(function(r){ return r.json(); }).then(function(d){
+        meldung.textContent = d.meldung || (d.ok ? 'Angekommen. Ich melde mich bei Dir.' : 'Das hat nicht geklappt. Schreib mir gern direkt.');
+        if (d.ok) form.reset();
+      }).catch(function(){ meldung.textContent = 'Das hat gerade nicht geklappt. Versuch es später noch einmal.'; });
+    });
+  }
+})();

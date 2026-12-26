@@ -170,7 +170,7 @@
 
     /* 04b 1:1-Session vor Ort */
     vorort: {
-      titel: [`Aus einer 1:1-Session vor Ort`, `From a 1:1 session in person`],
+      titel: [`Aus einer 1:1‑Session vor Ort`, `From a 1:1 session in person`],
       liste: [
         { text: [`Diese erste Breathwork-Session mit dir hat mich auf so vielen Ebenen berührt. Du hast einen Raum geschaffen, in dem ich mich von Anfang bis Ende gesehen, gehalten und vollkommen sicher gefühlt habe. Ich hätte mir mein erstes Breathwork-Erlebnis wirklich nicht schöner vorstellen können. Deine ruhige, achtsame und gleichzeitig so präsente Art hat es mir ermöglicht, mich ganz auf den Prozess einzulassen und mich auf das einzulassen, was gerade da sein wollte. Danke für diesen wundervollen ersten Einstieg ins Breathwork, deine Begleitung und vor allem für diesen absoluten Safe Space. 🙏🏼`,
                  `This first breathwork session with you touched me on so many levels. You created a space in which I felt seen, held and completely safe from beginning to end. I truly couldn't have imagined a more beautiful first breathwork experience. Your calm, mindful and at the same time so present way made it possible for me to fully engage in the process and to open up to whatever wanted to be there. Thank you for this wonderful first introduction to breathwork, your guidance and above all for this absolute safe space. 🙏🏼`],

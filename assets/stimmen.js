@@ -40,6 +40,26 @@
     band.insertBefore(p, box);
   }
 
+  /* ── Deutsch: Unterschrift kurz halten (26.12., Lilly) ──
+     Unter dem Zitat steht nur „Art · Datum“. „gekürzt“, „übersetzt“ und
+     „kein Heilversprechen“ stehen gesammelt in EINER Zeile unter dem Band. */
+  function kurzeZeile(z){
+    if (EN) return z;
+    var t = z.split(' · '), datum = t.filter(function(x){ return /^\d{2}\/\d{4}$|^\d{4}\/\d{2}$/.test(x); })[0];
+    var art = t[0].replace(/, Gruppe$/, '').replace(/ online$/, '').replace(/^1:1 /, '1:1-');
+    return datum ? art + ' · ' + datum : art;
+  }
+  function sammelZeile(box, ort){
+    if (EN) return;
+    var alle = ort.liste.map(function(s){ return s.zeile[0]; }).join(' ');
+    var teile = [];
+    if (/gekürzt/.test(alle)) teile.push('teils gekürzt');
+    if (/übersetzt/.test(alle)) teile.push('teils mit KI aus dem Englischen übersetzt');
+    var text = teile.length ? 'Zitate ' + teile.join(', ') + '.' : '';
+    if (/Heilversprechen/.test(alle)) text += ' Individuelle Erfahrungen, kein Heilversprechen.';
+    if (text) box.closest('.stimmen-band').appendChild(el('p', 'stimmen-fuss', text.trim()));
+  }
+
   /* ── Karussell ── */
   function karussell(box, ort){
     var liste = ort.liste;
@@ -61,7 +81,7 @@
       }
       bq.appendChild(el('p', 'stimme-voll', zitat(s.text[S])));
       f.appendChild(bq);
-      f.appendChild(el('figcaption', 'stimme-zeile', s.zeile[S]));
+      f.appendChild(el('figcaption', 'stimme-zeile', kurzeZeile(s.zeile[S])));
       var mehr = el('button', 'stimme-mehr');
       mehr.type = 'button';
       mehr.setAttribute('aria-expanded', 'false');
@@ -169,7 +189,7 @@
       liste.forEach(function(s){
         var li = el('li', 'laufband-stimme');
         li.appendChild(el('p', 'laufband-text', zitat(s.text[S])));
-        li.appendChild(el('span', 'laufband-zeile', s.zeile[S]));
+        li.appendChild(el('span', 'laufband-zeile', kurzeZeile(s.zeile[S])));
         ul.appendChild(li);
       });
       return ul;
@@ -263,5 +283,6 @@
     titelSetzen(box, ort);
     if (box.classList.contains('laufband')) laufband(box, ort);
     else karussell(box, ort);
+    sammelZeile(box, ort);
   });
 })();
