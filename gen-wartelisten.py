@@ -233,7 +233,7 @@ def seite_en():
     kopf = vorlage[:KOPF_ENDE]
     kopf = kopf.replace('<html lang="de">', '<html lang="en">')
     kopf = re.sub(r"<title>.*?</title>", "<title>Future English Offers | Lilly Stradner</title>", kopf)
-    beschr = "Interested in working with Lilly Stradner in English? Online community, group mentoring and retreats: let me know what speaks to you."
+    beschr = "Interested in working with Lilly Stradner in English? Online community, somatic group journey and retreats: let me know what speaks to you."
     kopf = re.sub(r'(<meta name="description" content=")[^"]*', r"\g<1>" + beschr, kopf)
     kopf = re.sub(r'(<meta property="og:description" content=")[^"]*', r"\g<1>" + beschr, kopf)
     kopf = re.sub(r'(<meta property="og:title" content=")[^"]*', r"\g<1>Future English Offers · Lilly Stradner", kopf)
@@ -252,7 +252,7 @@ def seite_en():
                 f'data-frage="{frage}"><span>{text}</span></label>{extra}\n')
 
     interessen = (hk("i-community", "Online community & sessions", 'Online community with regular online sessions <span class="anzahl">(somatics, breathwork and more)</span>')
-                  + hk("i-gruppe", "Group mentoring", 'Online group mentoring <span class="anzahl">(13 weeks)</span>')
+                  + hk("i-gruppe", "Group mentoring", 'Somatic group journey, online <span class="anzahl">(13 weeks)</span>')
                   + hk("i-retreat", "Retreat in English", "Offline retreat hosted in English"))
     html = kopf + f'''<main id="inhalt" class="formular-seite">
   <div class="formular-buehne">

@@ -47,7 +47,7 @@
     var t = z.split(' · '), datum = t.filter(function(x){ return /^\d{2}\/\d{4}$|^\d{4}\/\d{2}$/.test(x); })[0];
     /* Nur wenige, immer gleiche Bezeichnungen (26.12., Lilly) */
     if (EN){
-      var en = /Group mentoring/i.test(z) ? 'Group mentoring'
+      var en = /Group mentoring/i.test(z) ? 'Somatic Group Journey'
         : /1:1 journey|5 sessions/i.test(z) ? '1:1 journey'
         : /1:1|Single session|Somatic session/i.test(z) ? '1:1 session'
         : /group/i.test(z) || /^Rage session/.test(z) ? 'Group session'
@@ -68,7 +68,7 @@
       if (/shortened/.test(alle)) teile.push('some shortened');
       if (/AI-translated/.test(alle)) teile.push('some AI-translated from German');
       var fuss = teile.length ? 'Quotes: ' + teile.join(', ') + '.' : '';
-      if (/promise of results/.test(alle)) fuss += ' Individual experiences, not a promise of results.';
+      if (/promise of results/.test(alle)) fuss += ' Individual experiences.';
       if (fuss) box.closest('.stimmen-band').appendChild(el('p', 'stimmen-fuss', fuss.trim()));
       return;
     }

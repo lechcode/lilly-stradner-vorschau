@@ -173,17 +173,17 @@ def ende(s):
 </section>"""
 
 
-UNTERWEGS = """<p>Im Sommer bin ich meist in <strong>Deutschland</strong> (Raum Köln, Bielefeld, Berlin) und an verschiedenen Orten in <strong>Europa</strong>, im Winter in Asien, vor allem in <strong>Indien</strong>. Wo ich gerade bin, siehst Du auf meinem englischen Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
+UNTERWEGS = """<p>Im Sommer bin ich meist in <strong>Deutschland</strong> (Raum Köln, Bielefeld, Berlin) und an verschiedenen Orten in <strong>Europa</strong>, im Winter in Asien, vor allem in <strong>Indien</strong>, aber auch offen für andere&nbsp;Orte. Wo ich gerade bin, siehst Du auf meinem englischen Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
 
 # Steht auf zwei Seiten, wird nur hier gepflegt (Lilly 27.12.2026)
 SESSIONS = """<ul class="falten-liste">
-          <li><details class="falte"><summary><span class="format-name"><span class="signature">Signature</span>Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span></summary><div class="inhalt"><p>Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu&nbsp;kommen.</p><p>Über verschiedene Übungen tauchen wir in den Körper ein und erforschen, was gesehen werden will. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu&nbsp;sein.</p><p>In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt&nbsp;kommen.</p></div></details></li>
-          <li><details class="falte"><summary><span class="format-name"><span class="signature">Signature</span>Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper&nbsp;zuzulassen?</p><p>Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p>Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem&nbsp;Weg.</p><p>Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu&nbsp;entwickeln.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
-          <li><details class="falte"><summary><span class="format-name">Somatische Sessions</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Schattenarbeit, Anteilearbeit, Arbeit mit dem inneren Kind und&nbsp;mehr.</p><p>Hier geben wir dem Raum, was wir sonst oft weghaben wollen. Nicht nur im Kopf, sondern mit dem ganzen Körper: fühlen, bewegen, erleben. Die Einladung, alles da sein zu lassen und neue Referenzerfahrungen für unser System zu&nbsp;machen.</p><p>Mögliche Themen: Schatten, Anteile, inneres Kind, bestimmte Emotionen, Systeme und vieles&nbsp;mehr.</p></div></details></li>
-          <li><details class="falte"><summary><span class="format-name">Verbundene Atemreisen</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Conscious Connected&nbsp;Breathwork.</p><p>Nach der nötigen Theorie geht es direkt in die verbundene Atemreise. Mit Atemhalten, Tönen und Berührung (wenn Du das möchtest) kannst Du tief mit Dir selbst in Kontakt kommen. Alles darf da&nbsp;sein.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name"><span class="signature">Signature</span>Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span></summary><div class="inhalt"><p>Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu&nbsp;kommen.</p><p>Über verschiedene Übungen tauchen wir in den Körper ein, erforschen, was gesehen werden will, und freunden uns mit unseren Anteilen und Schatten an. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu&nbsp;sein.</p><p>In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen, Musik und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt&nbsp;kommen.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name"><span class="signature">Signature</span>Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper&nbsp;zuzulassen?</p><p>Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p>Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein und gleichzeitig beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Mir den Zugang zu dieser Wut zu erlauben, über das, was mir passiert ist, und über das System, in dem so etwas überhaupt möglich ist, war vermutlich der größte Durchbruch auf meinem eigenen Weg. Und die kollektive Wut darunter ist einfach nur&nbsp;wow.</p><p>Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu&nbsp;entwickeln.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Somatische Sessions</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Hier geben wir dem Raum, was wir sonst oft weghaben wollen. Nicht nur im Kopf, sondern mit dem ganzen Körper: fühlen, bewegen, erleben. Die Einladung, alles da sein zu lassen und neue Referenzerfahrungen für unser System zu&nbsp;machen.</p><p>Mögliche Themen: Schattenarbeit, Anteilearbeit, Arbeit mit dem inneren Kind, bestimmte Emotionen, Prozesse, Systeme, Chakren, die Stimme und vieles&nbsp;mehr.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Verbundene Atemreisen</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Conscious Connected&nbsp;Breathwork.</p><p>Nach der nötigen Theorie geht es direkt in die verbundene Atemreise. Mit Atemhalten, Tönen, Musik und Berührung (wenn Du das möchtest) kannst Du tief mit Dir selbst in Kontakt kommen. Alles darf da&nbsp;sein.</p></div></details></li>
           <li><details class="falte"><summary><span class="format-name">Workshops: Nervensystem, innere Sicherheit und Selbstwert</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Nervensystemregulation ist in aller Munde. Aber was bedeutet es eigentlich, reguliert zu sein? Nicht, immer ruhig zu sein. Sondern flexibel zu sein und der Situation angemessen zu&nbsp;reagieren.</p><p>Wie wir das erkennen, uns selbst begleiten und mehr Kapazität aufbauen, darum geht es in diesem Workshop. Verstehen und direkt im Körper erfahren. Denn ein chronisch dysreguliertes Nervensystem ist oft genau das, was uns von innerer Sicherheit und einem unantastbaren Selbstwert&nbsp;abhält.</p><p>Und ja … es gibt auch ein paar „Regulationswerkzeuge“.</p></div></details></li>
-          <li><details class="falte"><summary><span class="format-name">Somatisches Yin Yoga</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Das perfekte Gegenstück zu den eher aktivierenden somatischen und Atem-Sessions. Yin Yoga ist eine Praxis der Hingabe, des Loslassens und der Ruhe: Sitzende und liegende Asanas werden mehrere Minuten gehalten, und jede Anspannung darf gehen. Klingt entspannt, ist aber manchmal gar nicht so&nbsp;leicht.</p><p>Ich verbinde das mit Übungen zur Körperwahrnehmung und, je nach Thema, mit einer angeleiteten Meditation, um noch tiefer in den Körper einzutauchen.</p></div></details></li>
-          <li><details class="falte"><summary><span class="format-name">Frauenkreise</span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Räume nur für Frauen können so unglaublich nährend sein. Ich liebe es, wenn wir als Frauen zusammenkommen, uns sehen, halten und zelebrieren. Das ist pure&nbsp;Magie.</p><p>Ich halte Frauenkreise zu ganz unterschiedlichen Themen und mit verschiedensten Übungen. Ein Raum, in dem jede genau so sein darf, wie sie in diesem Moment ist. Ohne Verurteilung, ohne Performance, ohne&nbsp;Konkurrenz.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Somatisches Yin Yoga</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Das perfekte Gegenstück zu den eher aktivierenden somatischen und Atem-Sessions. Yin Yoga ist eine Praxis der Hingabe, des Loslassens und der Ruhe: Sitzende und liegende Asanas werden mehrere Minuten gehalten, und jede Anspannung darf gehen. Klingt entspannt, ist aber manchmal gar nicht so&nbsp;leicht.</p><p>Ich verbinde das oft mit Übungen zur Körperwahrnehmung und, je nach Thema, mit einer angeleiteten Meditation, um noch tiefer in den Körper einzutauchen.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Frauenkreise</span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Räume nur für Frauen können so unglaublich nährend sein. Ich liebe es, wenn wir als Schwestern zusammenkommen, uns sehen, halten und zelebrieren. Das ist pure&nbsp;Magie.</p><p>Ich halte Frauenkreise zu ganz unterschiedlichen Themen und mit verschiedensten Übungen. Ein Raum, in dem jede genau so sein darf, wie sie in diesem Moment ist. Ohne Verurteilung, ohne Performance, ohne&nbsp;Konkurrenz.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
         </ul>"""
 
 ETHIK = """<details class="falte"><summary><span class="format-name">Meine Ethik</span></summary><div class="inhalt">
@@ -197,7 +197,7 @@ ETHIK = """<details class="falte"><summary><span class="format-name">Meine Ethik
             <li>Ab einer bestimmten Gruppengröße hält eine geeignete Person den Raum&nbsp;mit.</li>
             <li>Zum Ende ist immer Zeit für Integration und, je nach Rahmen, für ein optionales&nbsp;Sharing.</li>
             <li>Nach den Sessions bin ich bei Bedarf weiter für die Teilnehmenden da, vor Ort oder&nbsp;online.</li>
-            <li>Ich filme niemals ohne Absprache und Zustimmung, und niemals in Nahaufnahme von intimen und verletzlichen&nbsp;Momenten.</li>
+            <li>Ich filme niemals ohne vorherige Ankündigung, und niemals in Nahaufnahme von intimen und verletzlichen&nbsp;Momenten.</li>
           </ul>
         </div></details>"""
 
@@ -210,7 +210,7 @@ ESSEN = """<details class="falte" id="essen">
           <p>Gleichzeitig sage ich Dir auch ganz klar: Das Essen „loswerden“ oder möglichst schnell abnehmen <strong>ist nicht das Ziel meiner Arbeit</strong>.</p>
           <p>Ich glaube fest daran, dass Du mit dieser Arbeit an den Punkt kommen kannst, an dem Du Essen und Deinen Körper als Strategie nicht mehr brauchst. Es kann aber auch sein, dass Dein Leben gerade noch so viel von Dir verlangt, dass Du sie (teilweise) noch brauchen wirst. Nicht immer können wir das voll und ganz selbst beeinflussen. Das ist kein Versagen. <strong>Das ist Dein Nervensystem, das Dich schützt.</strong></p>
           <p>Und ja: Der Wunsch, Gewicht loszulassen und in einem gesunden Körper zu leben, darf absolut ein Ziel sein. Gleichzeitig dürfen auf einem nachhaltigen Weg manchmal vorher noch andere Prozesse passieren.<br><strong>Es&nbsp;darf&nbsp;dauern.</strong></p>
-          <p><strong>Meine Devise: Annahme vor Abnahme.</strong></p>
+          <p><strong>Meine Devise: Echte Annahme geschieht jenseits von&nbsp;Abnahme.</strong></p>
           <p>Ich weiß, wie unmöglich das klingen mag. Doch genau darum geht es: <strong>Dein Wert hängt nicht an Deinem Gewicht.</strong> Er ist unantastbar.</p>
           <p>Wenn wir verstehen, warum unser Körper das Gewicht trägt, können wir aufhören, gegen ihn zu kämpfen. Und wir können aus dem Spiel aussteigen, das uns das System eintrichtert: dass wir überhaupt irgendwelchen Idealen entsprechen müssen. Dann darf <strong>Veränderung aus Liebe</strong> entstehen statt aus Hass.</p>
           <p>Ziel meiner Arbeit ist es immer, <strong>einen liebevollen Umgang mit Dir selbst</strong> zu entwickeln. Es geht darum zu lernen, Dich aus einer gesunden Absicht heraus Stück für Stück zu Deinen Zielen zu navigieren.</p>
@@ -278,18 +278,18 @@ FUSS_EN = f"""<footer>
   </div>
 </footer>"""
 
-KENNENLERNEN_EN = f"""<p>If you’ve become curious, we’ll start in a really relaxed way:</p>
+KENNENLERNEN_EN = f"""<p>If you’ve become curious, we’ll start in a relaxed way:</p>
       <ol class="schritte">
-        <li><span class="schritt-nr" aria-hidden="true">1</span><h3>Short check-in call (10 to 20 minutes)</h3><p>Free and with no strings attached. We look at where you are, where you want to go and whether we’re generally a good fit. A little vibe check.</p></li>
-        <li><span class="schritt-nr" aria-hidden="true">2</span><h3>Intro session (about 1 hour)</h3><p>Also free, no strings attached. If it feels right for both of us and you’re open to a longer journey, we take a closer look in a second call. You can ask all your questions in your own time and experience my work directly in your body.</p></li>
-        <li><span class="schritt-nr" aria-hidden="true">3</span><h3>Deciding together</h3><p>Afterwards we decide together whether we walk this path together. No pressure.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">1</span><h3>Short check-in call (10 to 20 minutes)</h3><p>No cost and no strings attached. We look at where you are, where you want to go and whether the overall conditions are a good fit for both of us. A little vibe check.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">2</span><h3>Intro session (about 1 hour)</h3><p>Also no cost, no strings attached. If it feels right for both of us and you’re open to a longer journey, we take a closer look in a second call. You can ask all your questions in your own time and experience my work directly in your body.</p></li>
+        <li><span class="schritt-nr" aria-hidden="true">3</span><h3>Deciding together</h3><p>Afterwards we decide together whether we want to walk this path. No pressure.</p></li>
       </ol>
       <p class="klein kursiv">You don’t need to prepare anything or decide right away. You can just come as you are. I’ll call you on WhatsApp. If you prefer Zoom or Telegram, just let me know.</p>
       <p><a class="knopf" {CALL}>Book a check-in call</a></p>"""
 
 THERAPIE_EN = """<div class="hinweis klein">
       <p>I’m <strong>not a therapist and not a doctor</strong>. I don’t offer medical or therapeutic treatment, but somatic process facilitation.</p>
-      <p>If you’re not sure whether my work is right for you, or if you have open questions, we’ll talk it through in person, in your own time.</p>
+      <p>If you’re not sure whether my work is right for you, or if you have open questions, we’ll talk about it in the check-in call.</p>
     </div>"""
 
 EINLADUNG_EN = f"""<section class="einladung links" id="kennenlernen">
@@ -304,7 +304,7 @@ EINLADUNG_EN = f"""<section class="einladung links" id="kennenlernen">
 EINLADUNG_ANFRAGE_EN = """<section class="einladung">
   <div class="lese reveal">
     <h2>Contact</h2>
-    <p>You’re interested, <br class="nur-handy">have a request or an&nbsp;idea?<br>Just write to me through the&nbsp;form.</p>
+    <p>You’re interested, have a request or an&nbsp;idea?<br>Just write to me through the&nbsp;form.</p>
     <p><a class="knopf" href="contact#nachricht-schreiben">Send a message</a></p>
   </div>
 </section>"""
@@ -323,7 +323,7 @@ def ende_en(s):
 </section>"""
 
 
-UNTERWEGS_EN = """<p>In summer I’m mostly in <strong>Germany</strong> (around Cologne, Bielefeld and Berlin) and in different places across <strong>Europe</strong>, in winter in Asia, above all in <strong>India</strong>. You can see where I am right now on my Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
+UNTERWEGS_EN = """<p>In the summers I’m mostly in <strong>Germany</strong> (around Cologne, Bielefeld and Berlin) and in different places across <strong>Europe</strong>. In the winters I’m mostly in Asia, above all in <strong>India</strong>, but also open to other places. You can see where I am right now on my Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
 
 
 def session_en(name, dauer, *absaetze, signature=False, hinweis="", offen=False):
@@ -338,32 +338,31 @@ def session_en(name, dauer, *absaetze, signature=False, hinweis="", offen=False)
 
 SESSIONS_EN = '<ul class="falten-liste">\n' + "\n".join([
     session_en("Spirit of Body and Breath Session", "~2 to 2.5 hrs",
-        "The heart of my work. A deep journey of somatic work and breath, to meet yourself more deeply and come into connection with the&nbsp;group.",
-        "Through different exercises we dive into the body and explore what wants to be seen. No right, no wrong, just the permission to feel, experience, express and&nbsp;be.",
-        "In the breath journey we surrender to the connected breath. With breath holds, sound and touch (if you want it), you can come into deep contact with&nbsp;yourself.", signature=True),
+        "The heart of my work: a deep journey of somatic work and conscious connected breathwork, designed to meet yourself more deeply and come into connection with the&nbsp;group.",
+        "Through different exercises we dive into the body, explore what wants to be seen and become friends with our parts and shadows. No right, no wrong, just the permission to feel, experience, express and&nbsp;be.",
+        "In the breathwork journey we surrender to the connected breath. With breath holds, sounds, music and touch (if you want it), you can come into deep contact with&nbsp;yourself.", signature=True),
     session_en("Female Rage Session", "~1 to 2 hrs",
-        "Everyone is talking about female empowerment and the patriarchy. But what does it mean to truly allow your rage, our collective rage at this system of oppression, in your&nbsp;body?",
+        "Everyone is talking about female empowerment and the patriarchy these days. But what does it actually mean to truly allow your rage, our collective rage towards this system of oppression, in our&nbsp;bodies?",
         "It means power, expansion and newly released energy for everything you want to do and be. It means breaking generational patterns that are thousands of years&nbsp;old.",
-        "Having been raped by a man as a child, I know what it means to be an angry woman in the patriarchy. And I also know what it’s like to be cut off from that rage for 20 years, to have frightening outbursts and above all to be paralysed by guilt, shame and self-hatred. Finding access to my own rage and to our collective rage was probably the biggest breakthrough on my&nbsp;path.",
+        "Having been raped by a man as a child, I know what it means to be an angry woman in patriarchy. And I also know what it’s like to be cut off from that rage for 20 years. At the same time having scary outbursts and, above all, being paralysed by guilt, shame and self-hatred. Allowing myself to access that rage, about what happened to me and about the system in which this is even possible, was probably the biggest breakthrough of my own path. And the collective rage underneath is just&nbsp;wow.",
         "This process can be intense. That’s exactly what this space is for: a safe container to connect with this rage and everything that comes with it, among sisters, and to build a healthy relationship with&nbsp;it.",
         signature=True, hinweis="Content note: sexual violence", offen=True),
-    session_en("Somatic sessions", "~1 to 1.5 hrs",
-        "Shadow work, parts work, inner child work and&nbsp;more.",
+    session_en("Somatic Sessions", "~1 to 1.5 hrs",
         "Here we give space to what we usually want to push away. Not just in our heads, but with our whole body: feeling, moving, experiencing. An invitation to let everything be there and to create new reference experiences for our&nbsp;system.",
-        "Possible themes: shadows, parts, the inner child, specific emotions, systems and much&nbsp;more."),
-    session_en("Connected breath journeys", "~1.5 hrs",
+        "Possible topics: shadow work, part work, inner child work, specific emotions, processes, systems, chakras, the voice and much&nbsp;more."),
+    session_en("Breathwork Journeys", "~1.5 hrs",
         "Conscious Connected&nbsp;Breathwork.",
-        "After the theory you need, we go straight into the connected breath journey. With breath holds, sound and touch (if you’d like), you can come into deep contact with yourself. Everything is allowed to be&nbsp;there."),
+        "After the theory we need, we go straight into the connected breath journey. With breath holds, sounds, music and touch (if you like), you can come into deep contact with yourself. Everything is allowed to be&nbsp;there."),
     session_en("Workshops: nervous system, inner safety and self-worth", "~1 to 1.5 hrs",
-        "Everyone is talking about nervous system regulation. But what does it actually mean to be regulated? Not being calm all the time, but being flexible and responding in a way that fits the&nbsp;situation.",
-        "How we recognise this, support ourselves and build more capacity is what this workshop is about. Understanding it and experiencing it directly in the body. Because a chronically dysregulated nervous system is often exactly what keeps us from inner safety and an untouchable sense of&nbsp;self-worth.",
+        "Everyone is talking about nervous system regulation these days. But what does it actually mean to be regulated? It does not mean being calm all the time. It means being flexible and responding in a way that fits the&nbsp;situation.",
+        "How we recognise this, support ourselves and build more capacity is what these workshops are about. Understanding it and experiencing it directly in the body. Because a chronically dysregulated nervous system is often exactly what keeps us from inner safety and an untouchable sense of&nbsp;self-worth.",
         "And yes … there are a few “regulation tools”&nbsp;too."),
     session_en("Somatic Yin Yoga", "~1.5 hrs",
-        "The perfect counterpart to the more activating somatic and breath sessions. Yin Yoga is a practice of surrender, letting go and stillness: seated and lying asanas are held for several minutes, and every bit of tension is allowed to go. Sounds relaxing, but sometimes it’s not that easy at&nbsp;all.",
-        "I combine it with body awareness exercises and, depending on the theme, a guided meditation to dive even deeper into the&nbsp;body."),
-    session_en("Women’s circles", "~1 to 2 hrs",
-        "Spaces just for women can be so incredibly nourishing. I love it when we come together as women, see each other, hold each other and celebrate each other. It’s pure&nbsp;magic.",
-        "I hold women’s circles on all kinds of themes and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no&nbsp;competition.", offen=True),
+        "The perfect counterpart to the more activating somatic and breath sessions. Yin Yoga is a practice of surrender, letting go and stillness: seated and lying asanas are held for several minutes, and every bit of tension is invited to let go. Sounds relaxing, but sometimes it’s not that easy at&nbsp;all.",
+        "I often combine it with body awareness exercises and, depending on the topic, a guided meditation to dive even deeper into the&nbsp;body."),
+    session_en("Women’s Circles", "~1 to 2 hrs",
+        "Spaces just for women can be so incredibly nourishing. I love it when we come together as sisters, see each other, hold each other and celebrate each other. It’s pure&nbsp;magic.",
+        "I hold women’s circles on all kinds of topics and with all kinds of practices. A space where everyone can be exactly who she is in this moment. No judgement, no performance, no&nbsp;competition.", offen=True),
 ]) + "\n        </ul>"
 
 ETHIK_EN = """<details class="falte"><summary><span class="format-name">My ethics</span></summary><div class="inhalt">
@@ -372,27 +371,27 @@ ETHIK_EN = """<details class="falte"><summary><span class="format-name">My ethic
             <li>We always begin by arriving together and connecting with our&nbsp;resources.</li>
             <li>You can step out at any time and listen to your&nbsp;body.</li>
             <li>Before breath journeys and intense somatic sessions, I check for possible&nbsp;contraindications.</li>
-            <li>Everything is allowed to be there, everything is an invitation. Nothing is a&nbsp;must.</li>
+            <li>Everything is allowed to be there, everything is an invitation. All can be, nothing is a must. No&nbsp;pushing.</li>
             <li>Sometimes the experience we need right now is that nothing happens at all. And that’s just as valuable as an intense&nbsp;release.</li>
-            <li>From a certain group size, a suitable person holds the space with&nbsp;me.</li>
-            <li>At the end there’s always time for integration and, depending on the setting, an optional&nbsp;sharing.</li>
-            <li>After the sessions I’m still there for participants if needed, in person or&nbsp;online.</li>
-            <li>I never film without agreement and consent, and never close up during intimate and vulnerable&nbsp;moments.</li>
+            <li>From a certain group size, we find a suitable person to hold the space&nbsp;together.</li>
+            <li>At the end there’s always time for integration and, depending on the setting, optional&nbsp;sharings.</li>
+            <li>After the sessions I’m available for participants if needed, in person or&nbsp;online.</li>
+            <li>I never film without prior notice, and I never film close-ups during intimate and vulnerable&nbsp;moments.</li>
           </ul>
         </div></details>"""
 
 ESSEN_EN = """<details class="falte" id="essen">
-        <summary>If you struggle with food and your&nbsp;body</summary>
+        <summary>If you struggle with eating and your&nbsp;body</summary>
         <div class="inhalt">
           <p>First things first: if you’re struggling with your body and your eating, it is <strong>never your fault</strong>. You are not weak, and there is nothing wrong with you.</p>
-          <p>Whether you restrict, eat more than feels good for you, or make yourself throw up: <strong>food and your body are never the real problem.</strong> They are an expression of something underneath. And that’s exactly what we’re allowed to look at and transform.</p>
-          <p>And that’s exactly what we do in my 1:1&nbsp;journey too, with my method Spirit of Body and Breath.</p>
-          <p>At the same time, let me be really clear: “getting rid of” food or losing weight as fast as possible <strong>is not the goal of my work</strong>.</p>
+          <p>Whether you restrict yourself, eat more than feels good for you, or make yourself throw up: <strong>food and your body are never the real problem.</strong> They are an expression of something underneath. And that’s exactly what we’re allowed to look at and transform.</p>
+          <p>This is also exactly what we do in my 1:1&nbsp;journey, with my method Spirit of Body and Breath.</p>
+          <p>At the same time, let me be really clear: “getting rid of” eating habits or losing weight as fast as possible <strong>is not the primary goal of my work</strong>.</p>
           <p>I truly believe this work can bring you to a point where you no longer need food and your body as a strategy. But it may also be that life is still asking so much of you right now that you (partly) still need it. We can’t always fully control that. This is not failure. <strong>This is your nervous system protecting you.</strong></p>
-          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a sustainable path, other processes sometimes need to happen first.<br><strong>It’s allowed to take&nbsp;time.</strong></p>
-          <p><strong>My motto: acceptance before weight&nbsp;loss.</strong></p>
+          <p>And yes: the wish to release weight and live in a healthy body can absolutely be a goal. At the same time, on a holistic path, other processes sometimes need to happen first.<br><strong>It’s allowed to take&nbsp;time.</strong></p>
+          <p><strong>My motto: true acceptance is separate from weight&nbsp;loss.</strong></p>
           <p>I know how impossible that might sound. But that’s exactly the point: <strong>your worth doesn’t depend on your weight.</strong> It is untouchable.</p>
-          <p>When we understand why our body carries the weight, we can stop fighting against it. And we can step out of the game the system drills into us: that we have to live up to any ideals at all. Then <strong>change can come from love</strong> instead of hate.</p>
+          <p>When we understand why our body carries the weight, we can stop fighting against it. And we can step out of the game the system drills us into in the first place: that we have to chase any ideals at all. Then <strong>change can come from love</strong> instead of hate.</p>
           <p>The goal of my work is always to develop <strong>a loving relationship with yourself</strong>. It’s about learning to navigate towards your goals step by step, from a healthy intention.</p>
         </div>
       </details>"""
@@ -400,7 +399,7 @@ ESSEN_EN = """<details class="falte" id="essen">
 
 def bausteine_en(datei):
     s = datei[:-5]
-    unterwegs = UNTERWEGS_EN.replace("<p>", "<p><strong>In person:</strong> ", 1) if s == "group-sessions" else UNTERWEGS_EN
+    unterwegs = UNTERWEGS_EN.replace("<p>", "<p><strong>Offline:</strong> ", 1) if s == "group-sessions" else UNTERWEGS_EN
     return {
         "kopf": kopf_en(datei), "fuss": FUSS_EN, "kennenlernen": KENNENLERNEN_EN + "\n    " + THERAPIE_EN,
         "einladung": EINLADUNG_EN, "einladung-anfrage": EINLADUNG_ANFRAGE_EN, "essen": ESSEN_EN,

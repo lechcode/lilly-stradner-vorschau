@@ -111,6 +111,9 @@
   /* ── Methode: Welches Feld getroffen wurde, wird aus den Kreisen berechnet ── */
   var venn = $('.venn');
   if (venn){
+    /* Wer von der 1:1-Seite zur Methode springt, bekommt darunter einen Weg zurück (Lilly 27.12.) */
+    var zurueck = $('#zurueck-1-1');
+    if (zurueck && new URLSearchParams(location.search).get('von') === '1-1') zurueck.hidden = false;
     var KREISE = [[215,210],[385,210],[300,357]], box = $('#methode-text');
     var lichter = venn.querySelectorAll('.lichter rect'), felder = venn.querySelectorAll('.feld'), texte = box.querySelectorAll('.feld-text');
     var feldAn = function(e){
