@@ -155,13 +155,17 @@
       ]
     },
 
-    /* 04c Retreat: Schwesternschaft und Frauenrunde */
+    /* 04c Retreat: Schwesternschaft */
     retreat: {
-      titel: [`Schwesternschaft und Frauenrunde`, `Sisterhood and women’s circles`],
+      titel: [`Schwesternschaft`, `Sisterhood`],
       liste: [
         { text: [`Ein Raum zum Heilen, zum Teilen, zum Wachsen. Ein Raum voller Schwesternschaft`, `A space for healing, for sharing, for growing. A space full of sisterhood`], zeile: Z.wut },
         { text: [`Ich habe mich so sicher und verstanden von den anderen wundervollen Frauen in der Runde gefühlt.`, `I felt so safe and understood by the other wonderful women in the circle.`], zeile: Z.wut },
-        { text: [`Was du entstehen lässt, ist kaum in Worte zu fassen: so viel Tiefe, so viel Emotion und Befreiung, auch mit den wunderbaren Frauen, die jeweils dabei sind.`, `What you allow to emerge can hardly be put into words: so much depth, so much emotion and liberation, also with the wonderful women who are there each time.`], zeile: Z.wut }
+        { text: [`Was du entstehen lässt, ist kaum in Worte zu fassen: so viel Tiefe, so viel Emotion und Befreiung, auch mit den wunderbaren Frauen, die jeweils dabei sind.`, `What you allow to emerge can hardly be put into words: so much depth, so much emotion and liberation, also with the wonderful women who are there each time.`], zeile: Z.wut },
+        { text: [`Durch die Begleitung und auch die tolle Frauenrunde habe ich mich in den Räumen unendlich wohl und angenommen gefühlt. Egal wie es mir ging, wie ich aussah oder wie fit ich mich gefühlt habe, ich habe mich immer so willkommen gefühlt.`, `Through the guidance and also the wonderful circle of women, I felt endlessly comfortable and accepted in the spaces. No matter how I was doing, how I looked or how fit I felt, I always felt so welcome.`], zeile: Z.grm },
+        { text: [`Und obwohl wir mehrere Menschen in der Session waren, habe ich mich die ganze Zeit unglaublich gesehen und gehalten gefühlt.`, `And even though there were several people in the session, I felt incredibly seen and held the whole time.`], zeile: Z.bwg },
+        { text: [`Du hast echt eine ganz besondere Gabe und ich hoffe für alle Frauen da draußen, dass die dich und deine Räume finden.`, `You truly have a very special gift, and I hope for all the women out there that they find you and your spaces.`], zeile: [`Session · 04/2026 · gekürzt`, `Session · 04/2026 · shortened · AI-translated from German`] },
+        { text: [`Egal ob man einen konkreten Anlass hat oder einfach Teil einer tollen Frauenrunde sein will, Lillys Mentoring bereichert einen unfassbar.`, `Whether you have a specific reason or simply want to be part of a wonderful circle of women, Lilly's mentoring enriches you incredibly.`], zeile: Z.grm }
       ]
     }
   };
