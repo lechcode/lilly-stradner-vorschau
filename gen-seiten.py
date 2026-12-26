@@ -13,6 +13,8 @@ direkt bearbeitet. Nur was zwischen <!--baustein:name--> und
     einladung-anfrage   Einladung am Seitenende (Nachricht schreiben)
     essen          Aufklappfeld „Essen und Körper“
     ende           Abschluss der Seiten mit eigenem Anfrage-Knopf
+    sessions       Liste aller Gruppen-Sessions (Gruppen-Sessions, Kooperationen)
+    ethik          Aufklappfeld „Meine Ethik“ (Gruppen-Sessions, Kooperationen)
     unterwegs      wo Lilly gerade ist (Gruppen, 1:1 vor Ort, Kooperationen)
 
 Nach jeder Änderung hier:   python3 gen-seiten.py
@@ -159,6 +161,32 @@ ENDE = f"""<section class="einladung">
 
 UNTERWEGS = """<p>Im Sommer bin ich meist in <strong>Deutschland</strong> (Raum Köln, Bielefeld, Berlin) und an verschiedenen Orten in <strong>Europa</strong>, im Winter in Asien, vor allem in <strong>Indien</strong>. Wo ich gerade bin, siehst Du auf meinem englischen Instagram <a href="https://www.instagram.com/thewitchylilly/" target="_blank" rel="noopener">@thewitchylilly</a>.</p>"""
 
+# Steht auf zwei Seiten, wird nur hier gepflegt (Lilly 27.12.2026)
+SESSIONS = """<ul class="falten-liste">
+          <li><details class="falte"><summary><span class="format-name">Signature: Spirit of Body and Breath Session</span><span class="format-dauer">~2 bis 2,5 Std.</span></summary><div class="inhalt"><p>Mein Herzstück. Eine tiefe Reise aus somatischer Arbeit und Atem, um Dir selbst tiefer zu begegnen und in Verbindung mit der Gruppe zu&nbsp;kommen.</p><p>Über verschiedene Übungen tauchen wir in den Körper ein und erforschen, was gesehen werden will. Kein Richtig, kein Falsch, nur die Erlaubnis zu fühlen, zu erfahren, auszudrücken und zu&nbsp;sein.</p><p>In der Atemreise geben wir uns dem verbundenen Atem hin. Mit Atemhalten, Tönen und Berührung (wenn Du das willst) kannst Du tief mit Dir selbst in Kontakt&nbsp;kommen.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Signature: Female Rage Session<span class="format-hinweis">Inhaltshinweis: sexuelle Gewalt</span></span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Es sprechen alle über Female Empowerment und das Patriarchat. Aber was bedeutet es, Deine Wut, unsere kollektive Wut über dieses System der Unterdrückung, wirklich in Deinem Körper&nbsp;zuzulassen?</p><p>Es bedeutet Kraft, Expansion und neu freigesetzte Energie für alles, was Du tun und sein willst. Es bedeutet, jahrtausendealte, generationale Muster zu durchbrechen.</p><p>Dadurch, dass mich als Kind ein Mann vergewaltigt hat, weiß ich, was es bedeutet, als Frau im Patriarchat wütend zu sein. Und genauso weiß ich, wie es ist, 20 Jahre lang von dieser Wut abgeschnitten zu sein, beängstigende Wutausbrüche zu haben und vor allem gelähmt zu sein von Schuld, Scham und Selbsthass. Der Zugang zu meiner eigenen und zu unserer kollektiven Wut war vermutlich der größte Durchbruch auf meinem&nbsp;Weg.</p><p>Dieser Prozess kann intensiv sein. Genau dafür ist dieser Raum gedacht: ein sicherer Rahmen, um unter Schwestern mit dieser Wut und allem, was dazugehört, in Kontakt zu kommen und einen gesunden Zugang zu ihr zu&nbsp;entwickeln.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Somatische Sessions</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Schattenarbeit, Anteilearbeit, Arbeit mit dem inneren Kind und&nbsp;mehr.</p><p>Hier geben wir dem Raum, was wir sonst oft weghaben wollen. Nicht nur im Kopf, sondern mit dem ganzen Körper: fühlen, bewegen, erleben. Die Einladung, alles da sein zu lassen und neue Referenzerfahrungen für unser System zu&nbsp;machen.</p><p>Mögliche Themen: Schatten, Anteile, inneres Kind, bestimmte Emotionen, Systeme und vieles&nbsp;mehr.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Verbundene Atemreisen</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Conscious Connected&nbsp;Breathwork.</p><p>Nach der nötigen Theorie geht es direkt in die verbundene Atemreise. Mit Atemhalten, Tönen und Berührung (wenn Du das möchtest) kannst Du tief mit Dir selbst in Kontakt kommen. Alles darf da&nbsp;sein.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Workshops: Nervensystem, innere Sicherheit und Selbstwert</span><span class="format-dauer">~1 bis 1,5 Std.</span></summary><div class="inhalt"><p>Nervensystemregulation ist in aller Munde. Aber was bedeutet es eigentlich, reguliert zu sein? Nicht, immer ruhig zu sein. Sondern flexibel zu sein und der Situation angemessen zu&nbsp;reagieren.</p><p>Wie wir das erkennen, uns selbst begleiten und mehr Kapazität aufbauen, darum geht es in diesem Workshop. Verstehen und direkt im Körper erfahren. Denn ein chronisch dysreguliertes Nervensystem ist oft genau das, was uns von innerer Sicherheit und einem unantastbaren Selbstwert&nbsp;abhält.</p><p>Und ja … es gibt auch ein paar „Regulationswerkzeuge“.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Somatisches Yin Yoga</span><span class="format-dauer">~1,5 Std.</span></summary><div class="inhalt"><p>Das perfekte Gegenstück zu den eher aktivierenden somatischen und Atem-Sessions. Yin Yoga ist eine Praxis der Hingabe, des Loslassens und der Ruhe: Sitzende und liegende Asanas werden mehrere Minuten gehalten, und jede Anspannung darf gehen. Klingt entspannt, ist aber manchmal gar nicht so&nbsp;leicht.</p><p>Ich verbinde das mit Übungen zur Körperwahrnehmung und, je nach Thema, mit einer angeleiteten Meditation, um noch tiefer in den Körper einzutauchen.</p></div></details></li>
+          <li><details class="falte"><summary><span class="format-name">Frauenkreise</span><span class="format-dauer">~1 bis 2 Std.</span></summary><div class="inhalt"><p>Räume nur für Frauen können so unglaublich nährend sein. Ich liebe es, wenn wir als Frauen zusammenkommen, uns sehen, halten und zelebrieren. Das ist pure&nbsp;Magie.</p><p>Ich halte Frauenkreise zu ganz unterschiedlichen Themen und mit verschiedensten Übungen. Ein Raum, in dem jede genau so sein darf, wie sie in diesem Moment ist. Ohne Verurteilung, ohne Performance, ohne&nbsp;Konkurrenz.</p><p class="klein">Offen für alle Frauen und&nbsp;FLINTA*.</p></div></details></li>
+        </ul>"""
+
+ETHIK = """<details class="falte"><summary><span class="format-name">Meine Ethik</span></summary><div class="inhalt">
+          <ul class="punkte">
+            <li>Alle meine Sessions sind traumainformiert&nbsp;gehalten.</li>
+            <li>Wir kommen zu Beginn immer erst gemeinsam an und bauen eine Verbindung zu unseren Ressourcen&nbsp;auf.</li>
+            <li>Du kannst jederzeit aussteigen und auf Deinen Körper&nbsp;hören.</li>
+            <li>Vor Atemreisen und intensiven somatischen Sessions kläre ich mögliche Kontraindikationen&nbsp;ab.</li>
+            <li>Alles darf da sein, alles ist eine Einladung. Alles kann, nichts&nbsp;muss.</li>
+            <li>Manchmal ist die Erfahrung, die wir gerade brauchen, dass gar nichts passiert. Und das ist genauso wertvoll wie ein intensiver&nbsp;Release.</li>
+            <li>Ab einer bestimmten Gruppengröße hält eine geeignete Person den Raum&nbsp;mit.</li>
+            <li>Zum Ende ist immer Zeit für Integration und, je nach Rahmen, für ein optionales&nbsp;Sharing.</li>
+            <li>Nach den Sessions bin ich bei Bedarf weiter für die Teilnehmenden da, vor Ort oder&nbsp;online.</li>
+            <li>Ich filme niemals ohne Absprache und Zustimmung, und niemals in Nahaufnahme von intimen und verletzlichen&nbsp;Momenten.</li>
+          </ul>
+        </div></details>"""
+
 ESSEN = """<details class="falte" id="essen">
         <summary>Wenn Du ein Thema mit dem Essen und Deinem Körper&nbsp;hast</summary>
         <div class="inhalt">
@@ -185,7 +213,7 @@ def bausteine(datei):
         "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN + "\n    " + THERAPIE,
         "einladung": EINLADUNG, "einladung-anfrage": anfrage,
         "essen": ESSEN,
-        "ende": ENDE, "unterwegs": UNTERWEGS,
+        "ende": ENDE, "unterwegs": UNTERWEGS, "sessions": SESSIONS, "ethik": ETHIK,
     }
 
 
