@@ -290,9 +290,9 @@ SEITEN.append(dict(
           (<a href="https://telegram.org/privacy" target="_blank" rel="noopener">Datenschutz</a>)</li>
       </ul>
       <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Daten können dabei auch außerhalb der EU verarbeitet
-        werden. <strong>Aufgezeichnet wird nur, wenn Du vorher ausdrücklich zugestimmt hast</strong> (Art. 6 Abs. 1
-        lit. a und Art. 9 Abs. 2 lit. a DSGVO). Deine Zustimmung kannst Du jederzeit für die Zukunft
-        widerrufen, dann lösche ich die Aufnahme.</p>
+        werden.
+        Wird eine Session aufgezeichnet, ist die Rechtsgrundlage Deine Einwilligung (Art. 6 Abs. 1 lit. a und
+        Art. 9 Abs. 2 lit. a DSGVO), die Du jederzeit für die Zukunft widerrufen kannst.</p>
 
       <h2>Wenn wir zusammenarbeiten</h2>
       <p>In einer Begleitung oder Session verarbeite ich Deine Kontaktdaten, unsere Vereinbarung, Termine,
@@ -434,9 +434,9 @@ SEITEN.append(dict(
         <li><strong>Telegram:</strong> only if you would like to use it
           (<a href="https://telegram.org/privacy" target="_blank" rel="noopener">privacy policy</a>)</li>
       </ul>
-      <p>The legal basis is Art. 6(1)(b) GDPR. Data may also be processed outside the EU. <strong>Sessions are only
-        recorded if you have explicitly agreed beforehand</strong> (Art. 6(1)(a) and Art. 9(2)(a) GDPR). You can
-        withdraw your consent at any time with effect for the future, and I will then delete the recording.</p>
+      <p>The legal basis is Art. 6(1)(b) GDPR. Data may also be processed outside the EU.
+        If a session is recorded, the legal basis is your consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR), which you
+        can withdraw at any time with effect for the future.</p>
 
       <h2>When we work together</h2>
       <p>In a journey or session, I process your contact details, our agreement, appointments, payments and what you
@@ -590,8 +590,7 @@ SEITEN.append(dict(
 
       <h2>7 · Aufnahmen und Materialien</h2>
       <p>Aufnahmen, Audiotrainings und Workbooks sind nur für Dich persönlich. Bitte gib sie nicht weiter,
-        veröffentliche und vervielfältige sie nicht. Sessions werden nur aufgezeichnet, wenn alle Beteiligten
-        vorher einverstanden sind.</p>
+        veröffentliche und vervielfältige sie nicht.</p>
 
       <h2>8 · Deine Verantwortung und Deine Gesundheit</h2>
       <p>Du nimmst in eigener Verantwortung teil und kannst jederzeit eine Pause machen oder aufhören. Bitte sag
@@ -732,7 +731,7 @@ SEITEN.append(dict(
 
       <h2>7 · Recordings and materials</h2>
       <p>Recordings, audio trainings and workbooks are for you personally. Please don't pass them on, publish or
-        copy them. Sessions are only recorded if everyone involved has agreed beforehand.</p>
+        copy them.</p>
 
       <h2>8 · Your responsibility and your health</h2>
       <p>You take part at your own responsibility and can pause or stop at any time. Please tell me beforehand if
