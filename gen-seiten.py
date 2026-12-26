@@ -207,11 +207,13 @@ ESSEN = """<details class="falte" id="essen">
 
 def bausteine(datei):
     s = datei[:-5]
+    # Bei den Gruppen-Sessions steht davor „Online: …“, darum hier „Offline: …“ (Lilly 27.12.2026)
+    unterwegs = UNTERWEGS.replace("<p>", "<p><strong>Offline:</strong> ", 1) if s == "gruppen-sessions" else UNTERWEGS
     return {
         "kopf": kopf(datei), "fuss": FUSS, "kennenlernen": KENNENLERNEN + "\n    " + THERAPIE,
         "einladung": EINLADUNG, "einladung-anfrage": EINLADUNG_ANFRAGE,
         "essen": ESSEN,
-        "ende": ende(s), "unterwegs": UNTERWEGS, "sessions": SESSIONS, "ethik": ETHIK,
+        "ende": ende(s), "unterwegs": unterwegs, "sessions": SESSIONS, "ethik": ETHIK,
     }
 
 
