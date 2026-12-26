@@ -194,7 +194,9 @@
   /* Online-Community (27.12., Lilly): gleiches Karussell wie überall, neun kurze Stimmen, damit die Punkte in eine Zeile passen */
   window.STIMMEN.community = {
     titel: LAUFBAND.titel, fuss: LAUFBAND.fuss,
-    liste: [0, 1, 3, 5, 6, 7, 8, 10, 11].map(function(i){ return LAUFBAND.liste[i]; })
+    /* zwei längere Stimmen aus Online-Gruppen vorn, damit das Feld aussieht wie auf den anderen Seiten */
+    liste: [window.STIMMEN.rage.liste[1], LAUFBAND.liste[1], window.STIMMEN.rage.liste[2]]
+      .concat([5, 3, 6, 0, 8, 10].map(function(i){ return LAUFBAND.liste[i]; }))
   };
 
   /* 1:1 vor Ort (27.12., Lilly): weitere 1:1-Stimmen, auch aus Online-Sessions, darum heißt der Titel „Aus meinen 1:1-Sessions“ */
