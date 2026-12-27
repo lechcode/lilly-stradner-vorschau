@@ -214,7 +214,7 @@ SEITEN.append(dict(
         die EU-Standardvertragsklauseln.</p>
 
       <h2>Link-Seiten für Instagram</h2>
-      <p>Auf <a href="links">lillystradner.de/links</a> und <a href="hello">lillystradner.de/hello</a> zähle ich, wie oft die Seite geöffnet und welcher Link
+      <p>Auf <a href="alle-links">lillystradner.de/alle-links</a> und <a href="all-links">lillystradner.de/all-links</a> zähle ich, wie oft die Seite geöffnet und welcher Link
         angetippt wird. Gespeichert werden nur Zahlen pro Tag, <strong>keine Angaben zu Dir</strong>. Es werden keine Cookies
         gesetzt und nichts auf Deinem Gerät gespeichert.</p>
       <p>Das Zählen läuft über ein Google-Skript in meinem Google-Konto. Dabei wird Deine IP-Adresse technisch bedingt an Google
@@ -370,7 +370,7 @@ SEITEN.append(dict(
         reliably. GitHub relies on the EU standard contractual clauses for transfers to the USA.</p>
 
       <h2>Link pages for Instagram</h2>
-      <p>On <a href="links">lillystradner.de/links</a> and <a href="hello">lillystradner.de/hello</a> I count how often the page is opened and which link is tapped.
+      <p>On <a href="alle-links">lillystradner.de/alle-links</a> and <a href="all-links">lillystradner.de/all-links</a> I count how often the page is opened and which link is tapped.
         Only numbers per day are stored, <strong>no information about you</strong>. No cookies are set and nothing is stored
         on your device.</p>
       <p>The counting runs through a Google script in my Google account. For technical reasons, your IP address is
@@ -671,7 +671,7 @@ SEITEN.append(dict(
 
       <h2>4 · Prices and payment</h2>
       <ul>
-        <li><strong>1:1 journey, 1:1 sessions in person, group journey, retreat and collaborations:</strong>
+        <li><strong>1:1 journey, 1:1 sessions offline, group journey, retreat and collaborations:</strong>
           The price depends on scope and duration. We talk about it personally, and you get it in writing
           before you say yes.</li>
         <li><strong>Online community (in German):</strong> Membership and your first community session come at

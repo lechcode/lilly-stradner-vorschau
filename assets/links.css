@@ -1,16 +1,20 @@
-/* Link-Seite für die Instagram-Bio (links.html). Farben und Schriften aus tokens.css. Keine Rahmen um Felder. */
+/* Link-Seite für die Instagram-Bio (alle-links.html, all-links.html). Farben und Schriften aus tokens.css. Keine Rahmen um Felder. */
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%; overflow-x:clip}
 body{position:relative; isolation:isolate; margin:0; min-height:100svh; display:flex; flex-direction:column; background:var(--creme); color:var(--tinte); font:400 1rem/1.5 var(--leib); -webkit-font-smoothing:antialiased; overflow-x:clip}
-/* bordeauxroter Bogen hinter dem Profilbild */
-body::before{content:''; position:absolute; z-index:-1; top:0; left:50%; width:max(130vw,46rem); height:132px; transform:translateX(-50%); background:linear-gradient(var(--bordeaux-tief),var(--bordeaux)); border-radius:0 0 50% 50% / 0 0 56px 56px}
+/* Lillys Bücherstapel oben und unten, läuft weich in den Hintergrund aus. Deutsch golden, Englisch weinrot. */
+body.gold{--oben:url(img/buecher-oben-gold-links.jpg); --unten:url(img/buecher-unten-gold-links.jpg)}
+body.weinrot{--oben:url(img/buecher-oben-rot-links.jpg); --unten:url(img/buecher-unten-rot-links.jpg)}
+body::before,body::after{content:''; position:absolute; z-index:-1; left:50%; width:min(100%,46rem); transform:translateX(-50%); background:center/cover no-repeat; pointer-events:none}
+body::before{top:0; height:215px; background-image:var(--oben); background-position:center 30%; -webkit-mask-image:linear-gradient(#000 45%,transparent); mask-image:linear-gradient(#000 45%,transparent)}
+body::after{bottom:0; height:150px; background-image:var(--unten); background-position:center 60%; -webkit-mask-image:linear-gradient(transparent,#000 65%); mask-image:linear-gradient(transparent,#000 65%)}
 main{flex:1; width:min(100% - 2rem,30rem); margin-inline:auto; padding-top:44px}
 header{text-align:center}
 .profil{display:block; width:148px; height:148px; margin:0 auto; border-radius:50%; object-fit:cover}
 h1{margin:.8rem 0 0; font:400 2.1rem/1.1 var(--kopf); letter-spacing:-.01em}
 p{margin:0}
-.beruf{margin-top:.4rem; font-size:.9rem; color:var(--tinte-2)}
-.satz{margin-top:.9rem; font-style:italic}
+.beruf{margin-top:.55rem; font-size:.9rem; color:var(--tinte-2)}
+.satz{margin-top:.5rem; font-style:italic}
 .satz span{font-style:normal; color:var(--bordeaux)}
 ul{list-style:none; margin:1.2rem 0 0; padding:0; display:grid; gap:.7rem}
 li a{display:grid; grid-template-columns:72px minmax(0,1fr); align-items:center; min-height:72px; border-radius:14px; overflow:hidden; background:var(--creme-2); color:var(--tinte); text-decoration:none; transition:transform .25s var(--ease),background-color .25s var(--ease)}
@@ -25,9 +29,14 @@ li a.rot img{height:52px; min-height:0; object-fit:contain; padding-left:12px}
 @media (hover:hover){ li a:hover{transform:translateY(-2px); background:#E7DAC6} li a.rot:hover{background:var(--bordeaux-tief)} }
 li a:active{transform:scale(.985)}
 :focus-visible{outline:3px solid var(--tinte); outline-offset:3px}
-footer{padding:1.8rem 1rem calc(1.4rem + env(safe-area-inset-bottom)); text-align:center; font-size:.84rem; color:var(--tinte-2)}
-footer p{font-family:var(--kopf); font-size:1rem; color:var(--tinte)}
+footer{padding:1.8rem 1rem calc(118px + env(safe-area-inset-bottom)); text-align:center; font-size:.84rem; color:var(--tinte-2)}
+footer .marke{display:flex; align-items:center; justify-content:center; gap:.8rem; margin-bottom:.5rem; text-align:left; color:var(--tinte-2)}
+.marke img{width:58px; height:auto}
+.marke b{display:block; font:400 1.2rem/1.2 var(--kopf); color:var(--tinte)}
 footer nav{display:flex; justify-content:center; gap:.6rem}
 footer a{padding:.7rem .5rem; color:inherit; text-underline-offset:3px}
-@media (min-width:700px){ main{padding-top:56px} body::before{height:144px} }
+@media (min-width:700px){ main{padding-top:56px}
+  body::before,body::after{-webkit-mask-composite:source-in; mask-composite:intersect}
+  body::before{height:235px; -webkit-mask-image:linear-gradient(#000 45%,transparent),linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent); mask-image:linear-gradient(#000 45%,transparent),linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+  body::after{-webkit-mask-image:linear-gradient(transparent,#000 65%),linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent); mask-image:linear-gradient(transparent,#000 65%),linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)} }
 @media (prefers-reduced-motion:reduce){ li a{transition:none} }

@@ -1,4 +1,4 @@
-/* Zählt nur auf den Link-Seiten (links.html, hello.html): Seite geöffnet und welcher Link angetippt wurde.
+/* Zählt nur auf den Link-Seiten (alle-links.html, all-links.html): Seite geöffnet und welcher Link angetippt wurde.
    Kein Cookie, nichts wird auf dem Gerät gespeichert, keine Angaben zur Person im Sheet. */
 (function () {
   var ZIEL = 'https://script.google.com/macros/s/AKfycbxu4wqUYeg35pvNa4mQlfB65obCKqUgfc02YzerqcwwBrvkfvERK_j0oRrUYC6PMZGFAQ/exec';
