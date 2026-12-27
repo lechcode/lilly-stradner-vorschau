@@ -391,7 +391,7 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   .fenster.fenster h1{font-size:clamp(2.5rem, 3.9vw, 3.6rem)}
   .fenster-bild.hoeher{object-position:50% 30% !important}
   .gesicht .fenster-bild,.ganz .fenster-bild{object-position:50% 20% !important}
-  .fenster .fenster-bild[src*="fenster-arbeit"]{object-position:50% 33% !important}
+  .fenster .fenster-bild[src*="fenster-arbeit"]{object-position:50% 0% !important}
 
   /* Foto mitten im Text: Farbe aus dem Foto, das Foto läuft weich und leicht durchsichtig hinein (Lilly 27.12., nie schwarz) */
   .fenster.fenster-text{--feld:#3B3A25; width:100%; margin-left:0; min-height:30rem; padding:0; background:var(--feld); border-radius:var(--rund)}

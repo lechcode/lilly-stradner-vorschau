@@ -238,6 +238,7 @@ def seite_en():
     kopf = re.sub(r'(<meta property="og:description" content=")[^"]*', r"\g<1>" + beschr, kopf)
     kopf = re.sub(r'(<meta property="og:title" content=")[^"]*', r"\g<1>Future English Offers · Lilly Stradner", kopf)
     kopf = kopf.replace('content="de_DE"', 'content="en_GB"')
+    kopf = kopf.replace("assets/og-de-2.jpg", "assets/og-en-2.jpg")
     kopf = kopf.replace("https://lillystradner.de/community.html", f"https://lillystradner.de/{datei}")
     kopf = re.sub(r"<!-- Community-Anmeldung \(01\.12\.\).*?-->",
                   "<!-- English leads (02.12.). Diese Seite wird von gen-wartelisten.py erzeugt.\n"

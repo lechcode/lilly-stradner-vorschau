@@ -39,7 +39,7 @@ def seite(datei, lang, titel, beschreibung, marke, ueberschrift, inhalt,
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{'de_DE' if lang == 'de' else 'en_GB'}">
 <meta property="og:url" content="{VORSCHAU}{datei}">
-<meta property="og:image" content="{VORSCHAU}assets/og.jpg">
+<meta property="og:image" content="{VORSCHAU}assets/og-{'de' if lang == 'de' else 'en'}-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#F7F0E6">
