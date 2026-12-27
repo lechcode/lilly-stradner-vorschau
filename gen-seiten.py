@@ -146,7 +146,7 @@ EINLADUNG = f"""<section class="einladung links" id="kennenlernen">
     <h2>Lass uns kennenlernen</h2>
     {KENNENLERNEN}
     <p class="klein">Du hast erst mal eine konkrete Frage?<br><a href="kontakt#nachricht-schreiben">Schreib mir eine Nachricht</a>.</p>
-    <p class="klein">Eine 1:1&nbsp;Begleitung ist Dir gerade noch zu&nbsp;viel?<br>Dann komm gern erst mal in eine <a href="gruppen-sessions">Gruppen&nbsp;Session</a> oder in die <a href="online-community">Online&nbsp;Community</a>.</p>
+    <p class="klein">Eine 1:1&nbsp;Begleitung ist Dir gerade noch zu&nbsp;viel?<br>Dann komm gern erst mal kostenlos zu einer Test&#8209;Session in meine <a href="online-community">Online&nbsp;Community</a>.</p>
     {THERAPIE}
   </div>
 </section>"""
@@ -161,10 +161,22 @@ EINLADUNG_ANFRAGE = """<section class="einladung">
 
 # Wegweiser am Seitenende: von jeder Seite überall hin (Lilly 27.12.2026).
 # Auf den Angebotsseiten „Zurück zu den Angeboten“, sonst „Weitere Angebote“. Die eigene Seite fehlt.
+def wege(s, ziele):
+    """Pfeile (Lilly 27.12.): zurück zeigt ←, weiter zeigt →. Der Weg ist Über mich, Meine Arbeit, 1:1 Begleitung, Weitere Angebote.
+    Auf Angebotsseiten und beim Kontakt geht alles zurück, nur „Weitere Angebote“ geht vom Kontakt aus weiter."""
+    namen = [z for z, _ in ziele]                    # steht von hinten nach vorn: Angebote zuerst, Über mich zuletzt
+    ort = namen.index(s) if s in namen else 0.5
+    if s in ANGEBOTE + ANGEBOTE_EN:
+        return "\n".join(f'      <a href="{z}">← {n}</a>' for z, n in ziele)
+    zurueck = [f'      <a href="{z}">← {n}</a>' for i, (z, n) in enumerate(ziele) if i > ort]
+    weiter = [f'      <a href="{z}">{n} →</a>' for i, (z, n) in reversed(list(enumerate(ziele))) if i < ort]
+    return "\n".join(zurueck + weiter)
+
+
 def ende(s):
     ziele = [("weitere-angebote", "Zurück zu den Angeboten" if s in ANGEBOTE else "Weitere Angebote"),
              ("1-zu-1-angebot", "1:1&nbsp;Begleitung"), ("meine-arbeit", "Meine Arbeit"), ("ueber-mich", "Über mich")]
-    links = "\n".join(f'      <a href="{z}">← {n}</a>' for z, n in ziele if z != s)
+    links = wege(s, ziele)
     return f"""<section class="einladung">
   <div class="lese">
     <nav class="wege" aria-label="Weiter auf der Website">
@@ -298,7 +310,7 @@ EINLADUNG_EN = f"""<section class="einladung links" id="kennenlernen">
     <h2>Let’s get to know each other</h2>
     {KENNENLERNEN_EN}
     <p class="klein">You have a specific question first?<br><a href="contact#nachricht-schreiben">Send me a message</a>.</p>
-    <p class="klein">A 1:1&nbsp;journey feels like too much right&nbsp;now?<br>Then come and join one of my <a href="group-sessions">group&nbsp;sessions</a>&nbsp;first.</p>
+    <p class="klein">A 1:1&nbsp;journey feels like too much right&nbsp;now?<br>I’m collecting names for online group offers in English. <a href="english-offers.html">Put yours on the&nbsp;list</a>, no strings&nbsp;attached.</p>
     {THERAPIE_EN}
   </div>
 </section>"""
@@ -315,7 +327,7 @@ EINLADUNG_ANFRAGE_EN = """<section class="einladung">
 def ende_en(s):
     ziele = [("more-offers", "Back to all offers" if s in ANGEBOTE_EN else "More offers"),
              ("1-1-journey", "1:1&nbsp;journey"), ("my-work", "My work"), ("about-me", "About me")]
-    links = "\n".join(f'      <a href="{z}">← {n}</a>' for z, n in ziele if z != s)
+    links = wege(s, ziele)
     return f"""<section class="einladung">
   <div class="lese">
     <nav class="wege" aria-label="More on this website">

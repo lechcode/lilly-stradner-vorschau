@@ -24,7 +24,7 @@
 <!-- ?v=… bei jeder Änderung an CSS oder JS auf ALLEN Seiten hochzählen -->
 <link rel="stylesheet" href="assets/fonts.css?v=2026-12-28b">
 <link rel="stylesheet" href="assets/tokens.css?v=2026-12-28b">
-<link rel="stylesheet" href="assets/seiten.css?v=2026-12-29a">
+<link rel="stylesheet" href="assets/seiten.css?v=2026-12-29b">
 </head>
 <body>
 <!--baustein:kopf-->
@@ -118,6 +118,12 @@
       </button>
       <p class="meldung" id="meldung" role="status" aria-live="polite"></p>
     </form>
+    <!-- Erscheint nach dem Abschicken anstelle des Formulars (seiten.js) -->
+    <div class="danke" id="danke" role="status" tabindex="-1" hidden>
+      <h3>Danke Dir!</h3>
+      <p class="danke-gross">Deine Nachricht ist bei mir&nbsp;angekommen. <span aria-hidden="true">🤍</span></p>
+      <p>Ich melde mich bei&nbsp;Dir.</p>
+    </div>
     <p>Lieber direkt per E-Mail? <a href="mailto:kontakt.lillystradner@gmail.com">kontakt.lillystradner@gmail.com</a></p>
   </div>
 </section>
@@ -125,10 +131,10 @@
 <section class="einladung">
   <div class="lese">
     <nav class="wege" aria-label="Weiter auf der Website">
-      <a href="weitere-angebote">← Weitere Angebote</a>
       <a href="1-zu-1-angebot">← 1:1&nbsp;Begleitung</a>
       <a href="meine-arbeit">← Meine Arbeit</a>
       <a href="ueber-mich">← Über mich</a>
+      <a href="weitere-angebote">Weitere Angebote →</a>
     </nav>
   </div>
 </section>
@@ -157,6 +163,6 @@
 </footer>
 <!--/baustein:fuss-->
 <script src="assets/effekte.js?v=2026-12-28b" defer></script>
-<script src="assets/seiten.js?v=2026-12-28b" defer></script>
+<script src="assets/seiten.js?v=2026-12-29b" defer></script>
 </body>
 </html>

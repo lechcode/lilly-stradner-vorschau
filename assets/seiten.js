@@ -146,7 +146,7 @@
      Eingeschaltet am 26.12.2026. SCHARF = false schaltet den Versand wieder aus. */
   var SCHARF = true, form = $('#form');
   if (form){
-    var meldung = $('#meldung'), thema = new URLSearchParams(location.search).get('thema');
+    var meldung = $('#meldung'), danke = $('#danke'), thema = new URLSearchParams(location.search).get('thema');
     if (thema) form.thema.value = thema;
     form.addEventListener('submit', function(e){
       e.preventDefault();
@@ -167,8 +167,12 @@
         ] })
       }).then(function(r){ return r.json(); }).then(function(d){
         if (!d || !d.ok) throw new Error((d && d.fehler) || 'unbekannt');
-        meldung.textContent = t('Angekommen. Ich melde mich bei Dir.', 'It’s arrived. I’ll get back to you.');
+        meldung.textContent = '';
         form.reset();
+        form.hidden = true;
+        danke.hidden = false;
+        danke.scrollIntoView({ block: 'center' });
+        danke.focus({ preventScroll: true });
       }).catch(function(){
         meldung.textContent = t('Das hat gerade nicht geklappt. Schreib mir gern direkt per E-Mail.', 'That didn’t work just now. Feel free to email me directly.');
       }).then(function(){ knopf.disabled = false; });

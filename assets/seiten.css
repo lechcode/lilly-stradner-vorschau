@@ -299,6 +299,13 @@ form .knopf{width:100%}
 .honig{position:absolute; left:-9999px}
 .meldung{min-height:1.5em; margin-top:var(--a-klein); font-weight:600}
 .meldung:empty{min-height:0; margin:0}
+/* Bestätigung nach dem Abschicken, steht anstelle des Formulars (Lilly 27.12.: groß und deutlich) */
+.danke{padding:2rem 1.4rem; border-radius:var(--rund); background:var(--creme); text-align:center}
+form[hidden],.danke[hidden]{display:none !important}
+.danke > * + *{margin-top:var(--a-mittel)}
+.danke:focus{outline:none}
+.danke h3{font-size:var(--g-h2)}
+.danke-gross{font:400 var(--g-h3)/1.4 var(--kopf)}
 
 /* ── Fuß ── */
 footer{padding:var(--a-gross) 0; background:var(--bordeaux-tief); color:var(--auf-bordeaux); font-size:var(--g-klein)}
@@ -389,7 +396,7 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   .fenster.fenster .fenster-bild{left:auto; right:0; top:0; width:50%; height:100%; transform:none !important}
   .fenster.fenster .fenster-inhalt{--links:max(2.5rem, 50vw - var(--buehne) / 2); width:calc(50vw - var(--links)); margin-left:var(--links); padding-right:2rem; text-align:left; color:var(--tinte); text-shadow:none}
   .fenster.fenster h1{font-size:clamp(2.5rem, 3.9vw, 3.6rem)}
-  .fenster-bild.hoeher{object-position:50% 30% !important}
+  .fenster-bild.hoeher{object-position:50% 8% !important}
   .gesicht .fenster-bild,.ganz .fenster-bild{object-position:50% 20% !important}
   .fenster .fenster-bild[src*="fenster-arbeit"]{object-position:50% 0% !important}
   .fenster.fenster:has(> [src*="fenster-arbeit"]){min-height:min(100vh, 61vw)}  /* höher, damit auch die liegende Frau zu sehen ist (Lilly 27.12.) */
@@ -494,7 +501,8 @@ footer a{display:inline-flex; align-items:center; gap:.5rem; min-height:44px; co
   form .feld:nth-of-type(1){grid-column:1} form .feld:nth-of-type(2){grid-column:2; margin-top:0}
   form .knopf{width:auto; justify-self:start}
   #nachricht-schreiben .lese{grid-template-rows:auto auto 1fr}
-  #nachricht-schreiben .lese > form{grid-area:1 / 2 / span 3; width:100%; max-width:none; margin:0}
+  #nachricht-schreiben .lese > :is(form,.danke){grid-area:1 / 2 / span 3; width:100%; max-width:none; margin:0}
+  #nachricht-schreiben .lese > .danke{align-self:start; padding:3rem 2rem}
 
   /* Wegweiser und Fuß */
   .einladung .wege{max-width:none; display:flex; flex-wrap:wrap; justify-content:center; column-gap:3rem}

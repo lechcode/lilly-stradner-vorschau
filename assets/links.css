@@ -2,13 +2,13 @@
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%; overflow-x:clip}
 body{position:relative; isolation:isolate; margin:0; min-height:100svh; display:flex; flex-direction:column; background:var(--creme); color:var(--tinte); font:400 1rem/1.5 var(--leib); -webkit-font-smoothing:antialiased; overflow-x:clip}
-/* Lillys Bücherstapel oben und unten als leises Muster in der Farbfläche, gerade Kante mit feiner Goldlinie wie im Menü (Entwurf B, Lilly 27.12.).
-   --farbe = Farbton, --schleier = derselbe Ton halb durchsichtig darüber: je deckender, desto leiser die Bücher. */
-body.gold{--farbe:#E4CB95; --schleier:#E4CB95F0}
-body.weinrot{--farbe:#7E0D1B; --schleier:#7E0D1BEA}
+/* Lillys Bücherstapel oben und unten als Muster in der Farbfläche, gerade Kante mit feiner Goldlinie wie im Menü (Lilly 27.12.).
+   Die Bilder sind schon eingefärbt: Deutsch heller Honig, Englisch gedämpftes Weinrot. */
+body.gold{--oben:url(img/buecher-oben-honig-1000.jpg); --unten:url(img/buecher-unten-honig-1000.jpg); --farbe:#E2C88F}
+body.weinrot{--oben:url(img/buecher-oben-wein-1000.jpg); --unten:url(img/buecher-unten-wein-1000.jpg); --farbe:#84262F}
 body::before,body::after{content:''; position:absolute; z-index:-1; left:0; right:0; pointer-events:none}
-body::before{top:0; height:122px; border-bottom:1px solid #C9A35B; background:linear-gradient(var(--schleier),var(--schleier)),url(img/buecher-oben-grau-1000.jpg) center 30%/cover var(--farbe)}
-body::after{bottom:0; height:84px; border-top:1px solid #C9A35B; background:linear-gradient(var(--schleier),var(--schleier)),url(img/buecher-unten-grau-1000.jpg) center 60%/cover var(--farbe)}
+body::before{top:0; height:122px; border-bottom:1px solid #C9A35B; background:var(--oben) center 30%/cover var(--farbe)}
+body::after{bottom:0; height:84px; border-top:1px solid #C9A35B; background:var(--unten) center 60%/cover var(--farbe)}
 main{flex:1; width:min(100% - 2rem,30rem); margin-inline:auto; padding-top:44px}
 header{text-align:center}
 .profil{display:block; width:148px; height:148px; margin:0 auto; border-radius:50%; object-fit:cover}
