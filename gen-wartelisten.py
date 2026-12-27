@@ -113,7 +113,7 @@ def seite(datei, titel, beschreibung, h1, gruss, haupt, einwilligung, zusatz_tei
     kopf = re.sub(r"<!-- Community-Anmeldung \(01\.12\.\).*?-->",
                   "<!-- Warteliste (02.12.). Diese Seite wird von gen-wartelisten.py erzeugt.\n"
                   "     Nicht von Hand bearbeiten. -->", kopf, flags=re.S)
-    kopf = kopf.replace('href="index.html#community">Startseite', f'href="index.html#{zurueck}">Startseite')
+    kopf = kopf.replace('href="online-community">Zurück', f'href="{dict(gruppen="gruppenmentoring").get(zurueck, zurueck)}">Zurück')
     assert f"<title>{titel}" in kopf and f"lillystradner.de/{datei}" in kopf
 
     html = kopf + f'''<main id="inhalt" class="formular-seite">
@@ -245,7 +245,7 @@ def seite_en():
                   "     Nicht von Hand bearbeiten. -->", kopf, flags=re.S)
     kopf = kopf.replace("Zum Inhalt springen", "Skip to content")
     kopf = kopf.replace('href="index.html">', 'href="en.html">', 1)
-    kopf = kopf.replace('href="index.html#community">Startseite', 'href="en.html">Home')
+    kopf = kopf.replace('href="online-community">Zurück', 'href="en.html">Home')
     assert "Future English Offers |" in kopf and 'lang="en"' in kopf and ">Home<" in kopf
 
     def hk(name, frage, text, extra=""):
