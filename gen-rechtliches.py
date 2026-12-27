@@ -190,13 +190,14 @@ SEITEN.append(dict(
 SEITEN.append(dict(
     datei="datenschutz.html", lang="de", heim="index.html", geschwister=FUSS_DE,
     titel="Datenschutz | Lilly Stradner",
-    beschreibung="Datenschutzerklärung: Diese Website setzt keine Cookies und kein Tracking ein und verarbeitet nur, was Du selbst über die Formulare schickst.",
+    beschreibung="Datenschutzerklärung: Welche Daten diese Website verarbeitet und wofür. Ohne Cookies und ohne Profile.",
     marke="Rechtliches", ueberschrift="Datenschutz",
     inhalt=f"""    <div class="spalte">
       <h2>Kurz gesagt</h2>
-      <p>Diese Website setzt <strong>keine Cookies</strong> und bindet <strong>kein Tracking</strong> ein.
+      <p>Diese Website setzt <strong>keine Cookies</strong> und erstellt <strong>keine Profile</strong> von Dir.
         Die Schriften liegen auf demselben Server wie die Seite, beim Besuch entsteht also keine
-        Verbindung zu Google oder anderen Anbietern. Verarbeitet wird nur, was Du selbst über eines der
+        Verbindung zu Google oder anderen Anbietern. Einzige Ausnahme ist meine Link-Seite für Instagram, dort zähle ich
+        anonym mit, welche Links angetippt werden. Verarbeitet wird nur, was Du selbst über eines der
         Formulare schickst oder mir in einer Zusammenarbeit anvertraust. Für das Kontaktformular, die Anmeldung zur Community
         und die Wartelisten nutze ich Dienste von Google, für Termine Calendly und für Gespräche WhatsApp, Zoom oder
         Telegram (mehr dazu unten).</p>
@@ -211,6 +212,15 @@ SEITEN.append(dict(
         Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO, mein berechtigtes Interesse an einer sicher
         und zuverlässig ausgelieferten Website. Für die Übermittlung in die USA stützt sich GitHub auf
         die EU-Standardvertragsklauseln.</p>
+
+      <h2>Link-Seite für Instagram</h2>
+      <p>Auf <a href="links">lillystradner.de/links</a> zähle ich, wie oft die Seite geöffnet und welcher Link
+        angetippt wird. Gespeichert werden nur Zahlen pro Tag, <strong>keine Angaben zu Dir</strong>. Es werden keine Cookies
+        gesetzt und nichts auf Deinem Gerät gespeichert.</p>
+      <p>Das Zählen läuft über ein Google-Skript in meinem Google-Konto. Dabei wird Deine IP-Adresse technisch bedingt an Google
+        übertragen (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, eine Übermittlung in die USA
+        ist nicht ausgeschlossen). Ich selbst sehe sie nicht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO, mein
+        berechtigtes Interesse zu verstehen, welche Inhalte gefragt sind. Du kannst dem jederzeit widersprechen.</p>
 
       <h2>Kontaktformular</h2>
       <p>Wenn Du das Formular nutzt, werden Name, E-Mail-Adresse, Betreff und Nachricht an mich
@@ -338,13 +348,14 @@ SEITEN.append(dict(
 SEITEN.append(dict(
     datei="datenschutz-en.html", lang="en", heim="en.html", geschwister=FUSS_EN,
     titel="Privacy | Lilly Stradner",
-    beschreibung="Privacy policy: this site sets no cookies and uses no tracking, and processes only what you send through the forms yourself.",
+    beschreibung="Privacy policy: which data this website processes and why. No cookies, no profiles.",
     marke="Legal", ueberschrift="Privacy",
     inhalt=f"""    <div class="spalte">
       <h2>In short</h2>
-      <p>This website sets <strong>no cookies</strong> and uses <strong>no tracking</strong>. The fonts
+      <p>This website sets <strong>no cookies</strong> and creates <strong>no profiles</strong> of you. The fonts
         are served from the same server as the page, so visiting it makes no connection to Google or any
-        other provider. The only data processed is what you send through one of the forms yourself or share with me when we
+        other provider. The only exception is my link page for Instagram, where I anonymously count which links are tapped.
+        The only data processed is what you send through one of the forms yourself or share with me when we
         work together. I use services provided by Google for the contact form, the community sign-up and the waiting
         lists, Calendly for appointments, and WhatsApp, Zoom or Telegram for calls (see below).</p>
 
@@ -357,6 +368,15 @@ SEITEN.append(dict(
         requested: IP address, date and time, file requested, browser and operating system. The legal
         basis is Art. 6(1)(f) GDPR, my legitimate interest in delivering the site securely and
         reliably. GitHub relies on the EU standard contractual clauses for transfers to the USA.</p>
+
+      <h2>Link page for Instagram</h2>
+      <p>On <a href="links">lillystradner.de/links</a> I count how often the page is opened and which link is tapped.
+        Only numbers per day are stored, <strong>no information about you</strong>. No cookies are set and nothing is stored
+        on your device.</p>
+      <p>The counting runs through a Google script in my Google account. For technical reasons, your IP address is
+        transmitted to Google (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; a transfer to the
+        USA cannot be ruled out). I don't see it myself. The legal basis is Art. 6(1)(f) GDPR, my legitimate interest in
+        understanding which content is in demand. You can object to this at any time.</p>
 
       <h2>Contact form</h2>
       <p>If you use the form, your name, email address, subject and message are forwarded to me.
