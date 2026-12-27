@@ -196,7 +196,7 @@ SEITEN.append(dict(
       <h2>Kurz gesagt</h2>
       <p>Diese Website setzt <strong>keine Cookies</strong> und erstellt <strong>keine Profile</strong> von Dir.
         Die Schriften liegen auf demselben Server wie die Seite, beim Besuch entsteht also keine
-        Verbindung zu Google oder anderen Anbietern. Einzige Ausnahme ist meine Link-Seite für Instagram, dort zähle ich
+        Verbindung zu Google oder anderen Anbietern. Einzige Ausnahme sind meine Link-Seiten für Instagram, dort zähle ich
         anonym mit, welche Links angetippt werden. Verarbeitet wird nur, was Du selbst über eines der
         Formulare schickst oder mir in einer Zusammenarbeit anvertraust. Für das Kontaktformular, die Anmeldung zur Community
         und die Wartelisten nutze ich Dienste von Google, für Termine Calendly und für Gespräche WhatsApp, Zoom oder
@@ -213,8 +213,8 @@ SEITEN.append(dict(
         und zuverlässig ausgelieferten Website. Für die Übermittlung in die USA stützt sich GitHub auf
         die EU-Standardvertragsklauseln.</p>
 
-      <h2>Link-Seite für Instagram</h2>
-      <p>Auf <a href="links">lillystradner.de/links</a> zähle ich, wie oft die Seite geöffnet und welcher Link
+      <h2>Link-Seiten für Instagram</h2>
+      <p>Auf <a href="links">lillystradner.de/links</a> und <a href="hello">lillystradner.de/hello</a> zähle ich, wie oft die Seite geöffnet und welcher Link
         angetippt wird. Gespeichert werden nur Zahlen pro Tag, <strong>keine Angaben zu Dir</strong>. Es werden keine Cookies
         gesetzt und nichts auf Deinem Gerät gespeichert.</p>
       <p>Das Zählen läuft über ein Google-Skript in meinem Google-Konto. Dabei wird Deine IP-Adresse technisch bedingt an Google
@@ -354,7 +354,7 @@ SEITEN.append(dict(
       <h2>In short</h2>
       <p>This website sets <strong>no cookies</strong> and creates <strong>no profiles</strong> of you. The fonts
         are served from the same server as the page, so visiting it makes no connection to Google or any
-        other provider. The only exception is my link page for Instagram, where I anonymously count which links are tapped.
+        other provider. The only exception is my link pages for Instagram, where I anonymously count which links are tapped.
         The only data processed is what you send through one of the forms yourself or share with me when we
         work together. I use services provided by Google for the contact form, the community sign-up and the waiting
         lists, Calendly for appointments, and WhatsApp, Zoom or Telegram for calls (see below).</p>
@@ -369,8 +369,8 @@ SEITEN.append(dict(
         basis is Art. 6(1)(f) GDPR, my legitimate interest in delivering the site securely and
         reliably. GitHub relies on the EU standard contractual clauses for transfers to the USA.</p>
 
-      <h2>Link page for Instagram</h2>
-      <p>On <a href="links">lillystradner.de/links</a> I count how often the page is opened and which link is tapped.
+      <h2>Link pages for Instagram</h2>
+      <p>On <a href="links">lillystradner.de/links</a> and <a href="hello">lillystradner.de/hello</a> I count how often the page is opened and which link is tapped.
         Only numbers per day are stored, <strong>no information about you</strong>. No cookies are set and nothing is stored
         on your device.</p>
       <p>The counting runs through a Google script in my Google account. For technical reasons, your IP address is
